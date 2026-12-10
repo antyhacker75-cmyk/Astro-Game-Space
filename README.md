@@ -1,6 +1,6 @@
-# Astro Star Next 1.7.0 — customized Game Space build
+# Astro-Boost 1.7.0 — customized Game Space build
 
-Customized source tree for **Astro Star Next** (based on `com.zkmnext.gamespace` 1.7.0), recovered from the released APK so the app can be built, read and modified without the original build environment.
+Customized source tree for **Astro-Boost** (based on `com.zkmnext.gamespace` 1.7.0), recovered from the released APK so the app can be built, read and modified without the original build environment.
 
 | | |
 |---|---|
@@ -13,11 +13,11 @@ Customized source tree for **Astro Star Next** (based on `com.zkmnext.gamespace`
 
 ## Maintainer
 
-Maintainer: [antyhacker75-cmyk](https://github.com/antyhacker75-cmyk). This repository is the Astro Star Next customization of the original Game Space project.
+Maintainer: [antyhacker75-cmyk](https://github.com/antyhacker75-cmyk). This repository contains the Astro-Boost customization.
 
 ## What it is
 
-Astro Star Next is a game companion / overlay app. Compose UI on top of a set of foreground `Service`s that draw overlays over the
+Astro-Boost is a game companion / overlay app. Compose UI on top of a set of foreground `Service`s that draw overlays over the
 running game: crosshair, gyro manipulation, shoulder-button touch targets, FPS/system/temperature monitors, screen
 recording + instant replay, floating memo, character overlay, plus an AI chat/attach feature. Privileged work
 (capture, injected touch) is delegated through a Shizuku / Axeron / root bridge.
@@ -28,7 +28,7 @@ Module layout (see `java-src/`):
 |---|---|
 | `feature.gamespace` | main activities + ~90 overlay/panel/capture services (the bulk of the app) |
 | `feature.overlay` | monitor overlays: CPU, temperature, thread, system |
-| `library.root` | `GameSpaceRootService`, daemon client, touch writer, display server, merged touch stream |
+| `library.root` | `Astro-BoostRootService`, daemon client, touch writer, display server, merged touch stream |
 | `library.rust` | JNI bridge into the Rust core |
 | `engine` | `EngineDocumentActivity` |
 | `security` | `IntegrityGuard` — signature / tamper checks |
@@ -109,4 +109,4 @@ references hard-coded in the smali still point at the right resources. 7 new IDs
 
 ## License
 
-The packaging, the build scripts and the notes in this repo are MIT (see `LICENSE`). The underlying application code remains the property of its original authors. Astro Star Next is a community customization; this repository does not claim ownership of the original decompiled sources.
+The packaging, the build scripts and the notes in this repo are MIT (see `LICENSE`). The underlying application code remains the property of its original authors. Astro-Boost is a community customization; this repository does not claim ownership of the original decompiled sources.
