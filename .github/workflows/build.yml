@@ -1,0 +1,37 @@
+name: build-apk
+
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: android-actions/setup-android@v3
+
+      - name: Install Android build-tools
+        run: |
+          yes | sdkmanager --licenses >/dev/null || true
+          sdkmanager "build-tools;35.0.0" >/dev/null
+          echo "BUILD_TOOLS=$ANDROID_HOME/build-tools/35.0.0" >> "$GITHUB_ENV"
+
+      - name: Fetch apktool
+        run: ./tools/get-apktool.sh
+
+      - name: Build, align, sign
+        run: ./tools/build.sh
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gamespace-apk
+          path: dist/app-signed.apk
+          if-no-files-found: error

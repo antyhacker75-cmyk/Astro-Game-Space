@@ -1,0 +1,94 @@
+.class public final synthetic Lcom/zkmnext/gamespace/internal/vn2;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/zkmnext/gamespace/internal/mt1;
+
+
+# instance fields
+.field public final synthetic i:B
+
+.field public final synthetic j:Lcom/zkmnext/gamespace/internal/ra1;
+
+.field public final synthetic k:J
+
+.field public final synthetic l:Lcom/zkmnext/gamespace/internal/um3;
+
+.field public final synthetic m:Lcom/zkmnext/gamespace/internal/xs1;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/zkmnext/gamespace/internal/ra1;JLcom/zkmnext/gamespace/internal/um3;Lcom/zkmnext/gamespace/internal/xs1;B)V
+    .locals 0
+
+    iput-byte p6, p0, Lcom/zkmnext/gamespace/internal/vn2;->i:B
+
+    iput-object p1, p0, Lcom/zkmnext/gamespace/internal/vn2;->j:Lcom/zkmnext/gamespace/internal/ra1;
+
+    iput-wide p2, p0, Lcom/zkmnext/gamespace/internal/vn2;->k:J
+
+    iput-object p4, p0, Lcom/zkmnext/gamespace/internal/vn2;->l:Lcom/zkmnext/gamespace/internal/um3;
+
+    iput-object p5, p0, Lcom/zkmnext/gamespace/internal/vn2;->m:Lcom/zkmnext/gamespace/internal/xs1;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 9
+
+    sget-object v0, Lcom/zkmnext/gamespace/internal/uo5;->a:Lcom/zkmnext/gamespace/internal/uo5;
+
+    iget-byte v1, p0, Lcom/zkmnext/gamespace/internal/vn2;->i:B
+
+    iget-object v5, p0, Lcom/zkmnext/gamespace/internal/vn2;->j:Lcom/zkmnext/gamespace/internal/ra1;
+
+    move-object v7, p1
+
+    check-cast v7, Lcom/zkmnext/gamespace/internal/ac2;
+
+    check-cast p2, Ljava/lang/Integer;
+
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    if-eqz v1, :cond_0
+
+    const/16 p1, 0x181
+
+    invoke-static {p1}, Lcom/zkmnext/gamespace/internal/dw3;->N(I)I
+
+    move-result v2
+
+    iget-wide v3, p0, Lcom/zkmnext/gamespace/internal/vn2;->k:J
+
+    iget-object v6, p0, Lcom/zkmnext/gamespace/internal/vn2;->m:Lcom/zkmnext/gamespace/internal/xs1;
+
+    iget-object v8, p0, Lcom/zkmnext/gamespace/internal/vn2;->l:Lcom/zkmnext/gamespace/internal/um3;
+
+    invoke-static/range {v2 .. v8}, Lcom/zkmnext/gamespace/internal/vb4;->l(IJLcom/zkmnext/gamespace/internal/ra1;Lcom/zkmnext/gamespace/internal/xs1;Lcom/zkmnext/gamespace/internal/ac2;Lcom/zkmnext/gamespace/internal/um3;)V
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p1, 0x1
+
+    invoke-static {p1}, Lcom/zkmnext/gamespace/internal/dw3;->N(I)I
+
+    move-result v2
+
+    iget-wide v3, p0, Lcom/zkmnext/gamespace/internal/vn2;->k:J
+
+    iget-object v6, p0, Lcom/zkmnext/gamespace/internal/vn2;->m:Lcom/zkmnext/gamespace/internal/xs1;
+
+    iget-object v8, p0, Lcom/zkmnext/gamespace/internal/vn2;->l:Lcom/zkmnext/gamespace/internal/um3;
+
+    invoke-static/range {v2 .. v8}, Lcom/zkmnext/gamespace/internal/co2;->a(IJLcom/zkmnext/gamespace/internal/ra1;Lcom/zkmnext/gamespace/internal/xs1;Lcom/zkmnext/gamespace/internal/ac2;Lcom/zkmnext/gamespace/internal/um3;)V
+
+    :goto_0
+    return-object v0
+.end method

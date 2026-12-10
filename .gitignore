@@ -1,0 +1,19 @@
+# build output
+dist/
+*.apk
+*.idsig
+
+# tooling pulled at build time
+tools/apktool.jar
+
+# local signing keys
+tools/*.keystore
+tools/*.jks
+
+# apktool scratch
+app/build/
+
+# IDE
+.idea/
+*.iml
+.gradle/

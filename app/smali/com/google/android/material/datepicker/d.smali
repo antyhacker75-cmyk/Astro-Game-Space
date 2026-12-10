@@ -1,0 +1,55 @@
+.class public final Lcom/google/android/material/datepicker/d;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroid/os/Parcelable$Creator;
+
+
+# virtual methods
+.method public final createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;
+    .locals 2
+
+    const-class p0, Lcom/google/android/material/datepicker/CalendarConstraints$DateValidator;
+
+    invoke-virtual {p0}, Ljava/lang/Class;->getClassLoader()Ljava/lang/ClassLoader;
+
+    move-result-object p0
+
+    invoke-virtual {p1, p0}, Landroid/os/Parcel;->readArrayList(Ljava/lang/ClassLoader;)Ljava/util/ArrayList;
+
+    move-result-object p0
+
+    invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
+
+    move-result p1
+
+    const/4 v0, 0x2
+
+    sget-object v1, Lcom/google/android/material/datepicker/CompositeDateValidator;->l:Lcom/google/android/material/datepicker/c;
+
+    if-eq p1, v0, :cond_0
+
+    const/4 v0, 0x1
+
+    if-ne p1, v0, :cond_0
+
+    sget-object v1, Lcom/google/android/material/datepicker/CompositeDateValidator;->k:Lcom/google/android/material/datepicker/b;
+
+    :cond_0
+    new-instance p1, Lcom/google/android/material/datepicker/CompositeDateValidator;
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-direct {p1, p0, v1}, Lcom/google/android/material/datepicker/CompositeDateValidator;-><init>(Ljava/util/ArrayList;Lcom/google/android/material/datepicker/e;)V
+
+    return-object p1
+.end method
+
+.method public final newArray(I)[Ljava/lang/Object;
+    .locals 0
+
+    new-array p0, p1, [Lcom/google/android/material/datepicker/CompositeDateValidator;
+
+    return-object p0
+.end method

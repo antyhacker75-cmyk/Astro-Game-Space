@@ -1,0 +1,23 @@
+.class public abstract synthetic Lcom/zkmnext/gamespace/internal/wv5;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# direct methods
+.method public static bridge synthetic a(Landroid/view/WindowInsetsController;)I
+    .locals 0
+
+    invoke-interface {p0}, Landroid/view/WindowInsetsController;->getSystemBarsAppearance()I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public static bridge synthetic b(Landroid/view/WindowInsetsController;I)V
+    .locals 0
+
+    invoke-interface {p0, p1}, Landroid/view/WindowInsetsController;->show(I)V
+
+    return-void
+.end method
