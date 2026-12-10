@@ -2015,7 +2015,7 @@
     const-string v0, "unknown"
 
     :cond_12
-    const-string v7, "ZKMNEXT GameSpace "
+    const-string v7, "Astro-Boost "
 
     invoke-virtual {v7, v0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
 

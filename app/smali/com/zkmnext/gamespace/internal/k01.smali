@@ -5546,7 +5546,7 @@
 
     sget-object v11, Lcom/zkmnext/gamespace/internal/op;->a:Lcom/zkmnext/gamespace/internal/v53;
 
-    const-string v11, "Offline ZKMNEXT GameSpace accounts. Each player has their own name, picture, playtime, achievements and decorations. Settings and games are shared on this phone."
+    const-string v11, "Offline Astro-Boost accounts. Each player has their own name, picture, playtime, achievements and decorations. Settings and games are shared on this phone."
 
     invoke-static {v11}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 

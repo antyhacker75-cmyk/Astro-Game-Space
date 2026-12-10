@@ -452,7 +452,7 @@
 
     sput v6, Lcom/zkmnext/gamespace/internal/gw4;->i:I
 
-    const-string v4, "ZKMNEXT capture"
+    const-string v4, "Astro-Boost capture"
 
     sget v7, Lcom/zkmnext/gamespace/internal/gw4;->g:I
 

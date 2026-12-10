@@ -189,7 +189,7 @@
 
     const/4 v9, 0x0
 
-    const-string v5, "Shows live CPU and GPU gauges (clock in MHz/GHz), the current mode pill (tap it to change Eco/Balance/Rise), status readings such as temperature, battery and FPS, shortcut buttons, quick apps and the plugin list. It works in landscape and portrait (9:16). The AI button and tips bar under the ZKMNEXT strip open this AI chat; they can be hidden in Game Space Center \u2192 AI Chat (AI chat in Energy Cube). Long mode names fit the pill automatically."
+    const-string v5, "Shows live CPU and GPU gauges (clock in MHz/GHz), the current mode pill (tap it to change Eco/Balance/Rise), status readings such as temperature, battery and FPS, shortcut buttons, quick apps and the plugin list. It works in landscape and portrait (9:16). The AI button and tips bar under the Astro-Boost strip open this AI chat; they can be hidden in Game Space Center \u2192 AI Chat (AI chat in Energy Cube). Long mode names fit the pill automatically."
 
     const-string v6, "energy-cube"
 

@@ -2246,7 +2246,7 @@
 
     const-string v16, "License"
 
-    const-string v17, "Proprietary software. All rights reserved by ZKMNEXT."
+    const-string v17, "Proprietary software. All rights reserved by Astro-Boost."
 
     const/16 v19, 0x0
 

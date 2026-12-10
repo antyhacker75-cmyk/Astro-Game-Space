@@ -227,7 +227,7 @@
 
     const-string v1, "User-Agent"
 
-    const-string v2, "ZKMNEXT-GameSpace-Wallpapers/1.0"
+    const-string v2, "Astro-Boost-GameSpace-Wallpapers/1.0"
 
     invoke-virtual {p0, v1, v2}, Ljava/net/URLConnection;->setRequestProperty(Ljava/lang/String;Ljava/lang/String;)V
 

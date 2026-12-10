@@ -330,7 +330,7 @@
 
     invoke-virtual {v13, v7}, Lcom/zkmnext/gamespace/internal/ac2;->d0(I)V
 
-    const-string v7, "ZKMNEXT Moments"
+    const-string v7, "Astro-Boost Moments"
 
     const-string v8, "Game Notes"
 

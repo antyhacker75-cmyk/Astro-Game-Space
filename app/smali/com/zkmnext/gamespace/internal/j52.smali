@@ -1137,7 +1137,7 @@
 
     const-string v10, "Custom watermark"
 
-    const-string v13, "ZKMNEXT GAME SPACE"
+    const-string v13, "ASTRO-BOOST"
 
     move-object/from16 v18, v14
 

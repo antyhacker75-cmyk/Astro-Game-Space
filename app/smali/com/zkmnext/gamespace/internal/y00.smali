@@ -4190,7 +4190,7 @@
 
     invoke-static {v3, v14, v10}, Lcom/zkmnext/gamespace/internal/hm5;->C(Lcom/zkmnext/gamespace/internal/mt1;Lcom/zkmnext/gamespace/internal/ac2;Ljava/lang/Object;)V
 
-    const-string v10, "ZKMNEXT avatars"
+    const-string v10, "Astro-Boost avatars"
 
     invoke-static {v10}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 

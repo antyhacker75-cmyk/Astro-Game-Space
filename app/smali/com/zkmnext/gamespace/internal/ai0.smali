@@ -421,7 +421,7 @@
 
     const v31, 0x3fffe
 
-    const-string v7, "Load ZKMNEXT FPSGO / GED preset"
+    const-string v7, "Load Astro-Boost FPSGO / GED preset"
 
     const/4 v8, 0x0
 

@@ -2283,7 +2283,7 @@
 
     iput v5, v0, Landroid/app/Notification;->icon:I
 
-    const-string v0, "ZKMNEXT \u00b7 Screen Extraction"
+    const-string v0, "Astro-Boost \u00b7 Screen Extraction"
 
     invoke-static {v0}, Lcom/zkmnext/gamespace/internal/wv3;->c(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
 

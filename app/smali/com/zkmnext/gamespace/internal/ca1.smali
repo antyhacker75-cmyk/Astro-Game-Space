@@ -551,7 +551,7 @@
 
     const-string v5, "Official releases"
 
-    const-string v6, "https://github.com/zuanvfx02/zkmnext-gamespace/releases"
+    const-string v6, "https://github.com/antyhacker75-cmyk/Astro-Game-Space/releases"
 
     invoke-direct {v0, v5, v6}, Lcom/zkmnext/gamespace/internal/m34;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 

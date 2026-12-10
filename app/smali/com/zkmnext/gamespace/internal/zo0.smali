@@ -722,7 +722,7 @@
 
     invoke-virtual {v9, v7}, Lcom/zkmnext/gamespace/internal/ac2;->q(Z)V
 
-    const-string v0, "Official Telegram spaces of ZKMNEXT GameSpace. Links open in Telegram or your browser."
+    const-string v0, "Official Telegram spaces of Astro-Boost. Links open in Telegram or your browser."
 
     const/4 v1, 0x0
 

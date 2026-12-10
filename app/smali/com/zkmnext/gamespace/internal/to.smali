@@ -42,7 +42,7 @@
 
     const-string v1, ".zip"
 
-    const-string v2, "ZKMNEXT-cover-"
+    const-string v2, "Astro-Boost-cover-"
 
     iget-object v3, p0, Lcom/zkmnext/gamespace/internal/to;->l:Lcom/zkmnext/gamespace/internal/fr3;
 

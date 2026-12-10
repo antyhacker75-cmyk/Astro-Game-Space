@@ -2935,7 +2935,7 @@
 
     new-instance v1, Ljava/lang/StringBuilder;
 
-    const-string v0, "ZKMNEXT GameSpace diagnostic report\n"
+    const-string v0, "Astro-Boost diagnostic report\n"
 
     invoke-direct {v1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 

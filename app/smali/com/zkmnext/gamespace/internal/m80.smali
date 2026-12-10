@@ -1314,7 +1314,7 @@
 
     const-string v21, "GameSpace group"
 
-    const-string v22, "Discuss ZKMNEXT GameSpace"
+    const-string v22, "Discuss Astro-Boost"
 
     const/16 v24, 0x0
 

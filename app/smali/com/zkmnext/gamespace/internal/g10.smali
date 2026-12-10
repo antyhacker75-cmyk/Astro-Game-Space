@@ -15045,7 +15045,7 @@
 
     const v40, 0x1fffa
 
-    const-string v16, "ZKMNEXT"
+    const-string v16, "ASTRO-BOOST"
 
     const/16 v17, 0x0
 

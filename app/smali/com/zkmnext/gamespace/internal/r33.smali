@@ -1574,7 +1574,7 @@
 
     const-string v2, "User-Agent"
 
-    const-string v3, "ZKMNEXT-GameSpace-Languages/1.0"
+    const-string v3, "Astro-Boost-GameSpace-Languages/1.0"
 
     invoke-virtual {p1, v2, v3}, Ljava/net/URLConnection;->setRequestProperty(Ljava/lang/String;Ljava/lang/String;)V
 

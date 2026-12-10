@@ -2308,7 +2308,7 @@
     throw p2
 
     :cond_8
-    const-string p1, "This is not a ZKMNEXT GameSpace account file."
+    const-string p1, "This is not a Astro-Boost account file."
 
     new-instance p2, Ljava/lang/IllegalArgumentException;
 

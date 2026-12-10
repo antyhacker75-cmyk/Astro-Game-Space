@@ -7772,7 +7772,7 @@
     :cond_6
     new-instance v8, Ljava/lang/StringBuilder;
 
-    const-string v9, "ZKMNEXT GameSpace "
+    const-string v9, "Astro-Boost "
 
     invoke-direct {v8, v9}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 

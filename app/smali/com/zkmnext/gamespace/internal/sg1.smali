@@ -8262,7 +8262,7 @@
 
     const-string v1, "Releases"
 
-    const-string v2, "github.com/zuanvfx02/zkmnext-gamespace"
+    const-string v2, "github.com/antyhacker75-cmyk/Astro-Game-Space"
 
     const/4 v4, 0x0
 
@@ -8416,7 +8416,7 @@
 
     const-string v1, "GameSpace group"
 
-    const-string v2, "Discuss ZKMNEXT GameSpace"
+    const-string v2, "Discuss Astro-Boost"
 
     const/4 v4, 0x0
 

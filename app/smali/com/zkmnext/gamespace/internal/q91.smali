@@ -121,7 +121,7 @@
     :pswitch_4
     sget-object v1, Lcom/zkmnext/gamespace/internal/uo5;->a:Lcom/zkmnext/gamespace/internal/uo5;
 
-    const-string v0, "https://github.com/zuanvfx02/zkmnext-gamespace/graphs/contributors"
+    const-string v0, "https://github.com/antyhacker75-cmyk/Astro-Game-Space/graphs/contributors"
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -445,7 +445,7 @@
     :pswitch_a
     sget-object v1, Lcom/zkmnext/gamespace/internal/uo5;->a:Lcom/zkmnext/gamespace/internal/uo5;
 
-    const-string v0, "https://github.com/zuanvfx02/zkmnext-gamespace/releases"
+    const-string v0, "https://github.com/antyhacker75-cmyk/Astro-Game-Space/releases"
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 

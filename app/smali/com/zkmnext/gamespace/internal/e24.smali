@@ -3213,7 +3213,7 @@
 
     invoke-static/range {v0 .. v9}, Lcom/zkmnext/gamespace/internal/sg1;->b(Lcom/zkmnext/gamespace/internal/um3;Lcom/zkmnext/gamespace/internal/xs;Lcom/zkmnext/gamespace/internal/zs;Lcom/zkmnext/gamespace/internal/j;IILcom/zkmnext/gamespace/internal/lh0;Lcom/zkmnext/gamespace/internal/ac2;II)V
 
-    const-string v0, "Packs come from the official ZKMNEXT GameSpace Packs releases. Each download is checked (size and SHA-256) and installed automatically as a character, MTP dialogs or barrage nameplates. Import ZIP installs a pack you already have."
+    const-string v0, "Packs come from the official Astro-Boost Packs releases. Each download is checked (size and SHA-256) and installed automatically as a character, MTP dialogs or barrage nameplates. Import ZIP installs a pack you already have."
 
     invoke-static {v0}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 

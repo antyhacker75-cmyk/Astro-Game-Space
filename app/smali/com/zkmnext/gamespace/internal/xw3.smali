@@ -589,7 +589,7 @@
 
     invoke-virtual {v7, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string v1, " from ZKMNEXT. Tap one to download or apply."
+    const-string v1, " from Astro-Boost. Tap one to download or apply."
 
     invoke-virtual {v7, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 

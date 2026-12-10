@@ -6678,7 +6678,7 @@
 
     const v28, 0x3ffe8
 
-    const-string v4, "ZKMNEXT"
+    const-string v4, "ASTRO-BOOST"
 
     const/4 v10, 0x0
 

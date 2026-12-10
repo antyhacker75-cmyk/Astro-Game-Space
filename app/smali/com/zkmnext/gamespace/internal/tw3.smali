@@ -7911,7 +7911,7 @@
 
     invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setLetterSpacing(F)V
 
-    const-string v1, "ZKMNEXT GAME SPACE"
+    const-string v1, "ASTRO-BOOST"
 
     const/high16 v2, 0x44700000    # 960.0f
 

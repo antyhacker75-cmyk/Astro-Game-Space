@@ -245,7 +245,7 @@
 
     iput v6, v7, Landroid/app/Notification;->icon:I
 
-    const-string v6, "ZKMNEXT GameSpace "
+    const-string v6, "Astro-Boost "
 
     invoke-virtual {v6, p1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
 

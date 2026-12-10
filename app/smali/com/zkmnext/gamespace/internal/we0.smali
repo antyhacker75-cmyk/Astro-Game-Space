@@ -758,7 +758,7 @@
 
     const v34, 0x1fffa
 
-    const-string v10, "Shown while ZKMNEXT music is running"
+    const-string v10, "Shown while Astro-Boost music is running"
 
     const-wide/16 v14, 0x0
 

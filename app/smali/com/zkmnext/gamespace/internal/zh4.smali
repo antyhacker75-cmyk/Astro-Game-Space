@@ -2961,7 +2961,7 @@
 
     invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    const-string v2, "Turn on ZKMNEXT Magnification in Accessibility, then tap S again"
+    const-string v2, "Turn on Astro-Boost Magnification in Accessibility, then tap S again"
 
     invoke-static {v2}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 

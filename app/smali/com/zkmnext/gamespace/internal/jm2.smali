@@ -1148,7 +1148,7 @@
     :cond_6
     sget-object v4, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
 
-    const-string v8, "ZKMNEXT"
+    const-string v8, "ASTRO-BOOST"
 
     invoke-virtual {v8, v4}, Ljava/lang/String;->toUpperCase(Ljava/util/Locale;)Ljava/lang/String;
 

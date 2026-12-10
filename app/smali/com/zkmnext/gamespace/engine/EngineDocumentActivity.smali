@@ -230,7 +230,7 @@
     :try_start_1
     iget-object p1, v3, Lcom/zkmnext/gamespace/engine/EngineDocumentActivity;->G:Lcom/zkmnext/gamespace/internal/y4;
 
-    const-string v0, "ZKMNEXT-Engine-timeline.md"
+    const-string v0, "Astro-Boost-Engine-timeline.md"
 
     invoke-virtual {p1, v0}, Lcom/zkmnext/gamespace/internal/y4;->E0(Ljava/lang/Object;)V
 
@@ -242,14 +242,14 @@
     throw v4
 
     :cond_4
-    const-string p1, "ZKMNEXT-Engine-diagnostics.json"
+    const-string p1, "Astro-Boost-Engine-diagnostics.json"
 
     invoke-virtual {v0, p1}, Lcom/zkmnext/gamespace/internal/y4;->E0(Ljava/lang/Object;)V
 
     goto :goto_1
 
     :cond_5
-    const-string p1, "ZKMNEXT-Engine-profile-pack.json"
+    const-string p1, "Astro-Boost-Engine-profile-pack.json"
 
     invoke-virtual {v0, p1}, Lcom/zkmnext/gamespace/internal/y4;->E0(Ljava/lang/Object;)V
 

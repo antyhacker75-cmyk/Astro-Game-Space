@@ -7445,7 +7445,7 @@
 
     const v28, 0x3ffaa
 
-    const-string v4, "ZKMNEXT Engine"
+    const-string v4, "Astro-Boost Engine"
 
     const/4 v5, 0x0
 

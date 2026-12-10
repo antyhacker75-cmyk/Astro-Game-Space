@@ -191,7 +191,7 @@
 
     const-string v2, "watermark_text"
 
-    const-string v4, "ZKMNEXT GAME SPACE"
+    const-string v4, "ASTRO-BOOST"
 
     invoke-interface {p0, v2, v4}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
@@ -10814,7 +10814,7 @@
 
     const-wide/16 v2, 0x0
 
-    const-string v5, "Offline ZKMNEXT GameSpace accounts. Nothing leaves the phone unless you export a player."
+    const-string v5, "Offline Astro-Boost accounts. Nothing leaves the phone unless you export a player."
 
     move-object v4, v10
 

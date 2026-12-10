@@ -1017,7 +1017,7 @@
 
     new-instance v1, Landroid/media/session/MediaSession;
 
-    const-string v2, "ZKMNEXT BGM"
+    const-string v2, "Astro-Boost BGM"
 
     invoke-direct {v1, p0, v2}, Landroid/media/session/MediaSession;-><init>(Landroid/content/Context;Ljava/lang/String;)V
 

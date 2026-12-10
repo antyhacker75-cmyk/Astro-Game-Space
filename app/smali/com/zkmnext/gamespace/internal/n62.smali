@@ -208,7 +208,7 @@
 
     const-string v2, "AI chat in Energy Cube"
 
-    const-string v3, "Show the AI button and tips bar under the ZKMNEXT strip"
+    const-string v3, "Show the AI button and tips bar under the Astro-Boost strip"
 
     const/4 v5, 0x0
 

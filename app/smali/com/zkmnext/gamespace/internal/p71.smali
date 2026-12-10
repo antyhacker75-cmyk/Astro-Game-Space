@@ -623,7 +623,7 @@
 
     move-object/from16 v18, v13
 
-    const-string v13, "ZKMNEXT GameSpace"
+    const-string v13, "Astro-Boost"
 
     move-object/from16 v19, v15
 
@@ -735,7 +735,7 @@
 
     move-object/from16 v33, v12
 
-    const-string v12, "ZKMNEXT GameSpace"
+    const-string v12, "Astro-Boost"
 
     const/4 v13, 0x0
 

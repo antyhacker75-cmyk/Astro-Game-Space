@@ -1470,7 +1470,7 @@
 
     const-string v5, "Replay intro"
 
-    const-string v6, "Replay the ZKMNEXT welcome guide"
+    const-string v6, "Replay the Astro-Boost welcome guide"
 
     invoke-static/range {v1 .. v6}, Lcom/zkmnext/gamespace/internal/qd1;->c(ILcom/zkmnext/gamespace/internal/xs1;Lcom/zkmnext/gamespace/internal/ac2;Lcom/zkmnext/gamespace/internal/qu2;Ljava/lang/String;Ljava/lang/String;)V
 

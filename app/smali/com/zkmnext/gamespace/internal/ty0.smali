@@ -916,7 +916,7 @@
     const/4 v12, 0x0
 
     :goto_0
-    const-string v13, "ZKMNEXT"
+    const-string v13, "ASTRO-BOOST"
 
     if-ge v12, v5, :cond_2
 

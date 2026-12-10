@@ -3799,7 +3799,7 @@
     :cond_e
     sget-boolean v5, Lcom/zkmnext/gamespace/internal/t92;->e:Z
 
-    const-string v5, "ZKMNEXT playlist"
+    const-string v5, "Astro-Boost playlist"
 
     invoke-static {v5}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4957,7 +4957,7 @@
 
     const/16 v12, 0x10
 
-    const-string v0, "ZKMNEXT"
+    const-string v0, "ASTRO-BOOST"
 
     move-wide/from16 v81, v4
 

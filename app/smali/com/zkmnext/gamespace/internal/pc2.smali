@@ -17,7 +17,7 @@
 
     new-instance v0, Lcom/zkmnext/gamespace/internal/i;
 
-    const-string v1, "zuanvfx02"
+    const-string v1, "antyhacker75-cmyk"
 
     const-string v2, ""
 

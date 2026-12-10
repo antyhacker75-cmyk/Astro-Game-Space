@@ -2916,7 +2916,7 @@
 
     invoke-virtual {v5, v4}, Lcom/zkmnext/gamespace/internal/ac2;->d0(I)V
 
-    const-string v4, "A new version of ZKMNEXT Game Space is available."
+    const-string v4, "A new version of Astro-Boost is available."
 
     invoke-static {v4}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 

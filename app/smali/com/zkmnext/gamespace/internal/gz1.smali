@@ -13412,7 +13412,7 @@
 
     if-nez v0, :cond_0
 
-    const-string v0, "ZKMNEXT"
+    const-string v0, "ASTRO-BOOST"
 
     invoke-virtual {p4, v0}, Lcom/zkmnext/gamespace/internal/ac2;->g(Ljava/lang/Object;)Z
 

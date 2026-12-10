@@ -2979,7 +2979,7 @@
     const/4 v14, 0x0
 
     :cond_6
-    const-string v11, "ZKMNEXT sensitivity wheel"
+    const-string v11, "Astro-Boost sensitivity wheel"
 
     if-eqz v14, :cond_7
 

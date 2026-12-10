@@ -349,7 +349,7 @@
 
     sget-object v1, Lcom/zkmnext/gamespace/internal/uo5;->a:Lcom/zkmnext/gamespace/internal/uo5;
 
-    const-string v0, "https://github.com/zuanvfx02/zkmnext-gamespace/releases"
+    const-string v0, "https://github.com/antyhacker75-cmyk/Astro-Game-Space/releases"
 
     invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 

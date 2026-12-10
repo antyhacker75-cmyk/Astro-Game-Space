@@ -172,7 +172,7 @@
 
     if-ne v6, v7, :cond_3
 
-    const-string v6, "#!/system/bin/sh\n# ZKMNEXT GameSpace backend daemon. Written by GameSpace; removed when backend mode is turned off.\nuntil [ \"$(getprop sys.boot_completed)\" = 1 ]; do sleep 3; done\nsleep 8\n"
+    const-string v6, "#!/system/bin/sh\n# Astro-Boost backend daemon. Written by GameSpace; removed when backend mode is turned off.\nuntil [ \"$(getprop sys.boot_completed)\" = 1 ]; do sleep 3; done\nsleep 8\n"
 
     const-string v7, "\n"
 

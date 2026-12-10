@@ -812,7 +812,7 @@
 
     move/from16 v36, v9
 
-    const-string v9, "ZKMNEXT BOOST"
+    const-string v9, "ASTRO BOOST"
 
     const/16 v17, 0x0
 

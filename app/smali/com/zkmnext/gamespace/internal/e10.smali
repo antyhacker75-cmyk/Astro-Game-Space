@@ -6631,7 +6631,7 @@
     goto :goto_a
 
     :cond_14
-    const-string v26, "ZKMNEXT playlist"
+    const-string v26, "Astro-Boost playlist"
 
     :cond_15
     :goto_a

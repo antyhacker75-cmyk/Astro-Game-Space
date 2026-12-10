@@ -372,7 +372,7 @@
 
     new-instance v7, Lcom/zkmnext/gamespace/internal/m34;
 
-    const-string v8, "ZKMNEXT"
+    const-string v8, "ASTRO-BOOST"
 
     invoke-direct {v7, v8, v0}, Lcom/zkmnext/gamespace/internal/m34;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 

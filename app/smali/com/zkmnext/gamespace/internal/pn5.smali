@@ -6889,7 +6889,7 @@
 
     check-cast v0, Landroid/content/ClipboardManager;
 
-    const-string v1, "ZKMNEXT AI"
+    const-string v1, "Astro-Boost AI"
 
     invoke-static {v1, p1}, Landroid/content/ClipData;->newPlainText(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Landroid/content/ClipData;
 
@@ -11345,7 +11345,7 @@
 
     const v35, 0x3bfa8
 
-    const-string v11, "ZKMNEXT AI"
+    const-string v11, "Astro-Boost AI"
 
     const/16 v17, 0x0
 

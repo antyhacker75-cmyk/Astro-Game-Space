@@ -12232,7 +12232,7 @@
 
     const v50, 0x1ffbe
 
-    const-string v26, "ZKMNEXT playlist"
+    const-string v26, "Astro-Boost playlist"
 
     const/16 v27, 0x0
 

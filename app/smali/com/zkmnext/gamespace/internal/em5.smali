@@ -284,14 +284,14 @@
 
     const-string v3, "GitHub answered HTTP "
 
-    const-string v4, "ZKMNEXT-GameSpace/"
+    const-string v4, "Astro-Boost/"
 
     const/4 v5, 0x0
 
     :try_start_0
     new-instance v6, Ljava/net/URL;
 
-    const-string v7, "https://api.github.com/repos/zuanvfx02/zkmnext-gamespace/releases/latest"
+    const-string v7, "https://api.github.com/repos/antyhacker75-cmyk/Astro-Game-Space/releases/latest"
 
     invoke-direct {v6, v7}, Ljava/net/URL;-><init>(Ljava/lang/String;)V
 
@@ -1728,7 +1728,7 @@
     :cond_3
     if-nez v12, :cond_4
 
-    const-string v12, "https://github.com/zuanvfx02/zkmnext-gamespace/releases"
+    const-string v12, "https://github.com/antyhacker75-cmyk/Astro-Game-Space/releases"
 
     :cond_4
     new-instance v7, Lcom/zkmnext/gamespace/internal/sj5;
@@ -1954,7 +1954,7 @@
     :cond_7
     if-nez p0, :cond_8
 
-    const-string p0, "https://github.com/zuanvfx02/zkmnext-gamespace/releases"
+    const-string p0, "https://github.com/antyhacker75-cmyk/Astro-Game-Space/releases"
 
     :cond_8
     invoke-virtual {v0, v6}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
@@ -2158,7 +2158,7 @@
 
     const-string v0, "watermark_text"
 
-    const-string v1, "ZKMNEXT GAME SPACE"
+    const-string v1, "ASTRO-BOOST"
 
     invoke-interface {p0, v0, v1}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 

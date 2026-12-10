@@ -293,7 +293,7 @@
 
     new-instance v8, Ljava/lang/StringBuilder;
 
-    const-string v11, "ZKMNEXT Game Space  \u00b7  "
+    const-string v11, "Astro-Boost  \u00b7  "
 
     invoke-direct {v8, v11}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -442,7 +442,7 @@
 
     invoke-virtual {v7, v8}, Lcom/zkmnext/gamespace/internal/ac2;->d0(I)V
 
-    const-string v8, "A new version of ZKMNEXT Game Space is available."
+    const-string v8, "A new version of Astro-Boost is available."
 
     invoke-static {v8}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 

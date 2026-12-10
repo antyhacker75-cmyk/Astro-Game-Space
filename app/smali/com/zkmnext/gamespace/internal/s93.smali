@@ -891,7 +891,7 @@
 
     const-string v4, "License"
 
-    const-string v5, "ZKMNEXT GameSpace is proprietary, closed-source software. Copyright (c) 2025-2026 ZKMNEXT (zuanvfx02). All rights reserved. You may install and use the official APK on your own devices for personal, non-commercial use."
+    const-string v5, "Astro-Boost is proprietary, closed-source software. Copyright (c) 2025-2026 Astro-Boost (zuanvfx02). All rights reserved. You may install and use the official APK on your own devices for personal, non-commercial use."
 
     invoke-direct {v3, v4, v5, v13, v14}, Lcom/zkmnext/gamespace/internal/ed2;-><init>(Ljava/lang/String;Ljava/lang/String;BZ)V
 
@@ -923,7 +923,7 @@
 
     const-string v8, "No warranty"
 
-    const-string v9, "GameSpace is provided as is, without any warranty, to the extent the law allows. ZKMNEXT is not liable for damage, data loss or bans that come from using it."
+    const-string v9, "GameSpace is provided as is, without any warranty, to the extent the law allows. Astro-Boost is not liable for damage, data loss or bans that come from using it."
 
     invoke-direct {v7, v8, v9, v13, v14}, Lcom/zkmnext/gamespace/internal/ed2;-><init>(Ljava/lang/String;Ljava/lang/String;BZ)V
 
@@ -963,7 +963,7 @@
 
     const-string v17, "Terms of use & license"
 
-    const-string v18, "Proprietary software. All rights reserved by ZKMNEXT."
+    const-string v18, "Proprietary software. All rights reserved by Astro-Boost."
 
     invoke-direct/range {v15 .. v20}, Lcom/zkmnext/gamespace/internal/r93;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/zkmnext/gamespace/internal/qu2;Ljava/util/List;)V
 

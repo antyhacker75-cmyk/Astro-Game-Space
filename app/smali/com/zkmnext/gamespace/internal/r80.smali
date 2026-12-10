@@ -2132,12 +2132,12 @@
 
     const-string v0, "GitHub answered HTTP "
 
-    const-string v6, "ZKMNEXT-GameSpace/"
+    const-string v6, "Astro-Boost/"
 
     :try_start_2
     new-instance v8, Ljava/net/URL;
 
-    const-string v11, "https://api.github.com/repos/zuanvfx02/zkmnext-gamespace/releases?per_page=10"
+    const-string v11, "https://api.github.com/repos/antyhacker75-cmyk/Astro-Game-Space/releases?per_page=10"
 
     invoke-direct {v8, v11}, Ljava/net/URL;-><init>(Ljava/lang/String;)V
 

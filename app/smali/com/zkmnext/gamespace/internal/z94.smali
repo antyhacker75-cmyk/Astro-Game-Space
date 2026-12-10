@@ -29,7 +29,7 @@
 
     const-string v1, "Nothing is collected"
 
-    const-string v2, "ZKMNEXT Game Space does not collect, upload, sell or share any personal data. There is no account, no sign-in, no ads, no analytics, no tracker and no crash-reporting service."
+    const-string v2, "Astro-Boost does not collect, upload, sell or share any personal data. There is no account, no sign-in, no ads, no analytics, no tracker and no crash-reporting service."
 
     const/4 v9, 0x1
 
@@ -93,7 +93,7 @@
 
     const-string v10, "Changes and contact"
 
-    const-string v11, "If this policy changes, the new version ships with the app update. Questions: open an issue at github.com/zuanvfx02/zkmnext-gamespace."
+    const-string v11, "If this policy changes, the new version ships with the app update. Questions: open an issue at github.com/antyhacker75-cmyk/Astro-Game-Space."
 
     invoke-direct {v7, v10, v11, v12, v8}, Lcom/zkmnext/gamespace/internal/ed2;-><init>(Ljava/lang/String;Ljava/lang/String;BZ)V
 

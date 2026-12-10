@@ -329,7 +329,7 @@
 
     const/4 v4, 0x1
 
-    const-string v0, "This is not a ZKMNEXT profile."
+    const-string v0, "This is not a Astro-Boost profile."
 
     if-eqz v2, :cond_1
 
@@ -349,7 +349,7 @@
 
     if-le v0, v4, :cond_0
 
-    const-string v0, "This profile was made by a newer app version. Update ZKMNEXT first."
+    const-string v0, "This profile was made by a newer app version. Update Astro-Boost first."
 
     goto :goto_0
 

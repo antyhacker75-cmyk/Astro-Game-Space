@@ -424,7 +424,7 @@
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    const-string p1, "Your favorite game is based on lifetime playtime in ZKMNEXT."
+    const-string p1, "Your favorite game is based on lifetime playtime in Astro-Boost."
 
     invoke-interface {p0, p1}, Lcom/zkmnext/gamespace/internal/it1;->e(Ljava/lang/Object;)Ljava/lang/Object;
 

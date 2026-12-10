@@ -260,7 +260,7 @@
 
     if-eqz v2, :cond_6
 
-    const-string v0, "ZKMNEXT GAME SPACE"
+    const-string v0, "ASTRO-BOOST"
 
     :cond_6
     const/16 v2, 0xe

@@ -170,7 +170,7 @@
 
     const v32, 0x1ffba
 
-    const-string v8, "ZKMNEXT"
+    const-string v8, "ASTRO-BOOST"
 
     const/4 v9, 0x0
 

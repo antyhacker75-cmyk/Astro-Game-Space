@@ -42,7 +42,7 @@
 
     const-string v1, "-apps.zip"
 
-    const-string v2, "ZKMNEXT-covers-"
+    const-string v2, "Astro-Boost-covers-"
 
     const-string v3, "Could not open Gallery on this device. Try picking via File."
 

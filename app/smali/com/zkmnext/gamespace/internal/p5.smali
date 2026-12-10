@@ -1376,7 +1376,7 @@
     :pswitch_13
     iget-object p0, p0, Lcom/zkmnext/gamespace/internal/p5;->j:Landroid/content/Context;
 
-    const-string v0, "https://github.com/zuanvfx02/zkmnext-gamespace/releases"
+    const-string v0, "https://github.com/antyhacker75-cmyk/Astro-Game-Space/releases"
 
     invoke-static {p0, v0}, Lcom/zkmnext/gamespace/internal/q00;->d(Landroid/content/Context;Ljava/lang/String;)V
 

@@ -226,7 +226,7 @@
 
     const/16 v28, 0x18
 
-    const-string v19, "Load ZKMNEXT FPSGO / GED preset"
+    const-string v19, "Load Astro-Boost FPSGO / GED preset"
 
     const/16 v23, 0x0
 

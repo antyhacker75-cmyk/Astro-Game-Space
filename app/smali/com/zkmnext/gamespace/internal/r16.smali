@@ -1197,7 +1197,7 @@
     :try_start_0
     const-string v2, "module.prop"
 
-    const-string v3, "id=gamespace_zygisk\nname=GameSpace Zygisk\nversion=1.2\nversionCode=3\nauthor=ZKMNEXT\ndescription=GameSpace: per-game device profile (the phone model a game sees). Changes no game file or game code. Managed from GameSpace.\n"
+    const-string v3, "id=gamespace_zygisk\nname=GameSpace Zygisk\nversion=1.2\nversionCode=3\nauthor=Astro-Boost\ndescription=GameSpace: per-game device profile (the phone model a game sees). Changes no game file or game code. Managed from GameSpace.\n"
 
     invoke-static {v1, v2, v3}, Lcom/zkmnext/gamespace/internal/r16;->k(Ljava/util/zip/ZipOutputStream;Ljava/lang/String;Ljava/lang/String;)V
 

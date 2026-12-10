@@ -1962,7 +1962,7 @@
 
     const v36, 0x3fffe
 
-    const-string v12, "Manage ZKMNEXT playlist"
+    const-string v12, "Manage Astro-Boost playlist"
 
     const/4 v13, 0x0
 

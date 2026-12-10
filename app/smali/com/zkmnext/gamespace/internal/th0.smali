@@ -2010,7 +2010,7 @@
 
     if-eqz v1, :cond_3c
 
-    const-string v1, "Statistics use sessions recorded by ZKMNEXT. Earlier unrecorded daily history is not estimated."
+    const-string v1, "Statistics use sessions recorded by Astro-Boost. Earlier unrecorded daily history is not estimated."
 
     invoke-static {v1}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 

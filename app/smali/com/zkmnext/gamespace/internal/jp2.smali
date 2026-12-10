@@ -2663,7 +2663,7 @@
 
     const-string v11, "settingsmenu:5"
 
-    const-string v13, "Download packs opens the official ZKMNEXT GameSpace Packs releases. Pick a pack, choose parts if it is split, and it downloads, checks SHA-256 and installs by itself. Import ZIP installs a pack file you already have."
+    const-string v13, "Download packs opens the official Astro-Boost Packs releases. Pick a pack, choose parts if it is split, and it downloads, checks SHA-256 and installs by itself. Import ZIP installs a pack file you already have."
 
     const-string v14, "Packs"
 

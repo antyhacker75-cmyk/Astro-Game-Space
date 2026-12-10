@@ -17,7 +17,7 @@
 
 .field private static final Companion:Lcom/zkmnext/gamespace/library/root/TouchSenseInput$Companion;
 
-.field public static final LABEL:Ljava/lang/String; = "ZKMNEXT touch sensitivity"
+.field public static final LABEL:Ljava/lang/String; = "Astro-Boost touch sensitivity"
     .annotation runtime Ljava/lang/Deprecated;
     .end annotation
 .end field
@@ -2584,7 +2584,7 @@
     const/4 v10, 0x0
 
     :goto_1
-    const-string v2, "ZKMNEXT touch sensitivity"
+    const-string v2, "Astro-Boost touch sensitivity"
 
     if-eqz v10, :cond_5
 

@@ -3059,7 +3059,7 @@
 
     if-eqz v2, :cond_14
 
-    const-string v3, "ZKMNEXT profile"
+    const-string v3, "Astro-Boost profile"
 
     invoke-static {v3, v0}, Landroid/content/ClipData;->newPlainText(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Landroid/content/ClipData;
 

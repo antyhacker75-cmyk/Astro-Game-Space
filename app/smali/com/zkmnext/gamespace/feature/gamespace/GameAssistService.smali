@@ -1899,7 +1899,7 @@
 
     iput v2, v5, Landroid/app/Notification;->icon:I
 
-    const-string v2, "ZKMNEXT \u00b7 Game Assist"
+    const-string v2, "Astro-Boost \u00b7 Game Assist"
 
     invoke-static {v2}, Lcom/zkmnext/gamespace/internal/wv3;->c(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
 

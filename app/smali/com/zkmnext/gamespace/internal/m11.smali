@@ -671,7 +671,7 @@
 
     const/16 v28, 0x34
 
-    const-string v18, "ZKMNEXT GameSpace Packs \u00b7 independent character and MTP releases"
+    const-string v18, "Astro-Boost Packs \u00b7 independent character and MTP releases"
 
     const-wide/16 v21, 0x0
 

@@ -1633,7 +1633,7 @@
 
     move-result-object v0
 
-    const-string v3, "Create your offline ZKMNEXT GameSpace account, or bring the one you already have."
+    const-string v3, "Create your offline Astro-Boost account, or bring the one you already have."
 
     invoke-static {v3}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 

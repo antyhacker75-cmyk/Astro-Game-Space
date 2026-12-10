@@ -506,7 +506,7 @@
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    const-string v1, "ZKMNEXT"
+    const-string v1, "ASTRO-BOOST"
 
     invoke-static {v0, v1}, Lcom/zkmnext/gamespace/internal/qt4;->d(Lcom/zkmnext/gamespace/internal/st4;Ljava/lang/String;)V
 

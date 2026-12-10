@@ -2697,7 +2697,7 @@
 
     iput v13, v3, Landroid/app/Notification;->icon:I
 
-    const-string v3, "ZKMNEXT \u00b7 AI Trigger"
+    const-string v3, "Astro-Boost \u00b7 AI Trigger"
 
     invoke-static {v3}, Lcom/zkmnext/gamespace/internal/wv3;->c(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
 

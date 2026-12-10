@@ -27736,7 +27736,7 @@
 
     const-string v7, "ZuanVFX02"
 
-    const-string v8, "Official English interface text for ZKMNEXT GameSpace. Start every translation from this file."
+    const-string v8, "Official English interface text for Astro-Boost. Start every translation from this file."
 
     const-string v4, "English"
 
@@ -31040,7 +31040,7 @@
 
     const-string v19, "ZuanVFX02"
 
-    const-string v20, "Official English interface text for ZKMNEXT GameSpace. Start every translation from this file."
+    const-string v20, "Official English interface text for Astro-Boost. Start every translation from this file."
 
     const-string v16, "English"
 

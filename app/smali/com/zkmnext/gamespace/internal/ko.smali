@@ -186,7 +186,7 @@
 
     const/16 v19, 0x3f4
 
-    const-string v7, "ZKMNEXT GameSpace"
+    const-string v7, "Astro-Boost"
 
     const/4 v8, 0x0
 
