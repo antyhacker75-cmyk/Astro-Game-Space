@@ -1,7 +1,6 @@
-# GameSpace 1.7.0 — decompiled source
+# Astro Star Next 1.7.0 — customized Game Space build
 
-Reconstructed source tree for **`com.zkmnext.gamespace` 1.7.0**, recovered from the released APK so the app can be
-built, read and modified without the original build environment.
+Customized source tree for **Astro Star Next** (based on `com.zkmnext.gamespace` 1.7.0), recovered from the released APK so the app can be built, read and modified without the original build environment.
 
 | | |
 |---|---|
@@ -14,11 +13,11 @@ built, read and modified without the original build environment.
 
 ## Maintainer
 
-Maintained by [Astro Renz](https://github.com/antyhacker75-cmyk). For project updates, source changes and support, visit the [maintainer profile](https://github.com/antyhacker75-cmyk).
+Maintainer: [antyhacker75-cmyk](https://github.com/antyhacker75-cmyk). This repository is the Astro Star Next customization of the original Game Space project.
 
 ## What it is
 
-A game companion / overlay app. Compose UI on top of a set of foreground `Service`s that draw overlays over the
+Astro Star Next is a game companion / overlay app. Compose UI on top of a set of foreground `Service`s that draw overlays over the
 running game: crosshair, gyro manipulation, shoulder-button touch targets, FPS/system/temperature monitors, screen
 recording + instant replay, floating memo, character overlay, plus an AI chat/attach feature. Privileged work
 (capture, injected touch) is delegated through a Shizuku / Axeron / root bridge.
@@ -110,6 +109,4 @@ references hard-coded in the smali still point at the right resources. 7 new IDs
 
 ## License
 
-The packaging, the build scripts and the notes in this repo are MIT (see `LICENSE`). The application code itself is
-the property of its original authors — this is a decompiled snapshot published for study and modification, with no
-claim of ownership over the decompiled sources.
+The packaging, the build scripts and the notes in this repo are MIT (see `LICENSE`). The underlying application code remains the property of its original authors. Astro Star Next is a community customization; this repository does not claim ownership of the original decompiled sources.
