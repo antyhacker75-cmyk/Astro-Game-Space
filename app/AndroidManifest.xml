@@ -159,7 +159,7 @@
         <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.GameAssistService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User-started game session pull counter, region preview, image-match trigger and swipe wheel; stops on game exit"/>
         </service>
-        <service android:exported="true" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.GameDetectorService" android:permission="android.permission.INTERACT_ACROSS_USERS_FULL">
+        <service android:exported="true" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.GameDetectorService" android:permission="android.permission.INTERACT_ACROSS_USERS_FULL">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="Game detection and app usage tracking"/>
         </service>
         <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.GameBarService">
