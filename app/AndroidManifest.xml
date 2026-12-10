@@ -131,7 +131,7 @@
         <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.OptimizeOverlayService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User-requested game optimization progress and result overlay"/>
         </service>
-        <service android:exported="true" android:label="ZKMNEXT Magnification" android:name="com.zkmnext.gamespace.feature.gamespace.GameMagnificationService" android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+        <service android:exported="true" android:label="Astro-Boost Magnification" android:name="com.zkmnext.gamespace.feature.gamespace.GameMagnificationService" android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
             <intent-filter>
                 <action android:name="android.accessibilityservice.AccessibilityService"/>
             </intent-filter>
