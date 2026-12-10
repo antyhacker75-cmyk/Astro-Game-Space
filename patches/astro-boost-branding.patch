@@ -255,3 +255,4 @@ index f2f6ab3..48b5ed2 100644
 +    const-string v11, "If this policy changes, the new version ships with the app update. Questions: open an issue at github.com/antyhacker75-cmyk/Astro-Game-Space."
  
      invoke-direct {v7, v10, v11, v12, v8}, Lcom/zkmnext/gamespace/internal/ed2;-><init>(Ljava/lang/String;Ljava/lang/String;BZ)V
+
