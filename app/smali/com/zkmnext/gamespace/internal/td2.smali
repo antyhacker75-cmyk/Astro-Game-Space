@@ -253,7 +253,7 @@
     throw p0
 
     :pswitch_0
-    const-string p0, "GameSpace could not apply or restore these graphics settings."
+    const-string p0, "Astro-Boost could not apply or restore these graphics settings."
 
     goto :goto_0
 

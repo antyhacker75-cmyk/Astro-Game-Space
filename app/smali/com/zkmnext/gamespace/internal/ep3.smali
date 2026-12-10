@@ -436,7 +436,7 @@
 
     if-nez v1, :cond_0
 
-    const-string p1, "Create and enable a dialog first in Game Space Center \u2192 MTP (Motivation to Play)."
+    const-string p1, "Create and enable a dialog first in Astro-Boost Center \u2192 MTP (Motivation to Play)."
 
     invoke-static {p0, p1}, Lcom/zkmnext/gamespace/internal/og1;->f0(Landroid/content/Context;Ljava/lang/String;)V
 

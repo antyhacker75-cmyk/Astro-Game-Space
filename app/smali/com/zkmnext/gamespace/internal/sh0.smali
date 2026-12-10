@@ -2023,7 +2023,7 @@
 
     move-object/from16 v16, v17
 
-    const-string v0, "GameSpace has no account and no ads. Nothing you set up here is uploaded."
+    const-string v0, "Astro-Boost has no account and no ads. Nothing you set up here is uploaded."
 
     invoke-static {v0}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2143,7 +2143,7 @@
 
     invoke-static/range {v12 .. v17}, Lcom/zkmnext/gamespace/internal/na1;->q(IIJLcom/zkmnext/gamespace/internal/ac2;Ljava/lang/String;)V
 
-    const-string v0, "Choose Forget it to close GameSpace without changing anything."
+    const-string v0, "Choose Forget it to close Astro-Boost without changing anything."
 
     invoke-static {v0}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 

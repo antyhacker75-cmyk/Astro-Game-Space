@@ -175,7 +175,7 @@
     :pswitch_5
     sget-object v1, Lcom/zkmnext/gamespace/internal/uo5;->a:Lcom/zkmnext/gamespace/internal/uo5;
 
-    const-string v0, "https://t.me/zuankernelmanagernext"
+    const-string v0, "https://t.me/rgamepspace"
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -229,7 +229,7 @@
     :pswitch_6
     sget-object v1, Lcom/zkmnext/gamespace/internal/uo5;->a:Lcom/zkmnext/gamespace/internal/uo5;
 
-    const-string v0, "https://t.me/ZUANVFXPROJECT3"
+    const-string v0, "https://t.me/WashiWashi123"
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 

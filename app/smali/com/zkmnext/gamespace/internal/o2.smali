@@ -1638,7 +1638,7 @@
 
     if-eq v1, v2, :cond_21
 
-    const-string v1, "RGB uses the Phone LED in Game Space Center; it needs Root access and a supported LED."
+    const-string v1, "RGB uses the Phone LED in Astro-Boost Center; it needs Root access and a supported LED."
 
     invoke-static {v3, v0, v1}, Lcom/zkmnext/gamespace/feature/gamespace/GameBarService;->g0(Lcom/zkmnext/gamespace/internal/do0;Lcom/zkmnext/gamespace/internal/fr3;Ljava/lang/String;)V
 

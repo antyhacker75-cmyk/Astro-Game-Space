@@ -5044,7 +5044,7 @@
     :goto_a
     new-instance v1, Lcom/zkmnext/gamespace/internal/m34;
 
-    const-string v3, "Game Space watermark"
+    const-string v3, "Astro-Boost watermark"
 
     invoke-direct {v1, v2, v3}, Lcom/zkmnext/gamespace/internal/m34;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 

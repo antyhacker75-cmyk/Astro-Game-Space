@@ -23,8 +23,12 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          git apply --check patches/astro-boost-branding.patch
-          git apply patches/astro-boost-branding.patch
+          if git apply --check patches/astro-boost-branding.patch 2>/dev/null; then
+            git apply patches/astro-boost-branding.patch
+          else
+            echo "Patch already applied (or no longer applies cleanly) - nothing to do."
+            exit 0
+          fi
           git add app/smali
           if git diff --cached --quiet; then
             echo "No source changes to commit."

@@ -4144,7 +4144,7 @@
 
     invoke-virtual {v8, v4}, Lcom/zkmnext/gamespace/internal/ac2;->d0(I)V
 
-    const-string v4, "Switch is greyed out? Open App info, tap the three dots, choose Allow restricted settings, then enable Game Space Barrage in Notification access."
+    const-string v4, "Switch is greyed out? Open App info, tap the three dots, choose Allow restricted settings, then enable Astro-Boost Barrage in Notification access."
 
     invoke-static {v4, v9, v8, v15}, Lcom/zkmnext/gamespace/internal/rg1;->l(Ljava/lang/String;Lcom/zkmnext/gamespace/internal/um3;Lcom/zkmnext/gamespace/internal/ac2;I)V
 
@@ -4172,7 +4172,7 @@
 
     invoke-virtual {v8, v4}, Lcom/zkmnext/gamespace/internal/ac2;->d0(I)V
 
-    const-string v4, "Turn Game Space on from the Start screen so the game detector runs. Barrage only appears while a registered game is in the foreground."
+    const-string v4, "Turn Astro-Boost on from the Start screen so the game detector runs. Barrage only appears while a registered game is in the foreground."
 
     invoke-static {v4, v9, v8, v15}, Lcom/zkmnext/gamespace/internal/rg1;->l(Ljava/lang/String;Lcom/zkmnext/gamespace/internal/um3;Lcom/zkmnext/gamespace/internal/ac2;I)V
 
@@ -5626,7 +5626,7 @@
 
     move v3, v2
 
-    const-string v2, "Hold two press zones (screen edges, or the middle of a 9:16 screen) with both thumbs on the home screen to warp into Game Space, matching the intro video. Needs Root, Shizuku or Axeron access"
+    const-string v2, "Hold two press zones (screen edges, or the middle of a 9:16 screen) with both thumbs on the home screen to warp into Astro-Boost, matching the intro video. Needs Root, Shizuku or Axeron access"
 
     move-object/from16 v32, v4
 
@@ -6397,7 +6397,7 @@
 
     invoke-virtual {v8, v0}, Lcom/zkmnext/gamespace/internal/ac2;->d0(I)V
 
-    const-string v0, "Katana \u00b7 World Sever: the Scarlet Sheath draws, cuts the screen open on a dragon\'s eye and is sheathed again (about 14 s), then Game Space opens."
+    const-string v0, "Katana \u00b7 World Sever: the Scarlet Sheath draws, cuts the screen open on a dragon\'s eye and is sheathed again (about 14 s), then Astro-Boost opens."
 
     invoke-static {v0, v12, v8, v14}, Lcom/zkmnext/gamespace/internal/rg1;->l(Ljava/lang/String;Lcom/zkmnext/gamespace/internal/um3;Lcom/zkmnext/gamespace/internal/ac2;I)V
 
@@ -6484,7 +6484,7 @@
 
     invoke-virtual {v8, v0}, Lcom/zkmnext/gamespace/internal/ac2;->d0(I)V
 
-    const-string v0, "No animation: hold both edges as usual and Game Space opens right away, with nothing drawn on the screen."
+    const-string v0, "No animation: hold both edges as usual and Astro-Boost opens right away, with nothing drawn on the screen."
 
     invoke-static {v0, v12, v8, v14}, Lcom/zkmnext/gamespace/internal/rg1;->l(Ljava/lang/String;Lcom/zkmnext/gamespace/internal/um3;Lcom/zkmnext/gamespace/internal/ac2;I)V
 
@@ -6608,7 +6608,7 @@
 
     if-ne v0, v1, :cond_25
 
-    const-string v2, "A short double pulse when Game Space opens"
+    const-string v2, "A short double pulse when Astro-Boost opens"
 
     goto :goto_10
 

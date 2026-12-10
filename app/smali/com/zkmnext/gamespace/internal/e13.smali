@@ -244,7 +244,7 @@
     goto :goto_0
 
     :cond_5
-    const-string v3, "Choose ADB or Root access in GameSpace settings"
+    const-string v3, "Choose ADB or Root access in Astro-Boost settings"
 
     new-instance p0, Lcom/zkmnext/gamespace/internal/r75;
 

@@ -540,7 +540,7 @@
 
     const-wide/16 v4, 0x0
 
-    const-string v7, "Add a game to Game Space first, or import a cover pack to add installed games together with their covers."
+    const-string v7, "Add a game to Astro-Boost first, or import a cover pack to add installed games together with their covers."
 
     move-object v6, v12
 

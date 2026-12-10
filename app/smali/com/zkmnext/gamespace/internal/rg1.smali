@@ -11168,7 +11168,7 @@
     goto :goto_f
 
     :cond_1c
-    const-string v0, "When time is up Game Space goes to Home and asks Android to close the game."
+    const-string v0, "When time is up Astro-Boost goes to Home and asks Android to close the game."
 
     :goto_f
     invoke-interface {v1, v0}, Lcom/zkmnext/gamespace/internal/it1;->e(Ljava/lang/Object;)Ljava/lang/Object;

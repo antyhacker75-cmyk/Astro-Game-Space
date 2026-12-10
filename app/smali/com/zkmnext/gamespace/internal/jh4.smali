@@ -1777,7 +1777,7 @@
 
     if-eqz p1, :cond_1
 
-    const-string p1, "Open your phone gallery to view GameSpace captures."
+    const-string p1, "Open your phone gallery to view Astro-Boost captures."
 
     invoke-static {p0, p1}, Lcom/zkmnext/gamespace/internal/og1;->f0(Landroid/content/Context;Ljava/lang/String;)V
 

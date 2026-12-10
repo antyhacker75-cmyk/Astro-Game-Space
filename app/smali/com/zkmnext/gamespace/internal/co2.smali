@@ -451,7 +451,7 @@
 
     const-string v4, "Hello, "
 
-    const-string v5, ". Tap me to open your Game Space Center."
+    const-string v5, ". Tap me to open your Astro-Boost Center."
 
     invoke-static {v4, v2, v5}, Lcom/zkmnext/gamespace/internal/gf0;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 

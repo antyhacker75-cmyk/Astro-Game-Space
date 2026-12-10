@@ -143,13 +143,13 @@
 
     const/4 v8, 0x0
 
-    const-string v4, "During a game, swipe or tap the panel edge to open the GameSpace panel. Four looks: Energy Cube (gauges, mode pill, shortcuts and plugins), X Mode, Compact and Nostalgia. Choose the look, which screen edge it opens from, its colour and auto-hide in the panel look settings, then test inside a game. The panel needs Display over other apps. If it does not appear: make sure the game is added to the library, Game Space detection is on, overlay permission is granted, and try the other edge."
+    const-string v4, "During a game, swipe or tap the panel edge to open the Astro-Boost panel. Four looks: Energy Cube (gauges, mode pill, shortcuts and plugins), X Mode, Compact and Nostalgia. Choose the look, which screen edge it opens from, its colour and auto-hide in the panel look settings, then test inside a game. The panel needs Display over other apps. If it does not appear: make sure the game is added to the library, Astro-Boost detection is on, overlay permission is granted, and try the other edge."
 
     const-string v5, "panel"
 
     const-string v6, "In-game panel styles (Energy Cube, X Mode, Compact, Nostalgia)"
 
-    const-string v7, "Settings \u2192 Overlay, edge & appearance (Gamepad: Game Space \u2192 Panel look)"
+    const-string v7, "Settings \u2192 Overlay, edge & appearance (Gamepad: Astro-Boost \u2192 Panel look)"
 
     invoke-direct/range {v2 .. v8}, Lcom/zkmnext/gamespace/internal/j8;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
@@ -189,7 +189,7 @@
 
     const/4 v9, 0x0
 
-    const-string v5, "Shows live CPU and GPU gauges (clock in MHz/GHz), the current mode pill (tap it to change Eco/Balance/Rise), status readings such as temperature, battery and FPS, shortcut buttons, quick apps and the plugin list. It works in landscape and portrait (9:16). The AI button and tips bar under the Astro-Boost strip open this AI chat; they can be hidden in Game Space Center \u2192 AI Chat (AI chat in Energy Cube). Long mode names fit the pill automatically."
+    const-string v5, "Shows live CPU and GPU gauges (clock in MHz/GHz), the current mode pill (tap it to change Eco/Balance/Rise), status readings such as temperature, battery and FPS, shortcut buttons, quick apps and the plugin list. It works in landscape and portrait (9:16). The AI button and tips bar under the Astro-Boost strip open this AI chat; they can be hidden in Astro-Boost Center \u2192 AI Chat (AI chat in Energy Cube). Long mode names fit the pill automatically."
 
     const-string v6, "energy-cube"
 
@@ -245,7 +245,7 @@
 
     const/4 v10, 0x0
 
-    const-string v6, "The Handheld lobby lists your games on the left; pick one and press Start to launch it with its GameSpace settings. The cube button left of Start opens the Control panel (performance mode and the other control pages) for the selected game; closing the panel plays the cube animation. Its Atmosphere page sets the game\'s background cover (Gallery or File, on/off, remove) and its Texture quality page holds the per-game texture setting (BETA). The top bar has shortcuts and Game Space Center. The bottom tabs switch between Game Lobby and My career. Add games with + (the game picker); removing a game from the lobby never uninstalls it."
+    const-string v6, "The Handheld lobby lists your games on the left; pick one and press Start to launch it with its Astro-Boost settings. The cube button left of Start opens the Control panel (performance mode and the other control pages) for the selected game; closing the panel plays the cube animation. Its Atmosphere page sets the game\'s background cover (Gallery or File, on/off, remove) and its Texture quality page holds the per-game texture setting (BETA). The top bar has shortcuts and Astro-Boost Center. The bottom tabs switch between Game Lobby and My career. Add games with + (the game picker); removing a game from the lobby never uninstalls it."
 
     const-string v7, "handheld-lobby"
 
@@ -291,7 +291,7 @@
 
     const/4 v11, 0x0
 
-    const-string v7, "Three cards: Playtime in Last 7 Days (tap the all-games tile or one game icon to see its daily hours; the highest day is highlighted), Highlight Time (shows your latest GameSpace screenshots and recordings; opens the album) and Game Notes (your memos and per-game notes). More opens the full page of each card. Playtime needs Usage access; if the chart stays flat, grant it in Permissions and play a game."
+    const-string v7, "Three cards: Playtime in Last 7 Days (tap the all-games tile or one game icon to see its daily hours; the highest day is highlighted), Highlight Time (shows your latest Astro-Boost screenshots and recordings; opens the album) and Game Notes (your memos and per-game notes). More opens the full page of each card. Playtime needs Usage access; if the chart stays flat, grant it in Permissions and play a game."
 
     const-string v8, "career"
 
@@ -463,13 +463,13 @@
 
     const/4 v15, 0x0
 
-    const-string v11, "Basic needs no extra setup and uses normal Android permissions; system tweaks are limited. Shizuku or Axeron (ADB level) unlocks more display, network and performance controls: install and start the manager app, grant GameSpace in it, and reconnect after every reboot. Root unlocks everything that needs root, including thermal controls; grant it in your root manager. GameSpace checks which features your phone supports and greys out the rest. Required permissions: Display over other apps (panels) and Usage access (game detection, playtime). Optional: Accessibility (Scout magnification), Notification access (music, notifications), microphone/screen capture (recording)."
+    const-string v11, "Basic needs no extra setup and uses normal Android permissions; system tweaks are limited. Shizuku or Axeron (ADB level) unlocks more display, network and performance controls: install and start the manager app, grant Astro-Boost in it, and reconnect after every reboot. Root unlocks everything that needs root, including thermal controls; grant it in your root manager. Astro-Boost checks which features your phone supports and greys out the rest. Required permissions: Display over other apps (panels) and Usage access (game detection, playtime). Optional: Accessibility (Scout magnification), Notification access (music, notifications), microphone/screen capture (recording)."
 
     const-string v12, "working-mode"
 
     const-string v13, "Working mode: Basic, Shizuku/Axeron (ADB), Root"
 
-    const-string v14, "Game Space Center \u2192 Permissions \u2192 Working mode (Explore: Access & permissions)"
+    const-string v14, "Astro-Boost Center \u2192 Permissions \u2192 Working mode (Explore: Access & permissions)"
 
     invoke-direct/range {v9 .. v15}, Lcom/zkmnext/gamespace/internal/j8;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
@@ -501,7 +501,7 @@
 
     const/16 v16, 0x0
 
-    const-string v12, "Add installed games with + and confirm. GameSpace recognises a game when it opens (Game Space detection, which uses Usage access) and applies that game\'s settings and panel. Every game has its own control panel (no switch needed): the first time you open a game\'s control panel it starts from the standard settings, and changes stay with that game. In Handheld, open it with the cube button left of Start. Remove a game from the library in the game picker (+); that never uninstalls it."
+    const-string v12, "Add installed games with + and confirm. Astro-Boost recognises a game when it opens (Astro-Boost detection, which uses Usage access) and applies that game\'s settings and panel. Every game has its own control panel (no switch needed): the first time you open a game\'s control panel it starts from the standard settings, and changes stay with that game. In Handheld, open it with the cube button left of Start. Remove a game from the library in the game picker (+); that never uninstalls it."
 
     const-string v13, "games"
 
@@ -553,13 +553,13 @@
 
     const/16 v17, 0x0
 
-    const-string v13, "Uses your own API key from an OpenAI-compatible provider (DeepSeek by default; others work by changing the model and API address). The key is encrypted on the phone; chats go straight to your provider and stay in memory only. Open it from the AI button in the Energy Cube. The window can be normal, maximised or minimised (the red/yellow/green dots) and dragged. You can attach photos (needs a vision model such as gemini-2.5-flash or gpt-4o-mini) and text files. Web search lets the AI search the web and read pages (queries go to the search service, not to GameSpace); turn it off in AI Chat settings. GameSpace know-how sends these help notes so the AI can answer app questions. Use Test after adding a key; 401 means a wrong key, 402 no balance, 404 a wrong model or address."
+    const-string v13, "Uses your own API key from an OpenAI-compatible provider (DeepSeek by default; others work by changing the model and API address). The key is encrypted on the phone; chats go straight to your provider and stay in memory only. Open it from the AI button in the Energy Cube. The window can be normal, maximised or minimised (the red/yellow/green dots) and dragged. You can attach photos (needs a vision model such as gemini-2.5-flash or gpt-4o-mini) and text files. Web search lets the AI search the web and read pages (queries go to the search service, not to Astro-Boost); turn it off in AI Chat settings. Astro-Boost know-how sends these help notes so the AI can answer app questions. Use Test after adding a key; 401 means a wrong key, 402 no balance, 404 a wrong model or address."
 
     const-string v14, "ai-chat"
 
     const-string v15, "AI Chat"
 
-    const-string v16, "Game Space Center \u2192 AI Chat (Gamepad: Companions \u2192 AI Chat)"
+    const-string v16, "Astro-Boost Center \u2192 AI Chat (Gamepad: Companions \u2192 AI Chat)"
 
     invoke-direct/range {v11 .. v17}, Lcom/zkmnext/gamespace/internal/j8;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
@@ -599,7 +599,7 @@
 
     const-string v16, "Heat, cooling and throttling"
 
-    const-string v17, "Game Space Center \u2192 Cooling (Explore: Charging & thermal)"
+    const-string v17, "Astro-Boost Center \u2192 Cooling (Explore: Charging & thermal)"
 
     invoke-direct/range {v12 .. v18}, Lcom/zkmnext/gamespace/internal/j8;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 
@@ -643,7 +643,7 @@
 
     const-string v17, "When a feature does not work"
 
-    const-string v18, "Game Space Center \u2192 Diagnostics & About"
+    const-string v18, "Astro-Boost Center \u2192 Diagnostics & About"
 
     invoke-direct/range {v13 .. v19}, Lcom/zkmnext/gamespace/internal/j8;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;B)V
 

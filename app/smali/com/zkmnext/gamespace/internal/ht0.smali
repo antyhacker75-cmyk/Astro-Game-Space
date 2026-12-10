@@ -2277,7 +2277,7 @@
     if-eq v10, v9, :cond_3e
 
     :cond_30
-    const-string v10, "Welcome back to Game Space"
+    const-string v10, "Welcome back to Astro-Boost"
 
     invoke-static {v10}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 

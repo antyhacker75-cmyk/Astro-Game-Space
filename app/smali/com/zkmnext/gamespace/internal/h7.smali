@@ -2436,12 +2436,12 @@
 
     if-eqz v2, :cond_2f
 
-    const-string v2, "Shizuku works on most phones without root: it only needs Wireless debugging (Android 11 or newer). Follow the official Shizuku guide, start it, then come back and check access. If you are stuck, ask in the GameSpace group and include your phone model and Android version."
+    const-string v2, "Shizuku works on most phones without root: it only needs Wireless debugging (Android 11 or newer). Follow the official Shizuku guide, start it, then come back and check access. If you are stuck, ask in the Astro-Boost group and include your phone model and Android version."
 
     goto :goto_13
 
     :cond_2f
-    const-string v2, "GameSpace needs one of them to detect games and run the panel."
+    const-string v2, "Astro-Boost needs one of them to detect games and run the panel."
 
     :goto_13
     invoke-static {v2}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;

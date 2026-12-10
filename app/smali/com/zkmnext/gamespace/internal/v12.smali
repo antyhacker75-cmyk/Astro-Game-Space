@@ -323,7 +323,7 @@
 
     const v27, 0x3ffea
 
-    const-string v3, "Capture in GameSpace or import images and videos."
+    const-string v3, "Capture in Astro-Boost or import images and videos."
 
     const/4 v4, 0x0
 

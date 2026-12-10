@@ -13,7 +13,7 @@
 
     const-string v17, "Take a 5-minute break every hour: your reflexes will thank you."
 
-    const-string v18, "Tap the AI button to ask anything about your game or GameSpace."
+    const-string v18, "Tap the AI button to ask anything about your game or Astro-Boost."
 
     const-string v1, "Feeling a drop in frames? Switch to Rise for maximum performance."
 

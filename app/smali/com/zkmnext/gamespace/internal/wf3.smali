@@ -1145,7 +1145,7 @@
 
     check-cast p1, Lcom/zkmnext/gamespace/internal/fr3;
 
-    const-string v0, "Cleaning GameSpace memory\u2026"
+    const-string v0, "Cleaning Astro-Boost memory\u2026"
 
     sget-object v3, Lcom/zkmnext/gamespace/feature/gamespace/OptimizeOverlayService;->A:Lcom/zkmnext/gamespace/internal/ma0;
 

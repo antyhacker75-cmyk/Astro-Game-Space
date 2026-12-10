@@ -224,7 +224,7 @@
 
     invoke-virtual {v6, v7}, Lcom/zkmnext/gamespace/internal/ac2;->d0(I)V
 
-    const-string v7, "Add an app to GameSpace first, or import a cover pack to add apps together with their covers."
+    const-string v7, "Add an app to Astro-Boost first, or import a cover pack to add apps together with their covers."
 
     invoke-static {v7, v2, v6, v3}, Lcom/zkmnext/gamespace/internal/rg1;->l(Ljava/lang/String;Lcom/zkmnext/gamespace/internal/um3;Lcom/zkmnext/gamespace/internal/ac2;I)V
 

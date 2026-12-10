@@ -1569,7 +1569,7 @@
     goto :goto_13
 
     :cond_1d
-    const-string v27, "Blur across all GameSpace modes (Android 12+). Dialog background blur also depends on system support."
+    const-string v27, "Blur across all Astro-Boost modes (Android 12+). Dialog background blur also depends on system support."
 
     :goto_13
     invoke-interface/range {v25 .. v25}, Lcom/zkmnext/gamespace/internal/r45;->getValue()Ljava/lang/Object;

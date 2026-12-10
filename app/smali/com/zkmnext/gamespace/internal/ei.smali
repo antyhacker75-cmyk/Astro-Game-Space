@@ -2486,7 +2486,7 @@
 
     if-nez v2, :cond_1a
 
-    const-string v1, "Enable GameSpace notification access in Game Space Center."
+    const-string v1, "Enable Astro-Boost notification access in Astro-Boost Center."
 
     invoke-static {v3, v0, v1}, Lcom/zkmnext/gamespace/feature/gamespace/GameBarService;->g0(Lcom/zkmnext/gamespace/internal/do0;Lcom/zkmnext/gamespace/internal/fr3;Ljava/lang/String;)V
 
@@ -2503,7 +2503,7 @@
 
     if-eqz v1, :cond_1b
 
-    const-string v1, "Choose apps in Game Space Center \u2192 Barrage message \u2192 Sources."
+    const-string v1, "Choose apps in Astro-Boost Center \u2192 Barrage message \u2192 Sources."
 
     invoke-static {v3, v0, v1}, Lcom/zkmnext/gamespace/feature/gamespace/GameBarService;->g0(Lcom/zkmnext/gamespace/internal/do0;Lcom/zkmnext/gamespace/internal/fr3;Ljava/lang/String;)V
 

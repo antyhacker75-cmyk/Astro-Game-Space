@@ -8602,7 +8602,7 @@
 
     const-wide/16 v10, 0x0
 
-    const-string v13, "Play a game in Game Space to show it here."
+    const-string v13, "Play a game in Astro-Boost to show it here."
 
     move-object/from16 v12, p6
 
@@ -11914,7 +11914,7 @@
 
     move-result-object v0
 
-    const-string v1, "%1$d of %2$d trophies earned. Each game has %3$d trophies for the playtime Game Space records; the Game Space set is your profile milestones."
+    const-string v1, "%1$d of %2$d trophies earned. Each game has %3$d trophies for the playtime Astro-Boost records; the Astro-Boost set is your profile milestones."
 
     invoke-static {v1, v0}, Lcom/zkmnext/gamespace/internal/t92;->f(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 

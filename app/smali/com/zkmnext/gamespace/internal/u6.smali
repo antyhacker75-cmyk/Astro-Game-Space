@@ -1839,7 +1839,7 @@
 
     if-eqz v3, :cond_24
 
-    const-string v2, "This phone does not let the daemon open GameSpace, so GameSpace stays running in the background instead (like before). Panels and the start animation work normally."
+    const-string v2, "This phone does not let the daemon open Astro-Boost, so Astro-Boost stays running in the background instead (like before). Panels and the start animation work normally."
 
     goto :goto_d
 
@@ -1850,19 +1850,19 @@
 
     if-nez v3, :cond_25
 
-    const-string v2, "Waiting for Root, Shizuku or Axeron. Until then GameSpace runs in the background as usual."
+    const-string v2, "Waiting for Root, Shizuku or Axeron. Until then Astro-Boost runs in the background as usual."
 
     goto :goto_d
 
     :cond_25
     if-eqz v2, :cond_26
 
-    const-string v2, "Watcher running. GameSpace opens by itself when a game starts."
+    const-string v2, "Watcher running. Astro-Boost opens by itself when a game starts."
 
     goto :goto_d
 
     :cond_26
-    const-string v2, "Watcher is starting\u2026 If this stays, open GameSpace once after Shizuku / Axeron is running."
+    const-string v2, "Watcher is starting\u2026 If this stays, open Astro-Boost once after Shizuku / Axeron is running."
 
     :goto_d
     invoke-virtual {v1, v2}, Lcom/zkmnext/gamespace/internal/bb4;->setValue(Ljava/lang/Object;)V

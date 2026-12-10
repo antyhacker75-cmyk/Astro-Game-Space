@@ -397,7 +397,7 @@
 
     const/16 v35, 0x6
 
-    const-string v27, "Game Space Center"
+    const-string v27, "Astro-Boost Center"
 
     iget-wide v7, v0, Lcom/zkmnext/gamespace/internal/pe1;->k:J
 

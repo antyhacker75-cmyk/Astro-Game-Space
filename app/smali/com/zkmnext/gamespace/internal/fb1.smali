@@ -369,7 +369,7 @@
 
     move-result v0
 
-    const-string v2, "games in Game Space"
+    const-string v2, "games in Astro-Boost"
 
     invoke-static {v2}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 

@@ -1418,7 +1418,7 @@
 
     invoke-static/range {v17 .. v41}, Lcom/zkmnext/gamespace/internal/df5;->b(Ljava/lang/String;Lcom/zkmnext/gamespace/internal/um3;JJLcom/zkmnext/gamespace/internal/vn1;Lcom/zkmnext/gamespace/internal/yn1;Lcom/zkmnext/gamespace/internal/bn1;JLcom/zkmnext/gamespace/internal/fd5;Lcom/zkmnext/gamespace/internal/kv4;JIZIILcom/zkmnext/gamespace/internal/it1;Lcom/zkmnext/gamespace/internal/rf5;Lcom/zkmnext/gamespace/internal/ac2;III)V
 
-    const-string v0, "The GameSpace Zygisk module is optional. It changes no game file and no game code: a game with a profile only reads another phone model (maker and model) in its own process, so it may offer higher FPS options. Nothing else on the phone changes and the fingerprint is never touched."
+    const-string v0, "The Astro-Boost Zygisk module is optional. It changes no game file and no game code: a game with a profile only reads another phone model (maker and model) in its own process, so it may offer higher FPS options. Nothing else on the phone changes and the fingerprint is never touched."
 
     invoke-static {v0}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1444,7 +1444,7 @@
 
     invoke-static/range {v17 .. v41}, Lcom/zkmnext/gamespace/internal/df5;->b(Ljava/lang/String;Lcom/zkmnext/gamespace/internal/um3;JJLcom/zkmnext/gamespace/internal/vn1;Lcom/zkmnext/gamespace/internal/yn1;Lcom/zkmnext/gamespace/internal/bn1;JLcom/zkmnext/gamespace/internal/fd5;Lcom/zkmnext/gamespace/internal/kv4;JIZIILcom/zkmnext/gamespace/internal/it1;Lcom/zkmnext/gamespace/internal/rf5;Lcom/zkmnext/gamespace/internal/ac2;III)V
 
-    const-string v0, "Some games still treat a changed phone model as a rule break. What a game publisher does with an account is between you and that publisher, not GameSpace. Use a spare account if you are unsure."
+    const-string v0, "Some games still treat a changed phone model as a rule break. What a game publisher does with an account is between you and that publisher, not Astro-Boost. Use a spare account if you are unsure."
 
     invoke-static {v0}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 

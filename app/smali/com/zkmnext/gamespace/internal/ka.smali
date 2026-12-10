@@ -8041,7 +8041,7 @@
 
     const-string v27, "Untuk berhenti: tekan Stop di sini. Semua trigger juga berhenti saat game ditutup."
 
-    const-string v21, "Pilih gambar atau area warna di game dan aksi yang dijalankan. Saat area itu muncul, GameSpace menjalankan aksinya untuk Anda."
+    const-string v21, "Pilih gambar atau area warna di game dan aksi yang dijalankan. Saat area itu muncul, Astro-Boost menjalankan aksinya untuk Anda."
 
     const-string v22, "Pencocokan berjalan di HP ini sekitar 15 kali per detik. Tidak ada yang diunggah."
 
@@ -9190,7 +9190,7 @@
 
     invoke-virtual {v10}, Lcom/zkmnext/gamespace/internal/ac2;->t()V
 
-    const-string v2, "On keeps the touch link open (fastest taps, but your own touches pass through GameSpace the whole time). Off opens it per firing and closes it 8 s later."
+    const-string v2, "On keeps the touch link open (fastest taps, but your own touches pass through Astro-Boost the whole time). Off opens it per firing and closes it 8 s later."
 
     invoke-static {v2}, Lcom/zkmnext/gamespace/internal/ka;->q(Ljava/lang/String;)Ljava/lang/String;
 

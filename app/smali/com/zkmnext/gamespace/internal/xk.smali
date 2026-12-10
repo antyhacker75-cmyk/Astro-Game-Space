@@ -126,7 +126,7 @@
 
     if-gtz p0, :cond_4
 
-    const-string p0, "Not compiled by Game Space yet"
+    const-string p0, "Not compiled by Astro-Boost yet"
 
     goto :goto_1
 

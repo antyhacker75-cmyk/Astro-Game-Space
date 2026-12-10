@@ -211,7 +211,7 @@
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    const-string v2, "/zuanvfx02/zkmnext-gamespace-packs/releases/download/"
+    const-string v2, "/astrostar/zkmnext-gamespace-packs/releases/download/"
 
     invoke-static {p0, v2, v1}, Lcom/zkmnext/gamespace/internal/c65;->s0(Ljava/lang/String;Ljava/lang/String;Z)Z
 

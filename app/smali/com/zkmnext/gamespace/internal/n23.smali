@@ -474,7 +474,7 @@
 
     if-ne v0, v12, :cond_14
 
-    const-string v0, "Touch mapping needs Root or ADB input access. Choose it in GameSpace access settings."
+    const-string v0, "Touch mapping needs Root or ADB input access. Choose it in Astro-Boost access settings."
 
     move-object/from16 v16, v17
 

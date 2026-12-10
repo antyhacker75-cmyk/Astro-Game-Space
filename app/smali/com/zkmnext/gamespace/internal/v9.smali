@@ -2418,7 +2418,7 @@
     :cond_34
     check-cast v4, Lcom/zkmnext/gamespace/internal/it1;
 
-    const-string v0, "Add installed apps to Game Space"
+    const-string v0, "Add installed apps to Astro-Boost"
 
     invoke-static {v0, v2, v4, v1, v3}, Lcom/zkmnext/gamespace/internal/pd;->l(Ljava/lang/String;ZLcom/zkmnext/gamespace/internal/it1;Lcom/zkmnext/gamespace/internal/ac2;I)V
 

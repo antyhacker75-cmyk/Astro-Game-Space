@@ -2478,7 +2478,7 @@
 
     const-string v27, "Back up"
 
-    const-string v28, "Every Game Space setting, per-game profile, note, playtime and achievement, to a file you choose."
+    const-string v28, "Every Astro-Boost setting, per-game profile, note, playtime and achievement, to a file you choose."
 
     const/16 v30, 0x0
 
@@ -3119,7 +3119,7 @@
 
     const/16 v2, 0x36
 
-    const-string v3, "Remove from Game Space"
+    const-string v3, "Remove from Astro-Boost"
 
     invoke-static {v3, v0, v1, v2}, Lcom/zkmnext/gamespace/internal/jf1;->k(Ljava/lang/String;Lcom/zkmnext/gamespace/internal/xs1;Lcom/zkmnext/gamespace/internal/ac2;I)V
 

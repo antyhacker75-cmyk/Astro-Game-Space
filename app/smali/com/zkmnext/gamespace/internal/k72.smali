@@ -769,7 +769,7 @@
     goto :goto_9
 
     :cond_11
-    const-string v5, "The lit room from \"Welcome back to Game Space\""
+    const-string v5, "The lit room from \"Welcome back to Astro-Boost\""
 
     :goto_9
     iget-object v6, v4, Lcom/zkmnext/gamespace/internal/ej4;->j:Ljava/lang/Object;

@@ -442,7 +442,7 @@
 
     const-string v3, "."
 
-    const-string v4, "GameSpace menus: "
+    const-string v4, "Astro-Boost menus: "
 
     invoke-static {v4, v0, v2, v1, v3}, Lcom/zkmnext/gamespace/internal/fw3;->n(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
@@ -515,7 +515,7 @@
 
     if-eqz v6, :cond_3
 
-    const-string v6, "Game Space Center \u2192 "
+    const-string v6, "Astro-Boost Center \u2192 "
 
     invoke-virtual {v6, v10}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
 

@@ -403,7 +403,7 @@
 
     sget-object v1, Lcom/zkmnext/gamespace/internal/uo5;->a:Lcom/zkmnext/gamespace/internal/uo5;
 
-    const-string v0, "https://t.me/zuankernelmanagernext"
+    const-string v0, "https://t.me/rgamepspace"
 
     invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -457,7 +457,7 @@
 
     sget-object v1, Lcom/zkmnext/gamespace/internal/uo5;->a:Lcom/zkmnext/gamespace/internal/uo5;
 
-    const-string v0, "https://t.me/ZUANVFXPROJECT3"
+    const-string v0, "https://t.me/WashiWashi123"
 
     invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 

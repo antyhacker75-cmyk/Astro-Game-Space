@@ -21,7 +21,7 @@
 
     const-string v4, ""
 
-    const-string v5, "Choose a name and avatar here. These identify you inside GameSpace; they are saved on this device."
+    const-string v5, "Choose a name and avatar here. These identify you inside Astro-Boost; they are saved on this device."
 
     const-string v6, "Your profile"
 
@@ -341,7 +341,7 @@
 
     new-instance v10, Lcom/zkmnext/gamespace/internal/np2;
 
-    const-string v13, "Pair your controller in Android Bluetooth or connect it by USB. GameSpace shows a detected controller."
+    const-string v13, "Pair your controller in Android Bluetooth or connect it by USB. Astro-Boost shows a detected controller."
 
     const-string v11, "center:7"
 
@@ -553,7 +553,7 @@
 
     new-instance v10, Lcom/zkmnext/gamespace/internal/np2;
 
-    const-string v13, "Enable the watermark if you want text on the supported GameSpace output."
+    const-string v13, "Enable the watermark if you want text on the supported Astro-Boost output."
 
     const-string v11, "center:11"
 
@@ -597,13 +597,13 @@
 
     new-instance v21, Lcom/zkmnext/gamespace/internal/np2;
 
-    const-string v23, "Hide Game Space launcher icon"
+    const-string v23, "Hide Astro-Boost launcher icon"
 
     const/16 v26, 0x0
 
     const-string v22, "center:12"
 
-    const-string v24, "Enable Game Space detection first so its session notification can reopen the app. Hide Game Space launcher icon hides only this app. To restore it, reopen from the notification and turn this option off."
+    const-string v24, "Enable Astro-Boost detection first so its session notification can reopen the app. Hide Astro-Boost launcher icon hides only this app. To restore it, reopen from the notification and turn this option off."
 
     const-string v25, "Hide or restore the launcher icon"
 
@@ -631,7 +631,7 @@
 
     const-string v29, "Game start animation"
 
-    const-string v30, "Game Space opening animation controls the console intro and lobby launch effect. Game start animation controls the game\'s splash. Enable it, choose Energy Cube, v2, v3 or another style, and use Preview. Neither option selects your in-game overlay."
+    const-string v30, "Astro-Boost opening animation controls the console intro and lobby launch effect. Game start animation controls the game\'s splash. Enable it, choose Energy Cube, v2, v3 or another style, and use Preview. Neither option selects your in-game overlay."
 
     const-string v31, "Two separate animations"
 
@@ -655,7 +655,7 @@
 
     const-string v29, "Dual Press Launch (beta)"
 
-    const-string v30, "Turn it on, then on the home screen hold the left and right screen edges with both thumbs. When the edge glow fills, two beams meet in the middle and Game Space opens. Set the hold time, edge width and colour, or use Preview animation. Needs Root, Shizuku or Axeron and Display over other apps. It never triggers while a game is in front."
+    const-string v30, "Turn it on, then on the home screen hold the left and right screen edges with both thumbs. When the edge glow fills, two beams meet in the middle and Astro-Boost opens. Set the hold time, edge width and colour, or use Preview animation. Needs Root, Shizuku or Axeron and Display over other apps. It never triggers while a game is in front."
 
     const-string v31, "Dual Press Launch (beta)"
 
@@ -807,7 +807,7 @@
 
     new-instance v10, Lcom/zkmnext/gamespace/internal/np2;
 
-    const-string v13, "Tap a permission entry, read the Android screen, enable it if you agree, then return to GameSpace."
+    const-string v13, "Tap a permission entry, read the Android screen, enable it if you agree, then return to Astro-Boost."
 
     const-string v14, "Open Android Settings"
 
@@ -819,7 +819,7 @@
 
     const/16 v33, 0x0
 
-    const-string v31, "Select Basic, ADB, or Root here. In ADB mode, pick your manager and grant access. GameSpace checks system features automatically."
+    const-string v31, "Select Basic, ADB, or Root here. In ADB mode, pick your manager and grant access. Astro-Boost checks system features automatically."
 
     const-string v32, "Choose working mode"
 
@@ -1107,7 +1107,7 @@
 
     new-instance v10, Lcom/zkmnext/gamespace/internal/np2;
 
-    const-string v13, "Device profile changes only the phone model a game reads. It needs Root and the GameSpace Zygisk module, and it changes no game file or game code. What a game publisher does about it is not up to GameSpace."
+    const-string v13, "Device profile changes only the phone model a game reads. It needs Root and the Astro-Boost Zygisk module, and it changes no game file or game code. What a game publisher does about it is not up to Astro-Boost."
 
     const-string v11, "center:24"
 
@@ -1207,7 +1207,7 @@
 
     new-instance v10, Lcom/zkmnext/gamespace/internal/np2;
 
-    const-string v13, "Background music is off by default. Turn it on, then set the volume. It only plays on the Game Space home."
+    const-string v13, "Background music is off by default. Turn it on, then set the volume. It only plays on the Astro-Boost home."
 
     const-string v11, "center:23"
 
@@ -1231,7 +1231,7 @@
 
     move-object v10, v13
 
-    const-string v13, "Music fades out when a game starts, when you leave Game Space, or when another app plays audio. Turn off Follow the selected game to always hear the default track."
+    const-string v13, "Music fades out when a game starts, when you leave Astro-Boost, or when another app plays audio. Turn off Follow the selected game to always hear the default track."
 
     const-string v14, "When it stops"
 
@@ -1699,7 +1699,7 @@
 
     new-instance v10, Lcom/zkmnext/gamespace/internal/np2;
 
-    const-string v13, "Start your selected manager, grant GameSpace permission and reconnect it after a reboot if necessary. Non-root Shizuku cannot enable root-only thermal writes."
+    const-string v13, "Start your selected manager, grant Astro-Boost permission and reconnect it after a reboot if necessary. Non-root Shizuku cannot enable root-only thermal writes."
 
     const-string v11, "cp:9"
 

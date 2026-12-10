@@ -100,7 +100,7 @@
 
     if-nez v1, :cond_0
 
-    const-string p0, "Allow GameSpace notifications first, the Stop button lives there."
+    const-string p0, "Allow Astro-Boost notifications first, the Stop button lives there."
 
     invoke-static {v0, p0, v2}, Landroid/widget/Toast;->makeText(Landroid/content/Context;Ljava/lang/CharSequence;I)Landroid/widget/Toast;
 
@@ -209,7 +209,7 @@
 
     const-string v3, "android.intent.action.VIEW"
 
-    const-string v4, "https://github.com/zuanvfx02/zkmnext-gamespace-packs/releases"
+    const-string v4, "https://github.com/astrostar/zkmnext-gamespace-packs/releases"
 
     invoke-static {v4}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
 

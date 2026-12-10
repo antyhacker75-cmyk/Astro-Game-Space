@@ -137,7 +137,7 @@
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    const-string v0, " only runs while the GameSpace dock is on screen. Open a game, or turn on the panel preview."
+    const-string v0, " only runs while the Astro-Boost dock is on screen. Open a game, or turn on the panel preview."
 
     invoke-virtual {p1, v0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
 

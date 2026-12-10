@@ -5164,7 +5164,7 @@
 
     sget-object v6, Lcom/zkmnext/gamespace/internal/op;->a:Lcom/zkmnext/gamespace/internal/v53;
 
-    const-string v6, "Welcome back to Game Space"
+    const-string v6, "Welcome back to Astro-Boost"
 
     invoke-static {v6}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 

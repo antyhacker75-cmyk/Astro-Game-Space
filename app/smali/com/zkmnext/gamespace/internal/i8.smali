@@ -1320,7 +1320,7 @@
 
     invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    const-string v2, "). Pick a vision model (for example gemini-2.5-flash or gpt-4o-mini) in Game Space Center \u2192 AI Chat, or send text only."
+    const-string v2, "). Pick a vision model (for example gemini-2.5-flash or gpt-4o-mini) in Astro-Boost Center \u2192 AI Chat, or send text only."
 
     invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -1445,7 +1445,7 @@
     goto :goto_11
 
     :cond_2f
-    const-string v0, "The provider rejected the API key (401). Check it in Game Space Center."
+    const-string v0, "The provider rejected the API key (401). Check it in Astro-Boost Center."
 
     :goto_11
     invoke-direct {v1, v0}, Lcom/zkmnext/gamespace/internal/b8;-><init>(Ljava/lang/String;)V

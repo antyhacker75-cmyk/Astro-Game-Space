@@ -1825,7 +1825,7 @@
 
     if-eqz v2, :cond_1c
 
-    const-string v3, "GameSpace diagnostics"
+    const-string v3, "Astro-Boost diagnostics"
 
     invoke-static {v3, v1}, Landroid/content/ClipData;->newPlainText(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Landroid/content/ClipData;
 

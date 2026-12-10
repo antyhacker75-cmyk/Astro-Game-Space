@@ -102,7 +102,7 @@
 
     if-eqz v0, :cond_2
 
-    const-string v2, "GameSpace App Templates"
+    const-string v2, "Astro-Boost App Templates"
 
     invoke-static {v2, p1}, Landroid/content/ClipData;->newPlainText(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Landroid/content/ClipData;
 

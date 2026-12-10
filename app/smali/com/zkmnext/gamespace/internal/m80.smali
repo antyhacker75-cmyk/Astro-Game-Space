@@ -1272,13 +1272,13 @@
 
     move-object/from16 v30, v2
 
-    invoke-static/range {v21 .. v32}, Lcom/zkmnext/gamespace/internal/dd1;->g(Ljava/lang/String;Ljava/lang/String;Lcom/zkmnext/gamespace/internal/qu2;Ljava/lang/String;ZZLcom/zkmnext/gamespace/internal/qu2;Lcom/zkmnext/gamespace/internal/um3;Lcom/zkmnext/gamespace/internal/xs1;Lcom/zkmnext/gamespace/internal/ac2;II)V
+    nop
 
     move-object/from16 v1, v30
 
     const/4 v2, 0x0
 
-    invoke-static {v2, v1, v9}, Lcom/zkmnext/gamespace/internal/dd1;->d(FLcom/zkmnext/gamespace/internal/ac2;I)V
+    nop
 
     invoke-static {}, Lcom/zkmnext/gamespace/internal/ch1;->B()Lcom/zkmnext/gamespace/internal/qu2;
 
@@ -1312,7 +1312,7 @@
 
     const/16 v32, 0x1e8
 
-    const-string v21, "GameSpace group"
+    const-string v21, "Astro-Boost group"
 
     const-string v22, "Discuss Astro-Boost"
 
@@ -1328,9 +1328,9 @@
 
     move-object/from16 v30, v1
 
-    invoke-static/range {v21 .. v32}, Lcom/zkmnext/gamespace/internal/dd1;->g(Ljava/lang/String;Ljava/lang/String;Lcom/zkmnext/gamespace/internal/qu2;Ljava/lang/String;ZZLcom/zkmnext/gamespace/internal/qu2;Lcom/zkmnext/gamespace/internal/um3;Lcom/zkmnext/gamespace/internal/xs1;Lcom/zkmnext/gamespace/internal/ac2;II)V
+    nop
 
-    invoke-static {v2, v1, v9}, Lcom/zkmnext/gamespace/internal/dd1;->d(FLcom/zkmnext/gamespace/internal/ac2;I)V
+    nop
 
     invoke-static {}, Lcom/zkmnext/gamespace/internal/v00;->s()Lcom/zkmnext/gamespace/internal/qu2;
 
@@ -1764,7 +1764,7 @@
 
     const-string v24, "Chat bubble notices"
 
-    const-string v25, "Show messages inside Game Space"
+    const-string v25, "Show messages inside Astro-Boost"
 
     move-object/from16 v23, v7
 

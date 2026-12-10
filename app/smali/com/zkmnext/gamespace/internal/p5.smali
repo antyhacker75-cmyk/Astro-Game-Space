@@ -708,7 +708,7 @@
 
     sget-object v0, Lcom/zkmnext/gamespace/internal/uo5;->a:Lcom/zkmnext/gamespace/internal/uo5;
 
-    const-string v1, "https://t.me/zuankernelmanagernext"
+    const-string v1, "https://t.me/rgamepspace"
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -764,7 +764,7 @@
 
     sget-object v0, Lcom/zkmnext/gamespace/internal/uo5;->a:Lcom/zkmnext/gamespace/internal/uo5;
 
-    const-string v1, "https://t.me/ZUANVFXPROJECT3"
+    const-string v1, "https://t.me/WashiWashi123"
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -2074,7 +2074,7 @@
     :pswitch_1b
     iget-object p0, p0, Lcom/zkmnext/gamespace/internal/p5;->j:Landroid/content/Context;
 
-    const-string v0, "Temporary chat: kept in memory only and never saved. Closing GameSpace clears it."
+    const-string v0, "Temporary chat: kept in memory only and never saved. Closing Astro-Boost clears it."
 
     invoke-static {p0, v0, v4}, Lcom/zkmnext/gamespace/internal/qv3;->y(Landroid/content/Context;Ljava/lang/CharSequence;Z)V
 

@@ -1026,7 +1026,7 @@
 
     invoke-virtual {v12, v13}, Lcom/zkmnext/gamespace/internal/ac2;->q(Z)V
 
-    const-string v0, "Capture counts start with this update and include media created through Game Space."
+    const-string v0, "Capture counts start with this update and include media created through Astro-Boost."
 
     invoke-static {v0, v15, v12, v9}, Lcom/zkmnext/gamespace/internal/rg1;->l(Ljava/lang/String;Lcom/zkmnext/gamespace/internal/um3;Lcom/zkmnext/gamespace/internal/ac2;I)V
 

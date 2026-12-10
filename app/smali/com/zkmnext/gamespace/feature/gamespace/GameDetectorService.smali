@@ -835,7 +835,7 @@
     :try_start_7
     new-instance v1, Landroid/app/NotificationChannel;
 
-    const-string v2, "GameSpace alerts"
+    const-string v2, "Astro-Boost alerts"
 
     invoke-direct {v1, v13, v2, v11}, Landroid/app/NotificationChannel;-><init>(Ljava/lang/String;Ljava/lang/CharSequence;I)V
 
@@ -920,7 +920,7 @@
 
     iput v11, v7, Landroid/app/Notification;->icon:I
 
-    const-string v7, "GameSpace cannot show its panel"
+    const-string v7, "Astro-Boost cannot show its panel"
 
     invoke-static {v7}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 
@@ -932,7 +932,7 @@
 
     iput-object v7, v2, Lcom/zkmnext/gamespace/internal/wv3;->e:Ljava/lang/CharSequence;
 
-    const-string v7, "Allow \"Display over other apps\" for GameSpace, then reopen"
+    const-string v7, "Allow \"Display over other apps\" for Astro-Boost, then reopen"
 
     invoke-static {v7}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 

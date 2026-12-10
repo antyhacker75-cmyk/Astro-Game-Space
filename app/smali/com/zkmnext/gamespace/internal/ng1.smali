@@ -2469,7 +2469,7 @@
 
     if-ne v4, v5, :cond_2
 
-    const-string v0, "Input not sent: choose ROOT or ADB (Shizuku/Axeron) in GameSpace access settings."
+    const-string v0, "Input not sent: choose ROOT or ADB (Shizuku/Axeron) in Astro-Boost access settings."
 
     return-object v0
 
@@ -12026,7 +12026,7 @@
 
     move-result-object v13
 
-    const-string v14, "Use this game\'s cover. Set media in Game Space Center \u2192 Wallpaper."
+    const-string v14, "Use this game\'s cover. Set media in Astro-Boost Center \u2192 Wallpaper."
 
     invoke-static {v14}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 

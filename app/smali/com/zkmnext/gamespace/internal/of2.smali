@@ -2740,7 +2740,7 @@
 
     invoke-static {v6, v1}, Lcom/zkmnext/gamespace/internal/qw3;->n(Lcom/zkmnext/gamespace/internal/ac2;Lcom/zkmnext/gamespace/internal/um3;)V
 
-    const-string v1, "Look around and set up schemes here. To use Gravity X, open a game and start it from the GameSpace panel."
+    const-string v1, "Look around and set up schemes here. To use Gravity X, open a game and start it from the Astro-Boost panel."
 
     invoke-static {v1}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 

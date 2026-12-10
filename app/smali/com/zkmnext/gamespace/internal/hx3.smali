@@ -388,7 +388,7 @@
 
     move-result-object v4
 
-    const-string v6, "https://raw.githubusercontent.com/zuanvfx02/zkmnext-gamespace-packs/main/wallpaper/"
+    const-string v6, "https://raw.githubusercontent.com/astrostar/zkmnext-gamespace-packs/main/wallpaper/"
 
     invoke-virtual {v6, v4}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
 
@@ -718,7 +718,7 @@
 
     new-instance v0, Ljava/lang/String;
 
-    const-string v1, "https://api.github.com/repos/zuanvfx02/zkmnext-gamespace-packs/contents/wallpaper?ref=main"
+    const-string v1, "https://api.github.com/repos/astrostar/zkmnext-gamespace-packs/contents/wallpaper?ref=main"
 
     invoke-static {v1}, Lcom/zkmnext/gamespace/internal/hx3;->c(Ljava/lang/String;)Ljava/net/HttpURLConnection;
 

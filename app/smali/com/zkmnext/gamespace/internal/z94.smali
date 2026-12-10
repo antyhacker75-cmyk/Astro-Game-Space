@@ -57,7 +57,7 @@
 
     const-string v6, "Internet"
 
-    const-string v7, "GameSpace checks GitHub releases automatically and when you request an update, and supports update and official pack downloads. Project and contributor information also uses GitHub. These requests do not upload your local settings, media or playtime; the remote service can see your IP address and standard request metadata. External links and browser content follow the service you open."
+    const-string v7, "Astro-Boost checks GitHub releases automatically and when you request an update, and supports update and official pack downloads. Project and contributor information also uses GitHub. These requests do not upload your local settings, media or playtime; the remote service can see your IP address and standard request metadata. External links and browser content follow the service you open."
 
     invoke-direct {v3, v6, v7, v9, v10}, Lcom/zkmnext/gamespace/internal/ed2;-><init>(Ljava/lang/String;Ljava/lang/String;BZ)V
 
@@ -65,7 +65,7 @@
 
     const-string v7, "AI chat (optional, your own key)"
 
-    const-string v8, "AI chat only works after you add your own API key in Game Space Center. The key is encrypted with Android Keystore on this phone, is not included in backups and is never sent to GameSpace. Your messages go directly from your phone to the AI provider you choose (DeepSeek by default), whose privacy policy applies to them. GameSpace has no server for this and keeps the chat in memory only. Usage and costs on your provider account are your responsibility. You can delete the key at any time."
+    const-string v8, "AI chat only works after you add your own API key in Astro-Boost Center. The key is encrypted with Android Keystore on this phone, is not included in backups and is never sent to Astro-Boost. Your messages go directly from your phone to the AI provider you choose (DeepSeek by default), whose privacy policy applies to them. Astro-Boost has no server for this and keeps the chat in memory only. Usage and costs on your provider account are your responsibility. You can delete the key at any time."
 
     invoke-direct {v4, v7, v8, v9, v10}, Lcom/zkmnext/gamespace/internal/ed2;-><init>(Ljava/lang/String;Ljava/lang/String;BZ)V
 

@@ -480,7 +480,7 @@
 
     invoke-virtual {v6, v2}, Landroid/view/View;->setBackgroundColor(I)V
 
-    const-string v5, "Game Space protected corner"
+    const-string v5, "Astro-Boost protected corner"
 
     invoke-virtual {v6, v5}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
@@ -628,7 +628,7 @@
 
     invoke-virtual {v10, v1}, Landroid/view/View;->setBackgroundColor(I)V
 
-    const-string v3, "Game Space edge swipe guard"
+    const-string v3, "Astro-Boost edge swipe guard"
 
     invoke-virtual {v10, v3}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
@@ -820,7 +820,7 @@
 
     iput v2, v6, Landroid/app/Notification;->icon:I
 
-    const-string v2, "Game Space session tools"
+    const-string v2, "Astro-Boost session tools"
 
     invoke-static {v2}, Lcom/zkmnext/gamespace/internal/wv3;->c(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
 

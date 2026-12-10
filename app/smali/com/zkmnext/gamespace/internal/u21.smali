@@ -3904,19 +3904,19 @@
 
     if-eqz v18, :cond_7
 
-    const-string v7, "GameSpace turns this on by itself while Root / Shizuku / Axeron is active."
+    const-string v7, "Astro-Boost turns this on by itself while Root / Shizuku / Axeron is active."
 
     goto :goto_5
 
     :cond_7
     if-nez v1, :cond_8
 
-    const-string v7, "Status can\'t be read on this ROM. Open it and make sure GameSpace is allowed."
+    const-string v7, "Status can\'t be read on this ROM. Open it and make sure Astro-Boost is allowed."
 
     goto :goto_5
 
     :cond_8
-    const-string v7, "Turn Autostart on for GameSpace, then set Battery saver to No restrictions."
+    const-string v7, "Turn Autostart on for Astro-Boost, then set Battery saver to No restrictions."
 
     :goto_5
     const/4 v6, 0x1
@@ -3929,7 +3929,7 @@
 
     const-string v2, "Autostart (Xiaomi / HyperOS)"
 
-    const-string v3, "Lets HyperOS restart GameSpace after it frees memory. Without it the in-game panel can vanish and stay gone."
+    const-string v3, "Lets HyperOS restart Astro-Boost after it frees memory. Without it the in-game panel can vanish and stay gone."
 
     invoke-direct/range {v0 .. v7}, Lcom/zkmnext/gamespace/internal/i54;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/zkmnext/gamespace/internal/j54;ZZLjava/lang/String;)V
 

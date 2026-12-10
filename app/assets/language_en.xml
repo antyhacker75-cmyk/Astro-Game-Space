@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources language="English" version="1">
-  <string name="app_name">GameSpace</string>
+  <string name="app_name">Astro-Boost</string>
   <string name="desc_gamespace">Game mode, side panel overlay, live stats, crosshair and per-game profiles</string>
-  <string name="ext_gamespace">Game Space</string>
+  <string name="ext_gamespace">Astro-Boost</string>
   <string name="fps_notification_text">Tap to open app</string>
-  <string name="fps_notification_title">GameSpace monitor running</string>
+  <string name="fps_notification_title">Astro-Boost monitor running</string>
   <string name="gs_add_game">Add game</string>
-  <string name="gs_alert_channel">Game Space alerts</string>
+  <string name="gs_alert_channel">Astro-Boost alerts</string>
   <string name="gs_apps_loading">Loading apps…</string>
   <string name="gs_au_batt">BATT</string>
   <string name="gs_au_charging">CHARGING</string>
@@ -36,7 +36,7 @@
   <string name="gs_fps_float_on">Floating FPS on - drag to move, tap for details</string>
   <string name="gs_gamepad_none">No gamepad detected</string>
   <string name="gs_gamepad_on">Gamepad connected: %1$s</string>
-  <string name="gs_games_empty">No games yet. Add one and Game Space starts automatically when it opens.</string>
+  <string name="gs_games_empty">No games yet. Add one and Astro-Boost starts automatically when it opens.</string>
   <string name="gs_games_title">My games</string>
   <string name="gs_grant">Grant</string>
   <string name="gs_hero_eyebrow">GAMESPACE  /  GAMING SYSTEM</string>
@@ -97,7 +97,7 @@
   <string name="gs_hub_line_perf_off">Standard performance</string>
   <string name="gs_hub_line_perf_on">Performance enhancement enabled</string>
   <string name="gs_hub_line_quiet">Interruptions blocked</string>
-  <string name="gs_hub_line_ready">Game Space active</string>
+  <string name="gs_hub_line_ready">Astro-Boost active</string>
   <string name="gs_hub_line_rec">Recording in progress</string>
   <string name="gs_hub_mode_balance">Balance</string>
   <string name="gs_hub_mode_eco">Eco</string>
@@ -124,14 +124,14 @@
   <string name="gs_look_edge">Dock edge</string>
   <string name="gs_look_style">Overlay style</string>
   <string name="gs_look_title">Panel look</string>
-  <string name="gs_master_title">Game Space</string>
+  <string name="gs_master_title">Astro-Boost</string>
   <string name="gs_mode_explore">Explore</string>
   <string name="gs_mode_explore_desc">Free rotation. Portrait or landscape, however you hold the phone.</string>
   <string name="gs_mode_failed">CPU mode failed: %1$s</string>
   <string name="gs_mode_gamepad">Gamepad</string>
   <string name="gs_mode_gamepad_desc">Console-style home for a controller: game shelf, hero art and widget cards. Landscape only, fully navigable with the D-pad.</string>
   <string name="gs_mode_handheld">Handheld</string>
-  <string name="gs_mode_handheld_desc">Locks the app to 16:9 landscape and opens the full-screen Game Space console.</string>
+  <string name="gs_mode_handheld_desc">Locks the app to 16:9 landscape and opens the full-screen Astro-Boost console.</string>
   <string name="gs_mode_saved_nonroot">Mode saved</string>
   <string name="gs_monitor">Monitor</string>
   <string name="gs_need_dnd">Grant Do Not Disturb access first</string>
@@ -140,7 +140,7 @@
   <string name="gs_no_calls_off">Incoming calls allowed again</string>
   <string name="gs_no_calls_on">Incoming calls blocked</string>
   <string name="gs_no_game">No game is running. Open a game from your list to use Performance mode</string>
-  <string name="gs_notif_channel">Game Space</string>
+  <string name="gs_notif_channel">Astro-Boost</string>
   <string name="gs_notif_idle">Waiting for a game to launch</string>
   <string name="gs_notif_playing">Playing %1$s</string>
   <string name="gs_opt_bright">Lock brightness mode</string>
@@ -160,7 +160,7 @@
   <string name="gs_opt_ram">Clear RAM on launch</string>
   <string name="gs_opt_ram_desc">Kills cached background processes when the game opens</string>
   <string name="gs_perm_dnd">Do Not Disturb access</string>
-  <string name="gs_perm_dnd_desc">Optional. Lets Game Space silence interruptions</string>
+  <string name="gs_perm_dnd_desc">Optional. Lets Astro-Boost silence interruptions</string>
   <string name="gs_perm_overlay">Display over other apps</string>
   <string name="gs_perm_overlay_desc">Needed to show the side panel and crosshair</string>
   <string name="gs_perm_shell">Privileged shell (%1$s)</string>
@@ -177,12 +177,12 @@
   <string name="gs_rec_started">Recording started (max 3 min)</string>
   <string name="gs_rec_stopped">Recording saved</string>
   <string name="gs_remove">Remove</string>
-  <string name="gs_root_denied">Root access was denied. Grant GameSpace in your root manager</string>
+  <string name="gs_root_denied">Root access was denied. Grant Astro-Boost in your root manager</string>
   <string name="gs_saved">Saved %1$s</string>
-  <string name="gs_screen_mode_desc">Choose how the app is displayed while you use Game Space.</string>
+  <string name="gs_screen_mode_desc">Choose how the app is displayed while you use Astro-Boost.</string>
   <string name="gs_screen_mode_title">Screen mode</string>
   <string name="gs_search">Search apps</string>
-  <string name="gs_shizuku_not_ready">Shizuku is not running or GameSpace has no permission yet. Start Shizuku and grant access</string>
+  <string name="gs_shizuku_not_ready">Shizuku is not running or Astro-Boost has no permission yet. Start Shizuku and grant access</string>
   <string name="gs_snap_saved">Super Snap: %1$d shots saved</string>
   <string name="gs_status_off">Off</string>
   <string name="gs_status_playing">Playing %1$s</string>
@@ -337,10 +337,10 @@
   <string name="gsx_g_temp">TEMP</string>
   <string name="gsx_gen_bright">Lock brightness</string>
   <string name="gsx_gen_bright_desc">Disable auto brightness adjustment</string>
-  <string name="gsx_gen_hide">Hide Game Space launcher icon</string>
+  <string name="gsx_gen_hide">Hide Astro-Boost launcher icon</string>
   <string name="gsx_gen_hide_desc">Hide only this app icon; restore it from Game Center via the session notification</string>
   <string name="gsx_gen_note">Energy saving uses 60 Hz for Auto game profiles with privileged access. Launcher changes depend on your launcher.</string>
-  <string name="gsx_gen_open">Game Space opening animation</string>
+  <string name="gsx_gen_open">Astro-Boost opening animation</string>
   <string name="gsx_gen_saver">Screen energy saving mode</string>
   <string name="gsx_gen_saver_desc">Lower power use while the screen is on</string>
   <string name="gsx_gen_start">Game assistant start animation</string>
@@ -360,7 +360,7 @@
   <string name="gsx_gpu_speed">Speed first</string>
   <string name="gsx_gpu_tex">Texture filter</string>
   <string name="gsx_help_1_d">A console that launches your games with a tuned loadout: do not disturb, brightness lock, refresh rate and CPU mode.</string>
-  <string name="gsx_help_1_t">What is Game Space?</string>
+  <string name="gsx_help_1_t">What is Astro-Boost?</string>
   <string name="gsx_help_2_d">Items tagged Ready work now. Items tagged Preview only save your choice until their logic is added.</string>
   <string name="gsx_help_2_t">Real and preview items</string>
   <string name="gsx_help_3_d">Open the Control Panel from Super Base to keep a separate set of options for each game.</string>
@@ -396,7 +396,7 @@
   <string name="gsx_nav_control">Control</string>
   <string name="gsx_nav_control_title">Control Panel</string>
   <string name="gsx_nav_home">Home</string>
-  <string name="gsx_nav_home_title">Game Space</string>
+  <string name="gsx_nav_home_title">Astro-Boost</string>
   <string name="gsx_nav_settings">Settings</string>
   <string name="gsx_nav_settings_title">Settings</string>
   <string name="gsx_nav_tools">Tools</string>
@@ -409,7 +409,7 @@
   <string name="gsx_net_prio">Wi-Fi low-latency lock</string>
   <string name="gsx_net_prio_desc">Requests low-latency Wi-Fi for the active game. Requires Root or a compatible Shizuku/Axeron backend.</string>
   <string name="gsx_wifi_off">Wi-Fi low latency is off.</string>
-  <string name="gsx_wifi_waiting">Wi-Fi low latency will be requested when GameSpace detects the game.</string>
+  <string name="gsx_wifi_waiting">Wi-Fi low latency will be requested when Astro-Boost detects the game.</string>
   <string name="gsx_wifi_eco">Wi-Fi low latency is paused in Eco mode.</string>
   <string name="gsx_wifi_access">Wi-Fi low latency requires connected Root, Shizuku or Axeron access.</string>
   <string name="gsx_wifi_starting">Requesting a Wi-Fi lock for the game…</string>
@@ -433,8 +433,8 @@
   <string name="gsx_nr_keep_hint">Choose the apps the limiter must never touch in Explore mode, under Shizuku Tools.</string>
   <string name="gsx_nr_lvl_adb">Shizuku (ADB, no root). Works: Game Mode, memory clean, background limiter, refresh rate lock, screenshot and recording, Battery Saver off. Needs root: CPU and GPU frequency, governor, process priority.</string>
   <string name="gsx_nr_lvl_basic">Basic mode - nothing privileged runs. Start Shizuku, then switch to ADB mode in Settings to unlock these tools.</string>
-  <string name="gsx_nr_lvl_root">Root mode - every Game Space feature is available.</string>
-  <string name="gsx_nr_lvl_shizuku_root">Shizuku is running as root - every Game Space feature is available, including CPU and GPU control.</string>
+  <string name="gsx_nr_lvl_root">Root mode - every Astro-Boost feature is available.</string>
+  <string name="gsx_nr_lvl_shizuku_root">Shizuku is running as root - every Astro-Boost feature is available, including CPU and GPU control.</string>
   <string name="gsx_nr_mode_failed">The mode could not be applied. Check that Shizuku or root is still connected.</string>
   <string name="gsx_nr_mode_note">Without root each mode maps to Android Game Mode: Balance leaves it alone, Dynamic and Performance request Performance Game Mode. Dynamic steps back to Standard when the phone reports thermal throttling and returns when it cools.</string>
   <string name="gsx_nr_mode_saved">Mode saved</string>
@@ -442,7 +442,7 @@
   <string name="gsx_nr_mode_waiting">Mode saved - it is applied when a game starts</string>
   <string name="gsx_nr_modes_body">Balance: leaves system Game Mode untouched. Dynamic: Performance Game Mode, drops to Standard when the phone reports moderate thermal throttling, returns when it cools. Performance: Performance Game Mode, plus fixed performance mode if you enabled it.</string>
   <string name="gsx_nr_modes_title">What the modes do without root</string>
-  <string name="gsx_nr_note">Only changes that Android really accepts are applied, and every one is restored when the session ends, even if GameSpace was closed in the middle of a game.</string>
+  <string name="gsx_nr_note">Only changes that Android really accepts are applied, and every one is restored when the session ends, even if Astro-Boost was closed in the middle of a game.</string>
   <string name="gsx_nr_open_manager">Open access manager</string>
   <string name="gsx_nr_open_settings">Set up ADB mode</string>
   <string name="gsx_nr_ram">Clean memory</string>
@@ -629,19 +629,19 @@
   <string name="gsx_tile_trim">Trim cache</string>
   <string name="gsx_trim_done">App caches trimmed</string>
   <string name="gsx_ui_only_note">UI preview - settings are saved, but not applied to the system yet.</string>
-  <string name="help_faq_gs_modes_body">Android only lets root change CPU and GPU frequency. A no-root app that shows such a slider would be doing nothing. GameSpace instead uses what Android officially allows: Game Mode, thermal-aware stepping and background limiting. Custom Mode values are still saved and used the moment you switch to Root.</string>
+  <string name="help_faq_gs_modes_body">Android only lets root change CPU and GPU frequency. A no-root app that shows such a slider would be doing nothing. Astro-Boost instead uses what Android officially allows: Game Mode, thermal-aware stepping and background limiting. Custom Mode values are still saved and used the moment you switch to Root.</string>
   <string name="help_faq_gs_modes_title">Why is there no CPU frequency slider in Shizuku mode?</string>
-  <string name="help_faq_gs_shizuku_body">Start Shizuku (wireless debugging or adb), grant GameSpace access, then choose ADB mode in Settings. Game Space then uses only commands the shell user may run: Game Mode, memory clean, appops, settings and power commands. Kernel files such as CPU governor or GPU clocks cannot be written from that shell, so those controls stay disabled instead of pretending. If your Shizuku runs as root, GameSpace detects it and unlocks the root features automatically.</string>
-  <string name="help_faq_gs_shizuku_title">Game Space with Shizuku (no root)</string>
+  <string name="help_faq_gs_shizuku_body">Start Shizuku (wireless debugging or adb), grant Astro-Boost access, then choose ADB mode in Settings. Astro-Boost then uses only commands the shell user may run: Game Mode, memory clean, appops, settings and power commands. Kernel files such as CPU governor or GPU clocks cannot be written from that shell, so those controls stay disabled instead of pretending. If your Shizuku runs as root, Astro-Boost detects it and unlocks the root features automatically.</string>
+  <string name="help_faq_gs_shizuku_title">Astro-Boost with Shizuku (no root)</string>
   <string name="help_gamespace_b1">Master switch: turns detection on. Add games with Add game; each game can keep its own profile or follow the global defaults.</string>
   <string name="help_gamespace_b2">Permissions: Usage Access finds the game in front, Display over other apps shows the panel. Both are requested only here.</string>
-  <string name="help_gamespace_b3">Per session GameSpace can set Do Not Disturb, block heads-up notifications, lock brightness mode and refresh rate, and request Game Mode. Every value is saved first and put back when you leave the game.</string>
+  <string name="help_gamespace_b3">Per session Astro-Boost can set Do Not Disturb, block heads-up notifications, lock brightness mode and refresh rate, and request Game Mode. Every value is saved first and put back when you leave the game.</string>
   <string name="help_gamespace_b4">Modes: Balance, Dynamic and Performance. With root they control CPU governor and frequency per cluster. In Shizuku ADB mode they map to Android Game Mode, and Dynamic steps down when the phone reports thermal throttling.</string>
   <string name="help_gamespace_b5">Shizuku Tools (no root): Performance Game Mode, memory clean, background limiter with an always-allowed list, Battery Saver off, and an experimental fixed performance mode. Root Tools adds process priority, scheduler boost, read-ahead and swap pressure.</string>
   <string name="help_gamespace_b6">Panel styles: Energy Cube (landscape hub with left and right menus) or Compact. Handheld is the Mecha console; Explore is the scrolling screen. Both use the same settings.</string>
   <string name="help_gamespace_b7">The Energy Cube splash only lists what really happened in this session. If your mode cannot do something, it is simply not listed.</string>
   <string name="help_gamespace_desc">Launches your games with a tuned loadout and gives an in-game panel with live stats, quick toggles and performance modes. It works in Root mode and in Shizuku (no root) mode.</string>
-  <string name="help_gamespace_title">Game Space</string>
+  <string name="help_gamespace_title">Astro-Boost</string>
   <string name="help_gamespace_warn">Game Mode and fixed performance depend on the ROM and on each game; some ignore them. CPU and GPU frequency control needs root. The background limiter can delay messages from limited apps while you play.</string>
   <string name="ui_0054e707d5a9">Back up</string>
   <string name="ui_0076967a94f3">Backup &amp; restore</string>
@@ -661,7 +661,7 @@
   <string name="ui_03d463b7203a">SOURCES</string>
   <string name="ui_048034cf1900">kernel node: </string>
   <string name="ui_052471ebc9ca">Uses phone notification actions when the dialer provides them</string>
-  <string name="ui_053e1a5e016f">Saves every Game Space setting, per-game profile, note, and playtime record to a file you choose.</string>
+  <string name="ui_053e1a5e016f">Saves every Astro-Boost setting, per-game profile, note, and playtime record to a file you choose.</string>
   <string name="ui_058121ed24cf">Statistics use the same saved sessions as Handheld. No sample values are used.</string>
   <string name="ui_059fa1712720">Cyber HUD</string>
   <string name="ui_063d398bcb67">GHz</string>
@@ -672,7 +672,7 @@
   <string name="ui_076fa03b0132">foreground: </string>
   <string name="ui_087a58561ed2">Attach the report when you open an issue on GitHub, together with the steps that reproduce the problem.</string>
   <string name="ui_088bc543eb02">COMPETITIVE KEY</string>
-  <string name="ui_08c7e0e31830">Game Space protected corner</string>
+  <string name="ui_08c7e0e31830">Astro-Boost protected corner</string>
   <string name="ui_08d829673660">SurfaceFlinger timestats (layer)</string>
   <string name="ui_08ea13790861">Reply failed; open the source app</string>
   <string name="ui_09490fddd6ab">Gamepad, joystick and mouse connection messages during games</string>
@@ -736,7 +736,7 @@
   <string name="ui_19aa0051fb08">No playtime yet</string>
   <string name="ui_19bb82a7dd29">Standard Android access</string>
   <string name="ui_19d765f5c9ef">BTN_GAMEPAD</string>
-  <string name="ui_1ad3eaf535c9">GameSpace-AxeronProv</string>
+  <string name="ui_1ad3eaf535c9">Astro-Boost-AxeronProv</string>
   <string name="ui_1b0454163b7c">Barrage and call popups appear only in an unlocked, detected game session. Call answer/reject availability depends on the dialer notification.</string>
   <string name="ui_1b6e934c3bb6">STOP TRIGGER</string>
   <string name="ui_1b7adedec62c">Show stopwatch</string>
@@ -815,7 +815,7 @@ access</string>
   <string name="ui_33c32fd58fdb">Swipe again to open</string>
   <string name="ui_343cd0ac847a">BIG</string>
   <string name="ui_345545f7ab2b">Filter applied, but restore failed. Check permission and reset color settings.</string>
-  <string name="ui_345a01ff029c">GameSpace-ShizukuProv</string>
+  <string name="ui_345a01ff029c">Astro-Boost-ShizukuProv</string>
   <string name="ui_34b86033459d">Toast</string>
   <string name="ui_350c59854057">CLOSE WHEEL</string>
   <string name="ui_356fa8b782da">BLAST</string>
@@ -867,7 +867,7 @@ access</string>
   <string name="ui_41d08be6d22e">Wait for the current operation.</string>
   <string name="ui_420e2f112e00">ShellDropTarget</string>
   <string name="ui_4258c8a4221a">Blue–yellow</string>
-  <string name="ui_428b054146b9">apps in Game Space</string>
+  <string name="ui_428b054146b9">apps in Astro-Boost</string>
   <string name="ui_42a1dbac3d81">Rejected unsafe fan node path.</string>
   <string name="ui_43234f647878">Could not write the file.</string>
   <string name="ui_4343e7f1c308">ZkmAxeronShell</string>
@@ -889,7 +889,7 @@ access</string>
   <string name="ui_4758bb84be23">Show a small popup when a gamepad, joystick or mouse connects during a game</string>
   <string name="ui_47fc7237caf3">s] shown=</string>
   <string name="ui_480717276220">VULKAN</string>
-  <string name="ui_481c26781380">GameSpace FPS report
+  <string name="ui_481c26781380">Astro-Boost FPS report
 </string>
   <string name="ui_4850b174b713">Required</string>
   <string name="ui_487feac91875"> | period </string>
@@ -897,10 +897,10 @@ access</string>
   <string name="ui_493e22dbff62">Waiting for a match…</string>
   <string name="ui_495496f0156b">SD</string>
   <string name="ui_49836b8c660a">Drag a game region such as a minimap. Snapshots update about every 1.5 seconds plus capture time. Drag the title to move; size changes apply next time. This is not live video. Screens blocking capture are unsupported.</string>
-  <string name="ui_49f57f153a42">Game Space watermark</string>
+  <string name="ui_49f57f153a42">Astro-Boost watermark</string>
   <string name="ui_49f87a9fe6b6">Shizuku permission not granted</string>
   <string name="ui_4a8a4f466770">ZKMSAVE </string>
-  <string name="ui_4b0dee91657d">GameSpace diagnostics</string>
+  <string name="ui_4b0dee91657d">Astro-Boost diagnostics</string>
   <string name="ui_4ba397bdcfd3">Game active: the new preset applies on the next detector tick.</string>
   <string name="ui_4bd44b5149de">GitHub sent a response that is not a release.</string>
   <string name="ui_4c8f74b80968">HiddenApiBypass</string>
@@ -950,7 +950,7 @@ access</string>
   <string name="ui_57ba5ed67bdb">Sensors restricted by Android show Unavailable, not simulated values. ≈ means GPU load is estimated from the clock ratio.</string>
   <string name="ui_57fd7a0cf33f">Selected</string>
   <string name="ui_58cfa47dbc72">Choose access to read device information and apply performance settings.</string>
-  <string name="ui_58d1791ae4fe">GameSpace-AxeronWait</string>
+  <string name="ui_58d1791ae4fe">Astro-Boost-AxeronWait</string>
   <string name="ui_5920cadef64f">Open the selected game, then start the tool from the in-game overlay.</string>
   <string name="ui_592b787e3257">Allow display over other apps.</string>
   <string name="ui_59a25208f5d9">ADB mode needs Shizuku running with permission granted</string>
@@ -982,7 +982,7 @@ access</string>
   <string name="ui_5f5659c9284b">Shares a report with your phone, Android version, app version and access mode. Add what went wrong.</string>
   <string name="ui_5f5c32183cd6">In-game swipe center Y</string>
   <string name="ui_5f6889f38a2f">pm trim-caches 2G &gt;/dev/null 2&gt;&amp;1; echo ZKMOK</string>
-  <string name="ui_5f83b81ee1c7">Enable Game Space</string>
+  <string name="ui_5f83b81ee1c7">Enable Astro-Boost</string>
   <string name="ui_5f9049ca646d">The action only runs when you press its button in the in-game panel. Default target is screen centre.</string>
   <string name="ui_600f22c13f36">Network settings</string>
   <string name="ui_6089f7aa3d66">Drag → release · one swipe</string>
@@ -997,15 +997,15 @@ access</string>
   <string name="ui_6448871fad6b">Filter applied and restored successfully.</string>
   <string name="ui_6477f029ea9a">GPU freq.</string>
   <string name="ui_64aee8c6cbd0">Player</string>
-  <string name="ui_64fda1d23a15">Game Space cannot detect games or draw its panel until these are on.</string>
+  <string name="ui_64fda1d23a15">Astro-Boost cannot detect games or draw its panel until these are on.</string>
   <string name="ui_6547f607f7b5">Status is checked again every time you return from system Settings. Only the permissions marked Required are needed for the game panel to work.</string>
   <string name="ui_661be61e5409">Display speed</string>
   <string name="ui_669ea7f8b460">Cannot open screenshot destination</string>
   <string name="ui_66cc390c1bcf">Could not read that file.</string>
-  <string name="ui_66fdc62cbc33">Choose ADB or Root access in GameSpace settings</string>
+  <string name="ui_66fdc62cbc33">Choose ADB or Root access in Astro-Boost settings</string>
   <string name="ui_674509f4e035">Map physical EV_KEY trigger events</string>
   <string name="ui_67a2e750734e">BTN_SOUTH</string>
-  <string name="ui_67db654d9a57">Disable Game Space</string>
+  <string name="ui_67db654d9a57">Disable Astro-Boost</string>
   <string name="ui_68ba627891d4">soc: </string>
   <string name="ui_68f05ee68f99">CONFIRM RESET</string>
   <string name="ui_6911fa236666">LITTLE</string>
@@ -1026,7 +1026,7 @@ access</string>
   <string name="ui_6d784d95c638">Font size</string>
   <string name="ui_6e42b2bb9321">Checking active access mode…</string>
   <string name="ui_6e7129c5b81c"> in *</string>
-  <string name="ui_6f223880138b">Add a game to Game Space first.</string>
+  <string name="ui_6f223880138b">Add a game to Astro-Boost first.</string>
   <string name="ui_6f791cafefca">Needs Root or Shizuku/Axeron; no shell access right now. </string>
   <string name="ui_70557dbaa7f8">Not included: access mode (Root/Shizuku), launcher-icon state, profile picture link, and the wallpaper image file.</string>
   <string name="ui_70733125240f">Add games to the app list to start recording sessions.</string>
@@ -1039,7 +1039,7 @@ access</string>
   <string name="ui_71d2835bb950">Detects which game is in the foreground.</string>
   <string name="ui_7234213a42c2">Open profile</string>
   <string name="ui_724936ef74ee">Active player</string>
-  <string name="ui_724dc53d6096">Game Space session tools</string>
+  <string name="ui_724dc53d6096">Astro-Boost session tools</string>
   <string name="ui_7262d34301e9">GPU Load</string>
   <string name="ui_72d0059de792">ADB</string>
   <string name="ui_72dfcfb0c470">L</string>
@@ -1071,7 +1071,7 @@ access</string>
   <string name="ui_79b1a3795041">Inferno</string>
   <string name="ui_79c1030a2634">Loading apps…</string>
   <string name="ui_7a7400f46669">not started</string>
-  <string name="ui_7ab7768e19f4">Saves all Game Space settings, game profiles, notes and playtime to a file. Access mode, profile picture link and the wallpaper image are not included.</string>
+  <string name="ui_7ab7768e19f4">Saves all Astro-Boost settings, game profiles, notes and playtime to a file. Access mode, profile picture link and the wallpaper image are not included.</string>
   <string name="ui_7ac39bab175b">}: no timestamps</string>
   <string name="ui_7b29759c90e2">Barrage message and incoming-call popup read the notifications you select.</string>
   <string name="ui_7b595f11e85f">CPU/GPU frequencies depend on sysfs paths exposed by the ROM. Temperature readings show battery temperature, not CPU/GPU core temperature.</string>
@@ -1130,12 +1130,12 @@ access</string>
   <string name="ui_8ae2e5630b9a">ZKM_UID=</string>
   <string name="ui_8b9c643731c9">Trigger</string>
   <string name="ui_8c3013e39f0a">RAM used</string>
-  <string name="ui_8c359d10ff10">No games in Game Space yet.</string>
+  <string name="ui_8c359d10ff10">No games in Astro-Boost yet.</string>
   <string name="ui_8c45c79c6d11">Command failed</string>
   <string name="ui_8c88a57230c4">Hang-up</string>
   <string name="ui_8ccf767383e5">Small Range</string>
   <string name="ui_8d32d7ea4cdd">Check Root / Shizuku access</string>
-  <string name="ui_8dad83a1d43e">GameSpace/SuperSnap</string>
+  <string name="ui_8dad83a1d43e">Astro-Boost/SuperSnap</string>
   <string name="ui_8de86b2b0f8d"> ]; then echo </string>
   <string name="ui_8e2ddc61e6f8">Overlay Tools</string>
   <string name="ui_8e588cd18774">Medium</string>
@@ -1169,7 +1169,7 @@ access</string>
   <string name="ui_976e0db4ed25">Clear background apps based on access mode</string>
   <string name="ui_978af2fb1d05">Natural+</string>
   <string name="ui_98591eeba981">OPEN FLOATING COUNTER</string>
-  <string name="ui_98f9fcf1801c">GameSpace-ShizukuWait</string>
+  <string name="ui_98f9fcf1801c">Astro-Boost-ShizukuWait</string>
   <string name="ui_999c331310b1">Manual pull counter, saved per game</string>
   <string name="ui_9a0b4431bfc0">Astro-Boost</string>
   <string name="ui_9a3f177bf0f9">Root shell access</string>
@@ -1198,7 +1198,7 @@ access</string>
   <string name="ui_a175594df8b4">No apps yet. Add a game to configure profiles.</string>
   <string name="ui_a17beaeb3232">' RUN_ANY_IN_BACKGROUND '</string>
   <string name="ui_a2430296e9f8">Your favorite game is based on lifetime playtime in Astro-Boost.</string>
-  <string name="ui_a3094f2f913b">The file is too large to be a GameSpace backup.</string>
+  <string name="ui_a3094f2f913b">The file is too large to be a Astro-Boost backup.</string>
   <string name="ui_a338e1ae7bf9">Astro-Boost GAME SPACE</string>
   <string name="ui_a383e3e909cd">Block system heads-up</string>
   <string name="ui_a389cd8820d8">Empty or low-detail area. Select another image.</string>
@@ -1221,7 +1221,7 @@ access</string>
   <string name="ui_a814b8d5158f">All Game Assist tools stopped.</string>
   <string name="ui_a8283ade3185">Undo</string>
   <string name="ui_a83af2f7681f">, 0)} pull</string>
-  <string name="ui_a89c88c5ff1c">Astro-Boost GameSpace diagnostic report</string>
+  <string name="ui_a89c88c5ff1c">Astro-Boost Astro-Boost diagnostic report</string>
   <string name="ui_a9aba613ae7d">dump empty, re-enabling</string>
   <string name="ui_a9d666812c91">Root access denied</string>
   <string name="ui_ab2882c86465">TOTAL</string>
@@ -1263,7 +1263,7 @@ access</string>
   <string name="ui_b5cf01f4bfa4">Plugin, Root &amp; Shizuku</string>
   <string name="ui_b5e5ff609a98">Choose in the app. Your choice is saved for the next launch.</string>
   <string name="ui_b601f4e650d4">CPU temperature</string>
-  <string name="ui_b6669b2736ef">These effects light the Game Space console UI. Physical rear LEDs require device-specific OEM support.</string>
+  <string name="ui_b6669b2736ef">These effects light the Astro-Boost console UI. Physical rear LEDs require device-specific OEM support.</string>
   <string name="ui_b6bd0af76db2">Open usage access settings</string>
   <string name="ui_b6f422ce77a9">Open Shizuku</string>
   <string name="ui_b72387e8e0ae">Adjusts screen saturation through the existing backend. Does not change textures, render resolution, HDR, or add image enhancement hardware. Select Normal to restore; colors return to neutral when the session ends.</string>
@@ -1297,7 +1297,7 @@ access</string>
   <string name="ui_bf7833cd57d4">Enable overlay and usage access from Home. Permissions are requested only when you open their settings.</string>
   <string name="ui_bf99a8d269fc">Letterbox</string>
   <string name="ui_bfa6c46215ae">Requires Root or Shizuku/Axeron.</string>
-  <string name="ui_c05d4bf44ffc">GameSpaceKernel</string>
+  <string name="ui_c05d4bf44ffc">Astro-BoostKernel</string>
   <string name="ui_c0926914a007">ZKM_INPUT_BIN=</string>
   <string name="ui_c0e7573cde54">PER GAME</string>
   <string name="ui_c0e93c9df274">Shizuku is not installed. Install and start Shizuku first.</string>
@@ -1389,10 +1389,10 @@ access</string>
   <string name="ui_d486dfbd5fb5">Green</string>
   <string name="ui_d4aa0814b55e">A dedicated competitive key requires supported device hardware and its OEM service. No compatible integration is bundled with this app.</string>
   <string name="ui_d4b3bf4fab00">) &amp;&amp; joined.contains(</string>
-  <string name="ui_d5d10a73f621">Enable Game Space detection first, so its notification can reopen this app</string>
+  <string name="ui_d5d10a73f621">Enable Astro-Boost detection first, so its notification can reopen this app</string>
   <string name="ui_d5d91124c5b8">PERF</string>
   <string name="ui_d634fecc37f4">NEEDS ACCESS</string>
-  <string name="ui_d64e9d115354">Screenshots use the existing Root/Shizuku capture access and save to Pictures/GameSpace. The video watermark is drawn straight into the recording, so it does not need overlay permission. Super Snap also stamps each capture when enabled.</string>
+  <string name="ui_d64e9d115354">Screenshots use the existing Root/Shizuku capture access and save to Pictures/Astro-Boost. The video watermark is drawn straight into the recording, so it does not need overlay permission. Super Snap also stamps each capture when enabled.</string>
   <string name="ui_d696a35bdd18">Profile</string>
   <string name="ui_d69967aab62e">Add 5 games</string>
   <string name="ui_d69b6e11c7f3">SurfaceView</string>
@@ -1421,7 +1421,7 @@ access</string>
   <string name="ui_ddbfe8171535">ZKMCPU </string>
   <string name="ui_de1b8dc48e33">HP · 393 × 852</string>
   <string name="ui_de5a6f78116e">V</string>
-  <string name="ui_de5d1fa097e2">This file is not a GameSpace backup.</string>
+  <string name="ui_de5d1fa097e2">This file is not a Astro-Boost backup.</string>
   <string name="ui_de721ad9ce67">suBlocking() must not be called from the main thread</string>
   <string name="ui_deb0e0639d5d">ACTION TARGET</string>
   <string name="ui_deebfd786ccc">No release has been published yet.</string>
@@ -1479,7 +1479,7 @@ access</string>
   <string name="ui_ee980533f1b8">ZKMOK</string>
   <string name="ui_ef2c6b00a0eb">)}' 2&gt;/dev/null</string>
   <string name="ui_ef6691545d2c">Standard</string>
-  <string name="ui_efc52d3b2ca1">Input not sent: choose ROOT or ADB (Shizuku/Axeron) in GameSpace access settings.</string>
+  <string name="ui_efc52d3b2ca1">Input not sent: choose ROOT or ADB (Shizuku/Axeron) in Astro-Boost access settings.</string>
   <string name="ui_efe06dc4077b">System anti mistouch</string>
   <string name="ui_f14e3cf98455">)}' -mindepth 1 -maxdepth 1 -type d 2&gt;/dev/null</string>
   <string name="ui_f1501acc3166">'; fi
@@ -1506,7 +1506,7 @@ shell: </string>
   <string name="ui_f78628ad511e">MID</string>
   <string name="ui_f839ddf34290">Tools run only while this game is visible</string>
   <string name="ui_f852d87b5b43">Exynos GPU</string>
-  <string name="ui_f87d56ff2302">Capture counts start with this update and include media created through Game Space.</string>
+  <string name="ui_f87d56ff2302">Capture counts start with this update and include media created through Astro-Boost.</string>
   <string name="ui_f93a688986b2">SWIPE WHEEL</string>
   <string name="ui_f94521fd9090"> | grep -qx </string>
   <string name="ui_f9486bc7d108">No playtime recorded in this period yet.</string>
@@ -1672,7 +1672,7 @@ in one go</string>
   <string name="ui_fa2af1f1e6ea">Your data stays
 on your phone</string>
   <string name="ui_b2232224fd0b">Your settings, game profiles, playtime, notes, profile name and picture, and crash logs live only in this app's private storage. Uninstalling the app or clearing its data deletes all of it.</string>
-  <string name="ui_3491af79d824">Astro-Boost Game Space does not collect, upload, sell or share any personal data. There is no account, no sign-in, no ads, no analytics, no tracker and no crash-reporting service.</string>
+  <string name="ui_3491af79d824">Astro-Boost Astro-Boost does not collect, upload, sell or share any personal data. There is no account, no sign-in, no ads, no analytics, no tracker and no crash-reporting service.</string>
   <string name="ui_7de6bee50e63">Astro-Boost collects nothing. Settings, profiles and playtime are stored offline on this device.</string>
   <string name="ui_a2f258cd1287">• Draw over other apps: shows the in-game panel, crosshair and edge protection.
 • Usage access: detects which game is open and counts playtime, on this device only.
@@ -1688,11 +1688,11 @@ on your phone</string>
   <string name="about_eab0e95276df">Contributor</string>
   <string name="about_ddea7bb7f630">Contributor details are unavailable. Try again later.</string>
   <string name="about_a60a223c98b2">Contributors</string>
-  <string name="about_7bdb265c72fa">Discuss Astro-Boost GameSpace</string>
+  <string name="about_7bdb265c72fa">Discuss Astro-Boost Astro-Boost</string>
   <string name="about_aac3ef4a804c">Explore our community spaces</string>
   <string name="about_c9f2109fe144">Explore the code on GitHub</string>
   <string name="about_eef132dd97e2">Follow development build updates</string>
-  <string name="about_eca8274fb81d">GameSpace group</string>
+  <string name="about_eca8274fb81d">Astro-Boost group</string>
   <string name="about_e9c2cc875787">Help fund development</string>
   <string name="about_4e22c1121216">Join the community</string>
   <string name="about_824d76b124e6">Learn more</string>
@@ -1748,7 +1748,7 @@ on your phone</string>
   <string name="rewards_wallpaper_v832_28">Reward</string>
   <string name="rewards_wallpaper_v832_29">First session</string>
   <string name="rewards_wallpaper_v832_30">Record your first game session</string>
-  <string name="rewards_wallpaper_v832_31">Add 5 games to Game Space</string>
+  <string name="rewards_wallpaper_v832_31">Add 5 games to Astro-Boost</string>
   <string name="rewards_wallpaper_v832_32">Weekly player</string>
   <string name="rewards_wallpaper_v832_33">Play on 7 days within 90 days</string>
   <string name="rewards_wallpaper_v832_34">Record 50 hours of total playtime</string>
@@ -1766,9 +1766,9 @@ on your phone</string>
   <string name="rewards_wallpaper_v832_46">Long journey</string>
   <string name="rewards_wallpaper_v832_47">Record 500 hours of total playtime</string>
   <string name="rewards_wallpaper_v832_48">Shelf builder</string>
-  <string name="rewards_wallpaper_v832_49">Add 10 games to Game Space</string>
+  <string name="rewards_wallpaper_v832_49">Add 10 games to Astro-Boost</string>
   <string name="rewards_wallpaper_v832_50">Library curator</string>
-  <string name="rewards_wallpaper_v832_51">Add 20 games to Game Space</string>
+  <string name="rewards_wallpaper_v832_51">Add 20 games to Astro-Boost</string>
   <string name="rewards_wallpaper_v832_52">Returning player</string>
   <string name="rewards_wallpaper_v832_53">Play on 3 days within 90 days</string>
   <string name="rewards_wallpaper_v832_54">Two weeks of play</string>
@@ -1800,7 +1800,7 @@ on your phone</string>
   <string name="device_tools_v837_10">Export failed</string>
   <string name="device_tools_v837_11">Exported</string>
   <string name="device_tools_v837_12">Extended menu</string>
-  <string name="device_tools_v837_13">GameSpace PSS</string>
+  <string name="device_tools_v837_13">Astro-Boost PSS</string>
   <string name="device_tools_v837_14">Gyroscope</string>
   <string name="device_tools_v837_15">Hardware minimum interval</string>
   <string name="device_tools_v837_16">Hold</string>
@@ -1837,7 +1837,7 @@ on your phone</string>
   <string name="device_tools_v837_47">steps</string>
   <string name="device_tools_v837_48">top -b -n 2 -d 1 -m 30 -o PID,%CPU,RES,S,ARGS</string>
   <string name="fps_ui_v8373_1">FPS reader mode</string>
-  <string name="fps_ui_v8373_2">Choose how GameSpace measures FPS.</string>
+  <string name="fps_ui_v8373_2">Choose how Astro-Boost measures FPS.</string>
   <string name="fps_ui_v8373_3">Android</string>
   <string name="fps_ui_v8373_4">GPU / Adreno</string>
   <string name="fps_ui_v8373_5">Universal Beta</string>
@@ -1902,7 +1902,7 @@ on your phone</string>
   <string name="explore_redesign_010">Appearance &amp; display</string>
   <string name="explore_redesign_011">Automatic profiles and thermal protection</string>
   <string name="explore_redesign_012">Automation &amp; protection</string>
-  <string name="explore_redesign_013">Back up or restore your GameSpace data</string>
+  <string name="explore_redesign_013">Back up or restore your Astro-Boost data</string>
   <string name="explore_redesign_014">Basic, Root, Shizuku and Axeron</string>
   <string name="explore_redesign_015">Build the contents of your in-game panel</string>
   <string name="explore_redesign_016">CPU &amp; GPU</string>
@@ -1924,7 +1924,7 @@ on your phone</string>
   <string name="explore_redesign_032">Existing cluster limits and custom profile configuration</string>
   <string name="explore_redesign_033">Floating windows</string>
   <string name="explore_redesign_034">Focus &amp; launch behavior</string>
-  <string name="explore_redesign_035">Game Space is off</string>
+  <string name="explore_redesign_035">Astro-Boost is off</string>
   <string name="explore_redesign_036">Game icon wallpaper</string>
   <string name="explore_redesign_037">Game launch animation</string>
   <string name="explore_redesign_038">Game networking preferences and panel actions</string>
@@ -1959,7 +1959,7 @@ on your phone</string>
   <string name="explore_redesign_067">Ready to play</string>
   <string name="explore_redesign_068">Remove wallpaper</string>
   <string name="explore_redesign_069">Render &amp; color</string>
-  <string name="explore_redesign_070">Review permissions to finish setting up Game Space.</string>
+  <string name="explore_redesign_070">Review permissions to finish setting up Astro-Boost.</string>
   <string name="explore_redesign_071">Review setup</string>
   <string name="explore_redesign_072">Screenshot watermark</string>
   <string name="explore_redesign_073">Session optimizations</string>
@@ -2063,7 +2063,7 @@ on your phone</string>
   <string name="ui_3a54acf4b78d">Drag the frame over a game area such as the minimap, drag a red corner to resize, then tap OK. The live window opens on the opposite side of the screen; drag it anywhere, tap it for Reselect and Close.</string>
   <string name="ui_9c324fa07bbe">Keep the window away from the selected area, or it will show itself. Android allows one screen capture at a time, so starting screen recording stops live extraction. Screens that block capture show black.</string>
   <string name="ui_cb921ccf2b3b">Intro when entering Handheld/Gamepad mode and the warp effect when pressing START in the lobby</string>
-  <string name="ui_f97c440a01ef">Splash screen shown when you start a game (the game itself, not Game Space)</string>
+  <string name="ui_f97c440a01ef">Splash screen shown when you start a game (the game itself, not Astro-Boost)</string>
   <string name="ui_4e9fdfcd53d6">Start animation style</string>
   <string name="ui_eddff355868e">Energy Cube v2</string>
   <string name="ui_50c55909434d">Dial platform, colour sweep ring and scrolling checklist</string>
@@ -2091,7 +2091,7 @@ on your phone</string>
   <string name="ui_7aaf0911d0a7">Optional: connect Root, Shizuku or Axeron for the deepest tweaks.</string>
   <string name="ui_2fb21c9e49b8">Everything is ready.</string>
   <string name="ui_8c9fe780580e">Tap Next</string>
-  <string name="ui_ed62b6054985">Welcome to Game Space</string>
+  <string name="ui_ed62b6054985">Welcome to Astro-Boost</string>
   <string name="ui_491f0aaf6080">This short tour walks through Handheld mode, one part at a time. You can skip it whenever you like and reopen it from Settings &gt; Help.</string>
   <string name="ui_0bc4c2af5c39">Status bar</string>
   <string name="ui_83860171cfc1">Clock, battery, temperature and live performance numbers stay at the top left while you browse.</string>
@@ -2111,7 +2111,7 @@ on your phone</string>
   <string name="ui_a88f308e9903">Settings menu</string>
   <string name="ui_813800e4de7e">Master switch, preview panel, UI sounds, mode switch, Default control panel, Look and Requirements all live here. Help replays this tour.</string>
   <string name="ui_cfba76de8442">You are ready</string>
-  <string name="ui_1a8192c966f6">Connect a controller at any time and Game Space offers to switch to Gamepad mode. Want to see how Gamepad mode works?</string>
+  <string name="ui_1a8192c966f6">Connect a controller at any time and Astro-Boost offers to switch to Gamepad mode. Want to see how Gamepad mode works?</string>
   <string name="ui_d6fa31af9b08">Welcome to Gamepad mode</string>
   <string name="ui_6768949b63c8">A console-style home for your games. This tour shows where everything is and which button does what.</string>
   <string name="ui_63ac2151ba35">Your game shelf</string>
@@ -2132,7 +2132,7 @@ on your phone</string>
   <string name="ui_ad3f558f06f0">Button hints</string>
   <string name="ui_47564b8a6cf4">The bottom right always lists the buttons that work on the current screen. Touch works everywhere too.</string>
   <string name="ui_60d753b8743d">Controller tips</string>
-  <string name="ui_f1078104fe54">Plug in or unplug a controller whenever you like. Game Space announces it, moves focus to the right place and falls back to touch by itself. Want to see Handheld mode as well?</string>
+  <string name="ui_f1078104fe54">Plug in or unplug a controller whenever you like. Astro-Boost announces it, moves focus to the right place and falls back to touch by itself. Want to see Handheld mode as well?</string>
   <string name="ui_1eff8a6a4683">Nice!</string>
   <string name="ui_5fc4280582ee">Skip all</string>
   <string name="ui_5c3bbefd774b">Every string uses the built-in English text.</string>
@@ -2156,14 +2156,14 @@ on your phone</string>
   <string name="ui_1f100d6dd0a2">Controller connected</string>
   <string name="ui_045894989adb">Controller disconnected</string>
   <string name="ui_8f3095673421">Touch controls are active.</string>
-  <string name="ui_ebe5225f2dbc">Welcome back to Game Space</string>
+  <string name="ui_ebe5225f2dbc">Welcome back to Astro-Boost</string>
   <string name="ui_c4c3ed844eae">New here? Open Settings, then Help, for a quick guided tour.</string>
   <string name="ui_d2163a8b0dd8">Cannot launch this game</string>
   <string name="ui_e9c29ff50cc7">Modes</string>
   <string name="ui_531c282d8eb3">Custom background cover per app</string>
-  <string name="ui_3ee5c4476301">Use this game's cover. Set media in Game Space Center → Wallpaper.</string>
+  <string name="ui_3ee5c4476301">Use this game's cover. Set media in Astro-Boost Center → Wallpaper.</string>
   <string name="ui_23be6e4a1281">Can't start yet - %1$d required access still missing. Open Requirements and grant it first.</string>
-  <string name="ui_7e42d5e579cb">Choose which apps live in Game Space</string>
+  <string name="ui_7e42d5e579cb">Choose which apps live in Astro-Boost</string>
   <string name="ui_fb9cf75606b4">enabled</string>
   <string name="ui_9cb965e5630e">All Apps</string>
   <string name="ui_92c1cdfdf4cb">Enabled</string>
@@ -2188,8 +2188,8 @@ on your phone</string>
   <string name="ui_9b39193dbc79">The three dots open the Settings menu.</string>
   <string name="ui_d4732ade5544">Tap the three dots</string>
   <string name="ui_70f7b475955f">Required access shows here with a red, amber or green dot. Grant the red items and your game starts by itself.</string>
-  <string name="ui_385b235c0597">Help replays this guide at any time. Game Space Center also has written help pages.</string>
-  <string name="ui_1b408c253853">Connect a controller at any time and Game Space offers Gamepad mode. Open Help there for the Gamepad guide.</string>
+  <string name="ui_385b235c0597">Help replays this guide at any time. Astro-Boost Center also has written help pages.</string>
+  <string name="ui_1b408c253853">Connect a controller at any time and Astro-Boost offers Gamepad mode. Open Help there for the Gamepad guide.</string>
   <string name="ui_97522b6b4422">Move along the shelf with the D-pad or left stick. The selected game grows and its page appears below.</string>
   <string name="ui_43cdbe688a68">Tap or swipe the shelf</string>
   <string name="ui_3a016c67aef8">Press %1$s on a selected game to play it. If requirements are red, the Settings menu drops down and the game starts when they turn green. This guide will not launch anything.</string>
@@ -2198,7 +2198,7 @@ on your phone</string>
   <string name="ui_5469c254c189">Tap Media</string>
   <string name="ui_8d46677bf08f">The search icon opens the game Library to add or remove games.</string>
   <string name="ui_05edd79c462c">The gear (or %1$s on the controller) opens Settings: Default control panel, Look, Requirements and Help.</string>
-  <string name="ui_7b40996777cf">Plug in or unplug a controller whenever you like. Game Space announces it and falls back to touch by itself. Open Help in Handheld mode for the Handheld guide.</string>
+  <string name="ui_7b40996777cf">Plug in or unplug a controller whenever you like. Astro-Boost announces it and falls back to touch by itself. Open Help in Handheld mode for the Handheld guide.</string>
   <string name="ui_a6c7a84baa67">Finish</string>
   <string name="ui_308d0ed524b3">Interactive guide</string>
   <string name="ui_f67728f73f22">Runs on the real screen. Arrows show what to press and the guide moves on by itself after each press. Skip and Skip all float on top.</string>
@@ -2245,9 +2245,9 @@ on your phone</string>
   <string name="about_10c53886385d">Explore releases, documentation and the project</string>
   <string name="about_75e27506d437">You can review every permission before granting it, and turn features off again at any time.</string>
   <string name="tpl_93d355dc2e54">Whitelist templates</string>
-  <string name="tpl_d5851075bb91">Apps Game Space never closes, such as your VPN or ping booster</string>
+  <string name="tpl_d5851075bb91">Apps Astro-Boost never closes, such as your VPN or ping booster</string>
   <string name="tpl_a0d65080b9fb">Blacklist templates</string>
-  <string name="tpl_37b99ffe72d0">Apps Game Space closes when a game starts</string>
+  <string name="tpl_37b99ffe72d0">Apps Astro-Boost closes when a game starts</string>
   <string name="tpl_917c4de6d387">Template settings</string>
   <string name="tpl_6b31fa387b64">How the whitelist and blacklist are applied</string>
   <string name="tpl_459f17732116">Backup &amp; share</string>
@@ -2312,7 +2312,7 @@ on your phone</string>
   <string name="tpl_fd1cc0aab6f0">Also ends their services and notifications (strongest)</string>
   <string name="tpl_d181574b25fc">Close background only</string>
   <string name="tpl_62030c79331c">Only processes Android already treats as background</string>
-  <string name="tpl_7f40d818e144">The whitelist always wins: an app that is in both lists is never closed. GameSpace and the game you start are always protected.</string>
+  <string name="tpl_7f40d818e144">The whitelist always wins: an app that is in both lists is never closed. Astro-Boost and the game you start are always protected.</string>
   <string name="tpl_dd96994d01e7">Backup</string>
   <string name="tpl_50dcd741b8f1">Back up config</string>
   <string name="tpl_58f175d3c002">Save every template and the settings to a .json file</string>
@@ -2341,7 +2341,7 @@ on your phone</string>
   <string name="tpl_6b5084e42c07">Select apps</string>
   <string name="tpl_f25b700ed9f0">Templates</string>
   <string name="tpl_8851142da56f">Config</string>
-  <string name="tpl_2769af15404d">Whitelisted apps are never closed by GameSpace</string>
+  <string name="tpl_2769af15404d">Whitelisted apps are never closed by Astro-Boost</string>
   <string name="tpl_62295161f2bc">Tap a category</string>
   <string name="tpl_9d48411a999f">Import file</string>
   <string name="tpl_d0488cbfc565">Paste code</string>
@@ -2357,10 +2357,10 @@ on your phone</string>
   <string name="tpl_0ed78d9bbece">Off = add the backup's templates next to yours</string>
   <string name="tpl_bce06414177f">Search</string>
   <string name="tpl_6f3347fb1ce7">All apps</string>
-  <string name="tpl_c5b050ddcd31">Whitelist the apps GameSpace must never close (VPN, ping booster), blacklist the ones it closes at game start, and share templates.</string>
+  <string name="tpl_c5b050ddcd31">Whitelist the apps Astro-Boost must never close (VPN, ping booster), blacklist the ones it closes at game start, and share templates.</string>
   <string name="tpl_8984ef674c25">FPS Results</string>
   <string name="tpl_2c240671e429">Recorded sessions: average FPS, lows and temperature.</string>
-  <string name="tpl_22e1ccaa5f9a">GameSpace Album</string>
+  <string name="tpl_22e1ccaa5f9a">Astro-Boost Album</string>
   <string name="tpl_b2e989eb453b">Screenshots and recordings made in game.</string>
   <string name="tpl_3ee09072b266">FG (Framegen)</string>
   <string name="tpl_741882843caf">Frame generation x2–x6 for Vulkan and OpenGL ES games.</string>
@@ -2374,35 +2374,35 @@ on your phone</string>
   <string name="tpl_34d028689e94">Advanced boost options.</string>
   <string name="tpl_bc5f6b9ebb56">Everything beyond the game shelf, in one place</string>
   <string name="tpl_bc9becc30e28">Checking the watcher…</string>
-  <string name="tpl_5ad07db6a3bc">Watcher running. GameSpace opens by itself when a game starts.</string>
-  <string name="tpl_f964312cbc58">Watcher is starting… If this stays, open GameSpace once after Shizuku / Axeron is running.</string>
+  <string name="tpl_5ad07db6a3bc">Watcher running. Astro-Boost opens by itself when a game starts.</string>
+  <string name="tpl_f964312cbc58">Watcher is starting… If this stays, open Astro-Boost once after Shizuku / Axeron is running.</string>
   <string name="tpl_c90d41c02a42">Backend mode (light background)</string>
   <string name="tpl_8281c092ff11">Backend mode needs Root, Shizuku or Axeron</string>
-  <string name="tpl_4b80c2bf414a">Show the launcher icon first: in backend mode there is no permanent notification to reopen GameSpace</string>
+  <string name="tpl_4b80c2bf414a">Show the launcher icon first: in backend mode there is no permanent notification to reopen Astro-Boost</string>
   <string name="tpl_734fbe08a034">Whitelist · blacklist · share</string>
   <string name="tpl_8a59266a7ae4">App Templates, FPS Results, Album, FG</string>
-  <string name="tpl_94073bed27be">On by default with Root, Shizuku or Axeron. Works like KernelSU / Magisk: a small daemon runs in the background, the GameSpace app does not. It opens GameSpace (splash, panel, overlays) when one of your games starts and GameSpace closes again after the game. Force stop really stops the app. Root: the daemon also starts at boot.</string>
-  <string name="tpl_754c4519140a">Waiting for Root, Shizuku or Axeron. Start it and GameSpace arms its daemon by itself.</string>
+  <string name="tpl_94073bed27be">On by default with Root, Shizuku or Axeron. Works like KernelSU / Magisk: a small daemon runs in the background, the Astro-Boost app does not. It opens Astro-Boost (splash, panel, overlays) when one of your games starts and Astro-Boost closes again after the game. Force stop really stops the app. Root: the daemon also starts at boot.</string>
+  <string name="tpl_754c4519140a">Waiting for Root, Shizuku or Axeron. Start it and Astro-Boost arms its daemon by itself.</string>
   <string name="ui_37b1384fb757">Add a game</string>
   <string name="ui_199b316c4e16">Android Game Mode blocked this change. Shizuku, Axeron or Root can be connected while the ROM still restricts per-game FPS and resolution. Use the game's graphics settings if this keeps happening.</string>
   <string name="ui_5d0628e34213">Change one game's background</string>
   <string name="ui_d46f4b1f7601">Choose a game cover</string>
-  <string name="ui_612100ff3d19">Find this guide again in Settings → Help. Game Space Center also has help for individual pages.</string>
+  <string name="ui_612100ff3d19">Find this guide again in Settings → Help. Astro-Boost Center also has help for individual pages.</string>
   <string name="ui_c0c1c9c7f9ab">Follow the arrow to try real buttons in your lobby. The guide moves on after each tap. You can reopen it from Settings, then Help.</string>
-  <string name="ui_30d2ef476284">Game Space Center has shared lobby settings, including wallpaper and ZEA.</string>
-  <string name="ui_ca145ec91fe8">GameSpace could not apply or restore these graphics settings.</string>
+  <string name="ui_30d2ef476284">Astro-Boost Center has shared lobby settings, including wallpaper and ZEA.</string>
+  <string name="ui_ca145ec91fe8">Astro-Boost could not apply or restore these graphics settings.</string>
   <string name="ui_5150c79b5a0b">Hide ZEA in the lobby</string>
-  <string name="ui_b844770a931b">In Display, turn on Side panel. Its handle appears at the edge of the game once GameSpace can draw over other apps.</string>
+  <string name="ui_b844770a931b">In Display, turn on Side panel. Its handle appears at the edge of the game once Astro-Boost can draw over other apps.</string>
   <string name="ui_ad0bbc62f59f">In Game space wallpaper, choose Gallery or File and pick your media. This is the lobby background for games without their own cover.</string>
   <string name="ui_5e8b0c32034e">In Virtual character → Settings, turn off Handheld companion. To hide the in-game ZEA, turn off In-game character under MTP studio → Playback.</string>
   <string name="ui_c0568d62d5c6">Open Atmosphere to set a cover for this game.</string>
-  <string name="ui_f99a21ffc081">Open Game Space Center</string>
+  <string name="ui_f99a21ffc081">Open Astro-Boost Center</string>
   <string name="ui_1c65d7e3622a">Open Requirements to check the permissions needed for the side panel and game detection.</string>
   <string name="ui_5a877033ec88">Open the Control Panel</string>
   <string name="ui_0a70ff865591">Set a shared wallpaper</string>
   <string name="ui_d85ff34e401c">Show the in-game side panel</string>
   <string name="ui_f77864ba6699">Tap Atmosphere</string>
-  <string name="ui_c42742d4fdaf">Tap Game Space Center</string>
+  <string name="ui_c42742d4fdaf">Tap Astro-Boost Center</string>
   <string name="ui_3b5486cffdca">Tap a game in the list to show its page on the right.</string>
   <string name="ui_64abd88e3c70">Tap the cube</string>
   <string name="ui_5da67a2b8485">Tap the gear</string>
@@ -2461,7 +2461,7 @@ on your phone</string>
   <string name="ui_db0b87c32de9">Free wide screen</string>
   <string name="ui_de18f67d2ba4">Galaxy S25 Ultra style</string>
   <string name="ui_c3b0c07bb496">Game icon</string>
-  <string name="ui_6ba1ef532a68">Game icon uses the first game in your list. Wallpaper uses that game's custom cover, or the GameSpace background.</string>
+  <string name="ui_6ba1ef532a68">Game icon uses the first game in your list. Wallpaper uses that game's custom cover, or the Astro-Boost background.</string>
   <string name="ui_b8e7d408ff9d">Going back in</string>
   <string name="ui_183f00f483d3">Keep</string>
   <string name="ui_260aac0eba96">Keep this display?</string>

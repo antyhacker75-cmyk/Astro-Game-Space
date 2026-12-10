@@ -718,7 +718,7 @@
 
     const-wide/16 v4, 0x0
 
-    const-string v7, "Plays with the media volume whenever the Game Space panel opens in a game, for every panel style. Handheld mode shares this setting (Game Space Center \u203a UI sound effect for panel)."
+    const-string v7, "Plays with the media volume whenever the Astro-Boost panel opens in a game, for every panel style. Handheld mode shares this setting (Astro-Boost Center \u203a UI sound effect for panel)."
 
     move-object v6, v8
 

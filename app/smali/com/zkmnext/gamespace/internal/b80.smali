@@ -2557,7 +2557,7 @@
 
     const-string v6, "Do not disturb access"
 
-    const-string v7, "Let Game Space turn Do not disturb on and off."
+    const-string v7, "Let Astro-Boost turn Do not disturb on and off."
 
     const/4 v8, 0x0
 

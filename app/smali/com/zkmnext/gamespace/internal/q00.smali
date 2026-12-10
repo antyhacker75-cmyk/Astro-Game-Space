@@ -1286,7 +1286,7 @@
 
     move-result-object v1
 
-    const-string v2, "Your tier rises as you play, open Game Space daily and use its features."
+    const-string v2, "Your tier rises as you play, open Astro-Boost daily and use its features."
 
     invoke-static {v2}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 

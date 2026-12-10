@@ -188,7 +188,7 @@
 
     new-instance v0, Lcom/zkmnext/gamespace/internal/k14;
 
-    const-string v9, "needs Root or Shizuku/Axeron access (see GameSpace access settings)."
+    const-string v9, "needs Root or Shizuku/Axeron access (see Astro-Boost access settings)."
 
     invoke-direct {v0, v6, v9, v5}, Lcom/zkmnext/gamespace/internal/k14;-><init>(BLjava/lang/String;Z)V
 
@@ -663,7 +663,7 @@
 
     invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string p0, ". To record during AI Trigger or Screen Extraction, use GameSpace Record."
+    const-string p0, ". To record during AI Trigger or Screen Extraction, use Astro-Boost Record."
 
     invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 

@@ -2253,7 +2253,7 @@
 
     const-string p1, "Phone refused writes to: "
 
-    const-string p2, ". Check that GameSpace has root access."
+    const-string p2, ". Check that Astro-Boost has root access."
 
     invoke-static {p1, p0, p2}, Lcom/zkmnext/gamespace/internal/gf0;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 

@@ -39,7 +39,7 @@
 
     const-string v2, "Settings and game profiles"
 
-    const-string v3, "Game Space switches, per-game control panels, panel look, wallpapers and LED choices. Kept so your setup survives a restart. Remove: reset the setting, or clear the app\'s data."
+    const-string v3, "Astro-Boost switches, per-game control panels, panel look, wallpapers and LED choices. Kept so your setup survives a restart. Remove: reset the setting, or clear the app\'s data."
 
     const/4 v13, 0x1
 
@@ -91,7 +91,7 @@
 
     const-string v2, "Removing everything"
 
-    const-string v3, "Uninstalling GameSpace, or Android Settings \u203a Apps \u203a GameSpace \u203a Storage \u203a Clear data, deletes all of the above."
+    const-string v3, "Uninstalling Astro-Boost, or Android Settings \u203a Apps \u203a Astro-Boost \u203a Storage \u203a Clear data, deletes all of the above."
 
     invoke-direct {v12, v2, v3, v13, v14}, Lcom/zkmnext/gamespace/internal/ed2;-><init>(Ljava/lang/String;Ljava/lang/String;BZ)V
 
@@ -107,7 +107,7 @@
 
     const-string v3, "Data on this device"
 
-    const-string v4, "What GameSpace keeps, why, and how to remove it. None of it is uploaded."
+    const-string v4, "What Astro-Boost keeps, why, and how to remove it. None of it is uploaded."
 
     invoke-direct/range {v1 .. v6}, Lcom/zkmnext/gamespace/internal/r93;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/zkmnext/gamespace/internal/qu2;Ljava/util/List;)V
 
@@ -582,7 +582,7 @@
 
     const-string v5, "Your AI provider (optional)"
 
-    const-string v7, "Only after you add your own API key. The messages you send go straight from your phone to the provider you set (DeepSeek by default), whose policy applies. GameSpace has no server in between."
+    const-string v7, "Only after you add your own API key. The messages you send go straight from your phone to the provider you set (DeepSeek by default), whose policy applies. Astro-Boost has no server in between."
 
     invoke-direct {v4, v5, v7, v13, v14}, Lcom/zkmnext/gamespace/internal/ed2;-><init>(Ljava/lang/String;Ljava/lang/String;BZ)V
 
@@ -590,7 +590,7 @@
 
     const-string v7, "Links that open outside the app"
 
-    const-string v10, "Telegram community and channels, Sociabuzz donations, VirusTotal and the Shizuku guide open in your browser or their app. GameSpace sends them nothing; what happens there follows their policies."
+    const-string v10, "Telegram community and channels, Sociabuzz donations, VirusTotal and the Shizuku guide open in your browser or their app. Astro-Boost sends them nothing; what happens there follows their policies."
 
     invoke-direct {v5, v7, v10, v13, v14}, Lcom/zkmnext/gamespace/internal/ed2;-><init>(Ljava/lang/String;Ljava/lang/String;BZ)V
 
@@ -598,7 +598,7 @@
 
     const-string v10, "Access helpers on your phone"
 
-    const-string v11, "Shizuku, Axeron and your root manager run on your device. GameSpace talks to them locally, not over the internet."
+    const-string v11, "Shizuku, Axeron and your root manager run on your device. Astro-Boost talks to them locally, not over the internet."
 
     invoke-direct {v7, v10, v11, v13, v14}, Lcom/zkmnext/gamespace/internal/ed2;-><init>(Ljava/lang/String;Ljava/lang/String;BZ)V
 
@@ -606,7 +606,7 @@
 
     const-string v11, "Not included"
 
-    const-string v12, "No advertising, analytics, tracking or crash-reporting SDK is built into GameSpace."
+    const-string v12, "No advertising, analytics, tracking or crash-reporting SDK is built into Astro-Boost."
 
     invoke-direct {v10, v11, v12, v13, v14}, Lcom/zkmnext/gamespace/internal/ed2;-><init>(Ljava/lang/String;Ljava/lang/String;BZ)V
 
@@ -622,7 +622,7 @@
 
     const-string v4, "Third-party services"
 
-    const-string v5, "Who your phone talks to while you use GameSpace, and only when you use that feature."
+    const-string v5, "Who your phone talks to while you use Astro-Boost, and only when you use that feature."
 
     invoke-direct/range {v2 .. v7}, Lcom/zkmnext/gamespace/internal/r93;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/zkmnext/gamespace/internal/qu2;Ljava/util/List;)V
 
@@ -891,7 +891,7 @@
 
     const-string v4, "License"
 
-    const-string v5, "Astro-Boost is proprietary, closed-source software. Copyright (c) 2025-2026 Astro-Boost (zuanvfx02). All rights reserved. You may install and use the official APK on your own devices for personal, non-commercial use."
+    const-string v5, "Astro-Boost is proprietary, closed-source software. Copyright (c) 2025-2026 Astro-Boost (astrostar). All rights reserved. You may install and use the official APK on your own devices for personal, non-commercial use."
 
     invoke-direct {v3, v4, v5, v13, v14}, Lcom/zkmnext/gamespace/internal/ed2;-><init>(Ljava/lang/String;Ljava/lang/String;BZ)V
 
@@ -899,7 +899,7 @@
 
     const-string v5, "What is not allowed"
 
-    const-string v6, "Without written permission you may not copy, modify, decompile, reverse engineer, repackage, resell, rebrand or redistribute GameSpace or any part of it, including its code, native libraries, artwork, the ZEA character and character packs. Only download GameSpace from the official GitHub releases or the official Telegram channel."
+    const-string v6, "Without written permission you may not copy, modify, decompile, reverse engineer, repackage, resell, rebrand or redistribute Astro-Boost or any part of it, including its code, native libraries, artwork, the ZEA character and character packs. Download Astro-Boost only from the official GitHub releases, the official channel (t.me/WashiWashi123) or the official CI builds channel (t.me/rgamepspace)."
 
     invoke-direct {v4, v5, v6, v13, v14}, Lcom/zkmnext/gamespace/internal/ed2;-><init>(Ljava/lang/String;Ljava/lang/String;BZ)V
 
@@ -915,7 +915,7 @@
 
     const-string v7, "Third-party components"
 
-    const-string v8, "GameSpace uses open-source libraries (AndroidX, Kotlin, Material, libsu, Shizuku API, Axeron API, Haze, Coil and others). Each keeps its own license; those licenses cover only those components, not GameSpace itself."
+    const-string v8, "Astro-Boost uses open-source libraries (AndroidX, Kotlin, Material, libsu, Shizuku API, Axeron API, Haze, Coil and others). Each keeps its own license; those licenses cover only those components, not Astro-Boost itself."
 
     invoke-direct {v6, v7, v8, v13, v14}, Lcom/zkmnext/gamespace/internal/ed2;-><init>(Ljava/lang/String;Ljava/lang/String;BZ)V
 
@@ -923,7 +923,7 @@
 
     const-string v8, "No warranty"
 
-    const-string v9, "GameSpace is provided as is, without any warranty, to the extent the law allows. Astro-Boost is not liable for damage, data loss or bans that come from using it."
+    const-string v9, "Astro-Boost is provided as is, without any warranty, to the extent the law allows. Astro-Boost is not liable for damage, data loss or bans that come from using it."
 
     invoke-direct {v7, v8, v9, v13, v14}, Lcom/zkmnext/gamespace/internal/ed2;-><init>(Ljava/lang/String;Ljava/lang/String;BZ)V
 
@@ -931,7 +931,7 @@
 
     const-string v9, "System tweaks are your choice"
 
-    const-string v10, "Features that use Root, Shizuku or Axeron change the system settings you switch on. What works depends on your Android version, ROM, chipset, kernel and permissions. GameSpace does not promise higher FPS, lower temperatures or support for every game. Switching a feature off restores what it changed."
+    const-string v10, "Features that use Root, Shizuku or Axeron change the system settings you switch on. What works depends on your Android version, ROM, chipset, kernel and permissions. Astro-Boost does not promise higher FPS, lower temperatures or support for every game. Switching a feature off restores what it changed."
 
     invoke-direct {v8, v9, v10, v13, v14}, Lcom/zkmnext/gamespace/internal/ed2;-><init>(Ljava/lang/String;Ljava/lang/String;BZ)V
 
@@ -947,7 +947,7 @@
 
     const-string v11, "Names and trademarks"
 
-    const-string v12, "Game names, icons and artwork belong to their owners and stay on your phone. GameSpace is an independent project and is not affiliated with any game publisher, console maker or phone brand."
+    const-string v12, "Game names, icons and artwork belong to their owners and stay on your phone. Astro-Boost is an independent project and is not affiliated with any game publisher, console maker or phone brand."
 
     invoke-direct {v10, v11, v12, v13, v14}, Lcom/zkmnext/gamespace/internal/ed2;-><init>(Ljava/lang/String;Ljava/lang/String;BZ)V
 

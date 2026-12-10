@@ -3062,7 +3062,7 @@
 
     invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->apply()V
 
-    const-string v0, "Tip: to record while AI Trigger runs, use GameSpace Record. The system recorder would stop AI Trigger."
+    const-string v0, "Tip: to record while AI Trigger runs, use Astro-Boost Record. The system recorder would stop AI Trigger."
 
     invoke-static {v1, v0}, Lcom/zkmnext/gamespace/internal/og1;->f0(Landroid/content/Context;Ljava/lang/String;)V
 

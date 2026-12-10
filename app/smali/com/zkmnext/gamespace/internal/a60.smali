@@ -197,7 +197,7 @@
 
     invoke-static {v5, v6, v3}, Lcom/zkmnext/gamespace/internal/ng1;->p(Ljava/lang/String;Lcom/zkmnext/gamespace/internal/ac2;I)V
 
-    const-string v5, "To record while using this feature, use GameSpace screen recording (Record in the GameSpace panel). It shares the capture with this feature."
+    const-string v5, "To record while using this feature, use Astro-Boost screen recording (Record in the Astro-Boost panel). It shares the capture with this feature."
 
     const/4 v7, 0x6
 

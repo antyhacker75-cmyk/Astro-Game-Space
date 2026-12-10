@@ -723,7 +723,7 @@
 
     move-object/from16 v16, v8
 
-    const-string v8, "Game Space"
+    const-string v8, "Astro-Boost"
 
     const/4 v12, 0x1
 

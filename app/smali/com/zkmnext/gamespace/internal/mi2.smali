@@ -4517,7 +4517,7 @@
 
     sget-object v5, Lcom/zkmnext/gamespace/internal/op;->a:Lcom/zkmnext/gamespace/internal/v53;
 
-    const-string v5, "Record or capture a clip in GameSpace, then take a look."
+    const-string v5, "Record or capture a clip in Astro-Boost, then take a look."
 
     invoke-static {v5}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 

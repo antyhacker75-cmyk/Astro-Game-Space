@@ -823,7 +823,7 @@
     goto :goto_7
 
     :pswitch_1
-    const-string v7, "The GameSpace Zygisk module (device profile per game). Needs Root mode with Zygisk; it is installed with Magisk, KernelSU or APatch and loads after a reboot. It changes no game file or game code. Use it at your own risk."
+    const-string v7, "The Astro-Boost Zygisk module (device profile per game). Needs Root mode with Zygisk; it is installed with Magisk, KernelSU or APatch and loads after a reboot. It changes no game file or game code. Use it at your own risk."
 
     goto :goto_7
 

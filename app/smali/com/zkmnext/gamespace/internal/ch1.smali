@@ -5101,7 +5101,7 @@
 
     move-object v15, v1
 
-    const-string v1, "Hold two press zones (screen edges, or the middle of a 9:16 screen) with both thumbs on the home screen to warp into Game Space. Needs Root, Shizuku or Axeron"
+    const-string v1, "Hold two press zones (screen edges, or the middle of a 9:16 screen) with both thumbs on the home screen to warp into Astro-Boost. Needs Root, Shizuku or Axeron"
 
     move-object/from16 v20, v2
 
@@ -5666,7 +5666,7 @@
 
     const-wide/16 v2, 0x0
 
-    const-string v5, "No animation: hold both edges as usual and Game Space opens right away, with nothing drawn on the screen."
+    const-string v5, "No animation: hold both edges as usual and Astro-Boost opens right away, with nothing drawn on the screen."
 
     move-object v4, v7
 
@@ -5776,7 +5776,7 @@
 
     if-ne v0, v10, :cond_24
 
-    const-string v1, "A short double pulse when Game Space opens"
+    const-string v1, "A short double pulse when Astro-Boost opens"
 
     goto :goto_d
 
@@ -6886,9 +6886,9 @@
 
     const-string v7, "Never share your API key. Anyone who has it can spend your provider balance."
 
-    const-string v10, "Don\'t post screenshots of the key. GameSpace masks it and blocks screenshots while it is shown, but other apps may not."
+    const-string v10, "Don\'t post screenshots of the key. Astro-Boost masks it and blocks screenshots while it is shown, but other apps may not."
 
-    const-string v11, "The key is stored encrypted on this phone only. It is not backed up and not sent to GameSpace."
+    const-string v11, "The key is stored encrypted on this phone only. It is not backed up and not sent to Astro-Boost."
 
     filled-new-array {v7, v10, v11, v5, v6}, [Ljava/lang/String;
 

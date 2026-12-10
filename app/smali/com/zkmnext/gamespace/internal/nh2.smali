@@ -3218,7 +3218,7 @@
     :cond_48
     move-object/from16 v18, v13
 
-    const-string v14, "Close GameSpace panels to use gyro taps"
+    const-string v14, "Close Astro-Boost panels to use gyro taps"
 
     :cond_49
     :goto_1e

@@ -1549,7 +1549,7 @@
     :pswitch_b
     invoke-static/range {p1 .. p1}, Lcom/zkmnext/gamespace/internal/tw3;->k0(Ljava/lang/Object;)V
 
-    const-string v0, "https://api.github.com/repos/zuanvfx02/zkmnext-gamespace-packs/releases/latest"
+    const-string v0, "https://api.github.com/repos/astrostar/zkmnext-gamespace-packs/releases/latest"
 
     const/high16 v1, 0x80000
 
@@ -1730,7 +1730,7 @@
 
     move-result-object v0
 
-    const-string v3, "https://github.com/zuanvfx02/zkmnext-gamespace-packs/releases/download/"
+    const-string v3, "https://github.com/astrostar/zkmnext-gamespace-packs/releases/download/"
 
     const-string v11, "/"
 

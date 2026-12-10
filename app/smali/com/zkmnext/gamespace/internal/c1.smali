@@ -675,7 +675,7 @@
     :pswitch_f
     iget-object v0, v0, Lcom/zkmnext/gamespace/internal/c1;->j:Landroid/content/Context;
 
-    const-string v1, "Floating window: GameSpace just switched on \"Enable freeform windows\" and \"Force activities to be resizable\" in Developer options. This Android version applies them after a restart. Restart the phone once, then open the app from the floating menu again."
+    const-string v1, "Floating window: Astro-Boost just switched on \"Enable freeform windows\" and \"Force activities to be resizable\" in Developer options. This Android version applies them after a restart. Restart the phone once, then open the app from the floating menu again."
 
     invoke-static {v0, v1, v8}, Lcom/zkmnext/gamespace/internal/qv3;->y(Landroid/content/Context;Ljava/lang/CharSequence;Z)V
 

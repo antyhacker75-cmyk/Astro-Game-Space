@@ -1283,7 +1283,7 @@
     .catchall {:try_start_a .. :try_end_a} :catchall_6
 
     :catchall_6
-    const-string v1, "Open Game Space Center \u2192 AI Chat to add your API key."
+    const-string v1, "Open Astro-Boost Center \u2192 AI Chat to add your API key."
 
     invoke-static {v0, v1, v6}, Lcom/zkmnext/gamespace/internal/qv3;->y(Landroid/content/Context;Ljava/lang/CharSequence;Z)V
 

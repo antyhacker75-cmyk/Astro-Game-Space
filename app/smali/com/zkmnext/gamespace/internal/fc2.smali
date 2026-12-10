@@ -448,11 +448,11 @@
 
     const/4 v14, 0x4
 
-    const-string v15, "Game Space"
+    const-string v15, "Astro-Boost"
 
-    const-string v16, "Game Space"
+    const-string v16, "Astro-Boost"
 
-    const-string v17, "Turn Game Space on or off, preview the in-game panel, sounds and modes."
+    const-string v17, "Turn Astro-Boost on or off, preview the in-game panel, sounds and modes."
 
     invoke-direct/range {v12 .. v19}, Lcom/zkmnext/gamespace/internal/fc2;-><init>(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/zkmnext/gamespace/internal/qu2;Ljava/lang/String;)V
 
@@ -472,7 +472,7 @@
 
     const/4 v14, 0x5
 
-    const-string v15, "Game Space"
+    const-string v15, "Astro-Boost"
 
     const-string v16, "Panel look"
 
@@ -496,7 +496,7 @@
 
     const/4 v14, 0x6
 
-    const-string v15, "Game Space"
+    const-string v15, "Astro-Boost"
 
     const-string v16, "Panel sound"
 
@@ -520,7 +520,7 @@
 
     const/4 v14, 0x7
 
-    const-string v15, "Game Space"
+    const-string v15, "Astro-Boost"
 
     const-string v16, "Packs"
 
@@ -1470,7 +1470,7 @@
 
     const-string v46, "Wallpaper"
 
-    const-string v47, "Background of Game Space."
+    const-string v47, "Background of Astro-Boost."
 
     invoke-direct/range {v42 .. v49}, Lcom/zkmnext/gamespace/internal/fc2;-><init>(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/zkmnext/gamespace/internal/qu2;Ljava/lang/String;)V
 
@@ -1492,7 +1492,7 @@
 
     const-string v47, "Background music"
 
-    const-string v48, "Music on the Game Space home that follows the selected game. Off by default."
+    const-string v48, "Music on the Astro-Boost home that follows the selected game. Off by default."
 
     invoke-direct/range {v43 .. v50}, Lcom/zkmnext/gamespace/internal/fc2;-><init>(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/zkmnext/gamespace/internal/qu2;Ljava/lang/String;)V
 
@@ -2232,7 +2232,7 @@
 
     const-string v32, "Requirements"
 
-    const-string v33, "Access Game Space needs to boost and watch your games."
+    const-string v33, "Access Astro-Boost needs to boost and watch your games."
 
     invoke-direct/range {v28 .. v35}, Lcom/zkmnext/gamespace/internal/fc2;-><init>(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/zkmnext/gamespace/internal/qu2;Ljava/lang/String;)V
 

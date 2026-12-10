@@ -442,7 +442,7 @@
 
     move v1, v8
 
-    const-string v8, "Game Space opening animation"
+    const-string v8, "Astro-Boost opening animation"
 
     move/from16 v43, v9
 

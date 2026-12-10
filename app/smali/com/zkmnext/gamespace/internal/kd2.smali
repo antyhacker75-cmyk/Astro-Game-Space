@@ -19,7 +19,7 @@
 
     const-string v2, "First launch"
 
-    const-string v3, "Play this game from Game Space once"
+    const-string v3, "Play this game from Astro-Boost once"
 
     sget-object v4, Lcom/zkmnext/gamespace/internal/od2;->n:Lcom/zkmnext/gamespace/internal/od2;
 
@@ -319,7 +319,7 @@
 
     const-string v4, "gamespace"
 
-    const-string v5, "Game Space"
+    const-string v5, "Astro-Boost"
 
     const/4 v6, 0x0
 

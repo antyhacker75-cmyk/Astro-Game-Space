@@ -3246,7 +3246,7 @@
 
     if-eqz v0, :cond_32
 
-    const-string v0, "Add games to Game Space, or choose another filter."
+    const-string v0, "Add games to Astro-Boost, or choose another filter."
 
     goto :goto_c
 

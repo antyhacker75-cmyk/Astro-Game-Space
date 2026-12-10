@@ -535,7 +535,7 @@
     move-object/from16 v4, v29
 
     :goto_3
-    const-string v5, "Only the button pictures change. Game Space uses A B X Y, LB RB, Start and the D-pad, so any controller works."
+    const-string v5, "Only the button pictures change. Astro-Boost uses A B X Y, LB RB, Start and the D-pad, so any controller works."
 
     invoke-static {v5}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5693,7 +5693,7 @@
 
     const/16 v12, 0x18
 
-    const-string v4, "Add installed apps to Game Space"
+    const-string v4, "Add installed apps to Astro-Boost"
 
     const/4 v5, 0x0
 

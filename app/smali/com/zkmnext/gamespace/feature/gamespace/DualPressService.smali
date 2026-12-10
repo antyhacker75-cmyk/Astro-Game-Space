@@ -550,7 +550,7 @@
 
     iput-object v2, v1, Lcom/zkmnext/gamespace/internal/wv3;->e:Ljava/lang/CharSequence;
 
-    const-string v2, "Hold both screen edges on the home screen to open Game Space"
+    const-string v2, "Hold both screen edges on the home screen to open Astro-Boost"
 
     invoke-static {v2}, Lcom/zkmnext/gamespace/internal/wv3;->c(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
 

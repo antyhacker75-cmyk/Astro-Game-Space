@@ -901,7 +901,7 @@
 
     if-eqz v2, :cond_f
 
-    const-string p0, "https://github.com/zuanvfx02/zkmnext-gamespace-packs/releases"
+    const-string p0, "https://github.com/astrostar/zkmnext-gamespace-packs/releases"
 
     :cond_f
     :try_start_3

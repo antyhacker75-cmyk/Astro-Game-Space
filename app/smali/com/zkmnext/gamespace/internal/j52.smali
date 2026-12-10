@@ -230,7 +230,7 @@
 
     const-string v14, "watermark"
 
-    const-string v15, "Game Space watermark"
+    const-string v15, "Astro-Boost watermark"
 
     const-string v16, "Stamp the app icon and custom text at the bottom left of screenshots, including Super Snap"
 
@@ -1087,7 +1087,7 @@
 
     const-string v10, "watermark"
 
-    const-string v11, "Game Space watermark"
+    const-string v11, "Astro-Boost watermark"
 
     const-string v12, "Stamp the app icon and custom text at the bottom left of screenshots, including Super Snap"
 

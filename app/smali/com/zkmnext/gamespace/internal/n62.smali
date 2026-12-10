@@ -154,7 +154,7 @@
 
     const-string v2, "Your key, your provider, your data"
 
-    const-string v3, "The key is encrypted on this phone. Chats go straight from your phone to the provider you choose. GameSpace has no server, collects nothing, and keeps the chat in memory only."
+    const-string v3, "The key is encrypted on this phone. Chats go straight from your phone to the provider you choose. Astro-Boost has no server, collects nothing, and keeps the chat in memory only."
 
     const-wide/16 v4, 0x0
 
@@ -1054,9 +1054,9 @@
 
     const/16 v10, 0x18
 
-    const-string v2, "GameSpace know-how"
+    const-string v2, "Astro-Boost know-how"
 
-    const-string v3, "Send the matching GameSpace help notes with each chat so the AI can explain menus and features"
+    const-string v3, "Send the matching Astro-Boost help notes with each chat so the AI can explain menus and features"
 
     const/4 v5, 0x0
 

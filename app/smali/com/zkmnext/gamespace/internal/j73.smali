@@ -1598,7 +1598,7 @@
 
     move v1, v5
 
-    const-string v5, "Hide Game Space launcher icon"
+    const-string v5, "Hide Astro-Boost launcher icon"
 
     const-string v6, "Reopen through the session notification and switch this off to restore"
 
@@ -1666,7 +1666,7 @@
 
     const/4 v6, 0x1
 
-    const-string v7, "Game Space opening animation"
+    const-string v7, "Astro-Boost opening animation"
 
     invoke-static/range {v5 .. v10}, Lcom/zkmnext/gamespace/internal/rr1;->m(Ljava/lang/String;ZLjava/lang/String;Ljava/lang/String;Lcom/zkmnext/gamespace/internal/ac2;I)V
 
@@ -1740,7 +1740,7 @@
 
     const-string v5, "Game start animation"
 
-    const-string v6, "Splash screen shown when you start a game (the game itself, not Game Space)"
+    const-string v6, "Splash screen shown when you start a game (the game itself, not Astro-Boost)"
 
     const/4 v8, 0x0
 
@@ -1878,7 +1878,7 @@
 
     const-string v5, "Backend mode (light background)"
 
-    const-string v6, "On by default with Root, Shizuku or Axeron. Works like KernelSU / Magisk: a small daemon runs in the background, the GameSpace app does not. It opens GameSpace (splash, panel, overlays) when one of your games starts and GameSpace closes again after the game. Force stop really stops the app. Root: the daemon also starts at boot."
+    const-string v6, "On by default with Root, Shizuku or Axeron. Works like KernelSU / Magisk: a small daemon runs in the background, the Astro-Boost app does not. It opens Astro-Boost (splash, panel, overlays) when one of your games starts and Astro-Boost closes again after the game. Force stop really stops the app. Root: the daemon also starts at boot."
 
     const/4 v8, 0x0
 

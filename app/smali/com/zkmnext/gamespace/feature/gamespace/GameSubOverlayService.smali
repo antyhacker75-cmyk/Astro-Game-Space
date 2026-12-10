@@ -397,7 +397,7 @@
     goto :goto_0
 
     :cond_0
-    const-string p0, "The GameSpace menu"
+    const-string p0, "The Astro-Boost menu"
 
     :goto_0
     return-object p0

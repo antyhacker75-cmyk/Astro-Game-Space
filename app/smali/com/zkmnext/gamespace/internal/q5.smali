@@ -634,7 +634,7 @@
 
     const/16 v21, 0x0
 
-    const-string v22, "Hide Game Space launcher icon"
+    const-string v22, "Hide Astro-Boost launcher icon"
 
     const-string v23, "Only this application\'s icon; reopen through the session notification and switch this off to restore"
 
@@ -754,7 +754,7 @@
 
     const/16 v21, 0x0
 
-    const-string v22, "Game Space opening animation"
+    const-string v22, "Astro-Boost opening animation"
 
     const-string v23, "Intro when entering Handheld/Gamepad mode and the warp effect when pressing START in the lobby"
 
@@ -912,7 +912,7 @@
 
     const-string v22, "Game start animation"
 
-    const-string v23, "Splash screen shown when you start a game (the game itself, not Game Space)"
+    const-string v23, "Splash screen shown when you start a game (the game itself, not Astro-Boost)"
 
     move-object/from16 v29, v0
 
@@ -1038,7 +1038,7 @@
 
     const-string v22, "Backend mode (light background)"
 
-    const-string v23, "On by default with Root, Shizuku or Axeron. Works like KernelSU / Magisk: a small daemon runs in the background, the GameSpace app does not. It opens GameSpace (splash, panel, overlays) when one of your games starts and GameSpace closes again after the game. Force stop really stops the app. Root: the daemon also starts at boot."
+    const-string v23, "On by default with Root, Shizuku or Axeron. Works like KernelSU / Magisk: a small daemon runs in the background, the Astro-Boost app does not. It opens Astro-Boost (splash, panel, overlays) when one of your games starts and Astro-Boost closes again after the game. Force stop really stops the app. Root: the daemon also starts at boot."
 
     move-object/from16 v29, v0
 

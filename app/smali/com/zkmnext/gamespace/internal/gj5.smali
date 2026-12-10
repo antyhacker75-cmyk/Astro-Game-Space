@@ -31,7 +31,7 @@
 
     const-string v4, "Whitelist templates"
 
-    const-string v5, "Apps Game Space never closes, such as your VPN or ping booster"
+    const-string v5, "Apps Astro-Boost never closes, such as your VPN or ping booster"
 
     const-string v1, "WHITELIST"
 
@@ -47,7 +47,7 @@
 
     const-string v5, "Blacklist templates"
 
-    const-string v6, "Apps Game Space closes when a game starts"
+    const-string v6, "Apps Astro-Boost closes when a game starts"
 
     const-string v2, "BLACKLIST"
 

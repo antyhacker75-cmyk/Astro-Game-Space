@@ -7865,7 +7865,7 @@
 
     const-string v0, "android.intent.extra.SUBJECT"
 
-    const-string v1, "GameSpace problem report"
+    const-string v1, "Astro-Boost problem report"
 
     invoke-virtual {p2, v0, v1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
 

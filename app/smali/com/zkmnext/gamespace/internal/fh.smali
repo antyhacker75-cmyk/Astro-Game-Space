@@ -3827,7 +3827,7 @@
 
     if-eqz v1, :cond_4
 
-    const-string v1, "Choose how GameSpace measures FPS."
+    const-string v1, "Choose how Astro-Boost measures FPS."
 
     invoke-static {v1}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 

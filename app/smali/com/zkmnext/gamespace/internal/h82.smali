@@ -699,7 +699,7 @@
 
     move-wide/from16 v49, v10
 
-    const-string v8, "Choose which apps live in Game Space"
+    const-string v8, "Choose which apps live in Astro-Boost"
 
     invoke-static {v8}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 

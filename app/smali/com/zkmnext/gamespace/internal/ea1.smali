@@ -171,7 +171,7 @@
 
     invoke-static {v2, v5, v13}, Lcom/zkmnext/gamespace/internal/na1;->p(Ljava/lang/String;Lcom/zkmnext/gamespace/internal/ac2;I)V
 
-    const-string v2, "GameSpace uses this access to detect games, run the in-game panel and apply performance tweaks."
+    const-string v2, "Astro-Boost uses this access to detect games, run the in-game panel and apply performance tweaks."
 
     invoke-static {v2}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 
@@ -285,13 +285,13 @@
 
     if-ne v12, v9, :cond_8
 
-    const-string v0, "KernelSU / APatch: make sure GameSpace is not in the \"Umount modules\" or deny list."
+    const-string v0, "KernelSU / APatch: make sure Astro-Boost is not in the \"Umount modules\" or deny list."
 
     const-string v1, "Come back here. The check runs again by itself."
 
     const-string v2, "Open your root manager (Magisk, KernelSU or APatch)."
 
-    const-string v3, "Find GameSpace in the Superuser list and allow it. If it is not listed, tap Check access here so the request appears, then allow it."
+    const-string v3, "Find Astro-Boost in the Superuser list and allow it. If it is not listed, tap Check access here so the request appears, then allow it."
 
     filled-new-array {v2, v3, v0, v1}, [Ljava/lang/String;
 
@@ -332,7 +332,7 @@
 
     move-result-object v0
 
-    const-string v3, "Allow GameSpace in the permission dialog. After a reboot the service has to be started again."
+    const-string v3, "Allow Astro-Boost in the permission dialog. After a reboot the service has to be started again."
 
     filled-new-array {v1, v2, v0, v3}, [Ljava/lang/String;
 

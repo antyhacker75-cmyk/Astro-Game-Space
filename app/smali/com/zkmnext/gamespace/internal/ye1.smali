@@ -198,7 +198,7 @@
 
     invoke-static {v0, v6, v8}, Lcom/zkmnext/gamespace/internal/hm5;->C(Lcom/zkmnext/gamespace/internal/mt1;Lcom/zkmnext/gamespace/internal/ac2;Ljava/lang/Object;)V
 
-    const-string v0, "Pick how Game Space looks and is controlled. Your games and settings stay the same."
+    const-string v0, "Pick how Astro-Boost looks and is controlled. Your games and settings stay the same."
 
     invoke-static {v0}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 

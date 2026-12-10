@@ -3258,7 +3258,7 @@
 
     if-ne v2, v3, :cond_46
 
-    const-string v2, "Game only: the filter is drawn over the game itself; status bar, keyboard and GameSpace panels stay normal. Needs Android 12+ with Root, Shizuku or Axeron. The filter lowers its own frame rate and resolution when the phone is busy or hot, and stops itself if the phone gets overloaded."
+    const-string v2, "Game only: the filter is drawn over the game itself; status bar, keyboard and Astro-Boost panels stay normal. Needs Android 12+ with Root, Shizuku or Axeron. The filter lowers its own frame rate and resolution when the phone is busy or hot, and stops itself if the phone gets overloaded."
 
     goto :goto_2c
 

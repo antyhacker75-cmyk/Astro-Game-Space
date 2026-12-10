@@ -2691,7 +2691,7 @@
     :cond_8
     sget-object v2, Lcom/zkmnext/gamespace/internal/f92;->f:Ljava/util/List;
 
-    const-string v2, "Welcome back to Game Space"
+    const-string v2, "Welcome back to Astro-Boost"
 
     invoke-static {v2}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 

@@ -2237,7 +2237,7 @@
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    const-string v1, "https://api.github.com/repos/zuanvfx02/zkmnext-gamespace-packs/releases?per_page=30"
+    const-string v1, "https://api.github.com/repos/astrostar/zkmnext-gamespace-packs/releases?per_page=30"
 
     invoke-static {v1}, Lcom/zkmnext/gamespace/internal/bv4;->C(Ljava/lang/String;)Ljava/net/HttpURLConnection;
 

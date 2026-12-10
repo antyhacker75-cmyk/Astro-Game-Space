@@ -1570,7 +1570,7 @@
 
     if-nez v0, :cond_1b
 
-    const-string v8, "No GameSpace captures yet"
+    const-string v8, "No Astro-Boost captures yet"
 
     goto :goto_11
 

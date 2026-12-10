@@ -6916,7 +6916,7 @@
 
     const-wide/16 v20, 0x0
 
-    const-string v23, "The whitelist always wins: an app that is in both lists is never closed. GameSpace and the game you start are always protected."
+    const-string v23, "The whitelist always wins: an app that is in both lists is never closed. Astro-Boost and the game you start are always protected."
 
     move-object/from16 v22, v25
 

@@ -1605,7 +1605,7 @@
     goto :goto_0
 
     :cond_0
-    const-string p0, "Only the GameSpace Zygisk module can be installed from Packs."
+    const-string p0, "Only the Astro-Boost Zygisk module can be installed from Packs."
 
     invoke-static {p0}, Lcom/zkmnext/gamespace/internal/n61;->h(Ljava/lang/String;)V
 
@@ -1690,7 +1690,7 @@
     goto :goto_0
 
     :cond_7
-    const-string p0, "This ZIP is not a GameSpace pack (no companion.json, mtp.json, mascot.json, barrage.json, scene.json or music.json)."
+    const-string p0, "This ZIP is not a Astro-Boost pack (no companion.json, mtp.json, mascot.json, barrage.json, scene.json or music.json)."
 
     invoke-static {p0}, Lcom/zkmnext/gamespace/internal/n61;->h(Ljava/lang/String;)V
 
@@ -2182,7 +2182,7 @@
 
     if-nez v4, :cond_0
 
-    const-string v20, "GameSpace Zygisk module installed. Reboot to load it."
+    const-string v20, "Astro-Boost Zygisk module installed. Reboot to load it."
 
     move-object v7, v6
 

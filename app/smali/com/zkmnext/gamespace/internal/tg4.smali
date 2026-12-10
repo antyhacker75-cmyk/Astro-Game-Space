@@ -9792,9 +9792,9 @@
 
     const/4 v0, 0x0
 
-    const-string v1, "GameSpace know-how"
+    const-string v1, "Astro-Boost know-how"
 
-    const-string v2, "Send the matching GameSpace help notes with each chat so the AI can explain menus and features"
+    const-string v2, "Send the matching Astro-Boost help notes with each chat so the AI can explain menus and features"
 
     const/4 v6, 0x0
 
@@ -15425,7 +15425,7 @@
 
     const v24, 0x3f7e8
 
-    const-string v0, "The key is encrypted on this phone. Chats go straight from your phone to the provider you choose. GameSpace has no server, collects nothing, and keeps the chat in memory only. With Web search on, search words and opened pages go straight from your phone to those sites. Usage and costs on your provider account are your responsibility."
+    const-string v0, "The key is encrypted on this phone. Chats go straight from your phone to the provider you choose. Astro-Boost has no server, collects nothing, and keeps the chat in memory only. With Web search on, search words and opened pages go straight from your phone to those sites. Usage and costs on your provider account are your responsibility."
 
     const/4 v6, 0x0
 

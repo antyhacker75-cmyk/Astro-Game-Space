@@ -18453,7 +18453,7 @@
 
     or-int/lit16 v10, v5, 0xc30
 
-    const-string v5, "GameSpace know-how"
+    const-string v5, "Astro-Boost know-how"
 
     const/4 v6, 0x0
 
@@ -26539,7 +26539,7 @@
 
     const v25, 0x3f3e8
 
-    const-string v1, "Game Space Center \u2192 AI Chat. The key is encrypted on this phone and never sent to GameSpace."
+    const-string v1, "Astro-Boost Center \u2192 AI Chat. The key is encrypted on this phone and never sent to Astro-Boost."
 
     const/4 v7, 0x0
 

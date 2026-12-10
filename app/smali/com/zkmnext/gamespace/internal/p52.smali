@@ -250,7 +250,7 @@
 
     sget-object v2, Lcom/zkmnext/gamespace/internal/op;->a:Lcom/zkmnext/gamespace/internal/v53;
 
-    const-string v2, "Game Space only uses the face buttons, LB / RB, Start and the D-pad, so any pad works."
+    const-string v2, "Astro-Boost only uses the face buttons, LB / RB, Start and the D-pad, so any pad works."
 
     invoke-static {v2}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 

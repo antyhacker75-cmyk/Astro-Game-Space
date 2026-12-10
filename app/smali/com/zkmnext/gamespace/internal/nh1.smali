@@ -19,9 +19,9 @@
 
     new-instance v0, Lcom/zkmnext/gamespace/internal/m34;
 
-    const-string v1, "\u26a0 Why does Google Play Protect block GameSpace?"
+    const-string v1, "\u26a0 Why does Google Play Protect block Astro-Boost?"
 
-    const-string v2, "If you see \u2018App blocked to protect your device\u2019, Google Play Protect / Enhanced Fraud Protection may be responding to a sideloaded app requesting sensitive access such as Accessibility or notification access. The exact decision depends on Android, region and Google\'s checks. A warning alone does not establish a developer\'s intent or guarantee an app\'s safety. GameSpace\'s source is available for inspection."
+    const-string v2, "If you see \u2018App blocked to protect your device\u2019, Google Play Protect / Enhanced Fraud Protection may be responding to a sideloaded app requesting sensitive access such as Accessibility or notification access. The exact decision depends on Android, region and Google\'s checks. A warning alone does not establish a developer\'s intent or guarantee an app\'s safety. Astro-Boost\'s source is available for inspection."
 
     invoke-direct {v0, v1, v2}, Lcom/zkmnext/gamespace/internal/m34;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
@@ -37,7 +37,7 @@
 
     const-string v3, "Local data & internet"
 
-    const-string v4, "GameSpace keeps settings, profiles, playtime and imported media on your device. Network features include automatic/manual update checks and downloads, official pack downloads and project information. Links you open use the external service\'s own privacy terms. You can inspect the source and review each permission before granting it."
+    const-string v4, "Astro-Boost keeps settings, profiles, playtime and imported media on your device. Network features include automatic/manual update checks and downloads, official pack downloads and project information. Links you open use the external service\'s own privacy terms. You can inspect the source and review each permission before granting it."
 
     invoke-direct {v2, v3, v4}, Lcom/zkmnext/gamespace/internal/m34;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
@@ -61,7 +61,7 @@
 
     const-string v6, "Official & free"
 
-    const-string v7, "Only download official releases from the link below. Renamed, reskinned, sold or VIP/paid-token builds are not official releases from me. GameSpace is free, and copyright remains with Zuanvfx."
+    const-string v7, "Only download official releases from the link below. Renamed, reskinned, sold or VIP/paid-token builds are not official releases from me. Astro-Boost is free, and copyright remains with Astro-Boost (astrostar)."
 
     invoke-direct {v5, v6, v7}, Lcom/zkmnext/gamespace/internal/m34;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 

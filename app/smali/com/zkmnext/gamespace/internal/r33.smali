@@ -79,7 +79,7 @@
 
     if-eqz v1, :cond_1
 
-    const-string v1, "https://raw.githubusercontent.com/zuanvfx02/zkmnext-gamespace-packs/main/Language/"
+    const-string v1, "https://raw.githubusercontent.com/astrostar/zkmnext-gamespace-packs/main/Language/"
 
     invoke-virtual {v1, v0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
 
@@ -208,7 +208,7 @@
     :try_start_0
     new-instance v0, Ljava/lang/String;
 
-    const-string v2, "https://raw.githubusercontent.com/zuanvfx02/zkmnext-gamespace-packs/main/Language/index.json"
+    const-string v2, "https://raw.githubusercontent.com/astrostar/zkmnext-gamespace-packs/main/Language/index.json"
 
     const/high16 v3, 0x40000
 
@@ -237,7 +237,7 @@
 
     new-instance v0, Ljava/lang/String;
 
-    const-string v4, "https://api.github.com/repos/zuanvfx02/zkmnext-gamespace-packs/contents/Language?ref=main"
+    const-string v4, "https://api.github.com/repos/astrostar/zkmnext-gamespace-packs/contents/Language?ref=main"
 
     const/high16 v5, 0x80000
 
@@ -471,7 +471,7 @@
 
     invoke-direct {v14}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v15, "https://raw.githubusercontent.com/zuanvfx02/zkmnext-gamespace-packs/main/Language/"
+    const-string v15, "https://raw.githubusercontent.com/astrostar/zkmnext-gamespace-packs/main/Language/"
 
     invoke-virtual {v14, v15}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 

@@ -81,12 +81,12 @@
 
     if-eqz p0, :cond_2
 
-    const-string p0, "Media is copied privately; the original file is not changed. Cover packs and the shared wallpaper are in Game Space Center \u2192 Wallpaper."
+    const-string p0, "Media is copied privately; the original file is not changed. Cover packs and the shared wallpaper are in Astro-Boost Center \u2192 Wallpaper."
 
     goto :goto_1
 
     :cond_2
-    const-string p0, "Set this game\'s media in Game Space Center \u2192 Wallpaper."
+    const-string p0, "Set this game\'s media in Astro-Boost Center \u2192 Wallpaper."
 
     :goto_1
     invoke-static {p0, p2, v1}, Lcom/zkmnext/gamespace/internal/nk2;->f(Ljava/lang/String;Lcom/zkmnext/gamespace/internal/ac2;I)V

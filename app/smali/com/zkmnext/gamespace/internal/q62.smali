@@ -38,7 +38,7 @@
 .method public final e(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 11
 
-    const-string v0, "Enable Game Space detection first, so its notification can reopen this app"
+    const-string v0, "Enable Astro-Boost detection first, so its notification can reopen this app"
 
     const-string v1, "Launcher setting updated"
 
@@ -56,7 +56,7 @@
 
     const/4 v6, 0x1
 
-    const-string v7, "Show the launcher icon first: in backend mode there is no permanent notification to reopen GameSpace"
+    const-string v7, "Show the launcher icon first: in backend mode there is no permanent notification to reopen Astro-Boost"
 
     const/4 v8, 0x0
 

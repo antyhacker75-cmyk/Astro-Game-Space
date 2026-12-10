@@ -581,7 +581,7 @@
 
     sget-object v2, Lcom/zkmnext/gamespace/internal/op;->a:Lcom/zkmnext/gamespace/internal/v53;
 
-    const-string v2, "Welcome to Game Space"
+    const-string v2, "Welcome to Astro-Boost"
 
     invoke-static {v2}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1326,7 +1326,7 @@
 
     move-result-object v23
 
-    const-string v5, "In Display, turn on Side panel. Its handle appears at the edge of the game once GameSpace can draw over other apps."
+    const-string v5, "In Display, turn on Side panel. Its handle appears at the edge of the game once Astro-Boost can draw over other apps."
 
     invoke-static {v5}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1364,19 +1364,19 @@
 
     move-result-object v22
 
-    const-string v6, "Open Game Space Center"
+    const-string v6, "Open Astro-Boost Center"
 
     invoke-static {v6}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v23
 
-    const-string v6, "Game Space Center has shared lobby settings, including wallpaper and ZEA."
+    const-string v6, "Astro-Boost Center has shared lobby settings, including wallpaper and ZEA."
 
     invoke-static {v6}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v24
 
-    const-string v6, "Tap Game Space Center"
+    const-string v6, "Tap Astro-Boost Center"
 
     invoke-static {v6}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1522,7 +1522,7 @@
 
     move-result-object v12
 
-    const-string v0, "Find this guide again in Settings \u2192 Help. Game Space Center also has help for individual pages."
+    const-string v0, "Find this guide again in Settings \u2192 Help. Astro-Boost Center also has help for individual pages."
 
     invoke-static {v0}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1997,7 +1997,7 @@
 
     move-result-object v3
 
-    const-string v4, "The gear (or %1$s on the controller) opens Settings: every Game Space option in one console-style list. %2$s / %3$s jump between groups, %4$s shows help for the page."
+    const-string v4, "The gear (or %1$s on the controller) opens Settings: every Astro-Boost option in one console-style list. %2$s / %3$s jump between groups, %4$s shows help for the page."
 
     invoke-static {v4, v3}, Lcom/zkmnext/gamespace/internal/t92;->f(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
@@ -2047,7 +2047,7 @@
 
     move-result-object v12
 
-    const-string v0, "Plug in or unplug a controller whenever you like. Game Space announces it and falls back to touch by itself. Open Help in Handheld mode for the Handheld guide."
+    const-string v0, "Plug in or unplug a controller whenever you like. Astro-Boost announces it and falls back to touch by itself. Open Help in Handheld mode for the Handheld guide."
 
     invoke-static {v0}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4402,7 +4402,7 @@
 
     if-nez v1, :cond_4
 
-    const-string v0, "Allow \"Display over other apps\" for GameSpace to use Keymap."
+    const-string v0, "Allow \"Display over other apps\" for Astro-Boost to use Keymap."
 
     invoke-static {p0, v0}, Lcom/zkmnext/gamespace/internal/og1;->f0(Landroid/content/Context;Ljava/lang/String;)V
 
@@ -8380,7 +8380,7 @@
 
     const/4 v9, 0x0
 
-    invoke-static/range {v1 .. v13}, Lcom/zkmnext/gamespace/internal/e52;->p(Ljava/lang/String;Ljava/lang/String;Lcom/zkmnext/gamespace/internal/qu2;Ljava/lang/String;ZZZLcom/zkmnext/gamespace/internal/hm1;Lcom/zkmnext/gamespace/internal/lh0;Lcom/zkmnext/gamespace/internal/xs1;Lcom/zkmnext/gamespace/internal/ac2;II)V
+    nop
 
     invoke-static {}, Lcom/zkmnext/gamespace/internal/ch1;->B()Lcom/zkmnext/gamespace/internal/qu2;
 
@@ -8414,7 +8414,7 @@
 
     const/16 v13, 0x1e8
 
-    const-string v1, "GameSpace group"
+    const-string v1, "Astro-Boost group"
 
     const-string v2, "Discuss Astro-Boost"
 
@@ -8430,7 +8430,7 @@
 
     const/4 v9, 0x0
 
-    invoke-static/range {v1 .. v13}, Lcom/zkmnext/gamespace/internal/e52;->p(Ljava/lang/String;Ljava/lang/String;Lcom/zkmnext/gamespace/internal/qu2;Ljava/lang/String;ZZZLcom/zkmnext/gamespace/internal/hm1;Lcom/zkmnext/gamespace/internal/lh0;Lcom/zkmnext/gamespace/internal/xs1;Lcom/zkmnext/gamespace/internal/ac2;II)V
+    nop
 
     invoke-static {}, Lcom/zkmnext/gamespace/internal/v00;->s()Lcom/zkmnext/gamespace/internal/qu2;
 

@@ -1210,7 +1210,7 @@
 
     invoke-virtual {v14, v0}, Lcom/zkmnext/gamespace/internal/ac2;->d0(I)V
 
-    const-string v15, "Switch is greyed out? Open App info, tap the three dots, choose Allow restricted settings, then enable Game Space Barrage in Notification access."
+    const-string v15, "Switch is greyed out? Open App info, tap the three dots, choose Allow restricted settings, then enable Astro-Boost Barrage in Notification access."
 
     const/4 v10, 0x6
 

@@ -337,7 +337,7 @@
     goto :goto_4
 
     :cond_c
-    const-string v1, "Controlling the real LEDs needs Root. Choose Root in GameSpace access settings and grant it in your root manager, then rescan."
+    const-string v1, "Controlling the real LEDs needs Root. Choose Root in Astro-Boost access settings and grant it in your root manager, then rescan."
 
     goto :goto_4
 
@@ -647,7 +647,7 @@
 
     invoke-virtual {v3, v0}, Lcom/zkmnext/gamespace/internal/ac2;->d0(I)V
 
-    const-string v0, "Play a game in Game Space to show it here."
+    const-string v0, "Play a game in Astro-Boost to show it here."
 
     invoke-static {v0}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1201,7 +1201,7 @@
 
     if-eqz v1, :cond_11
 
-    const-string v1, "Saves every Game Space setting, per-game profile, note, and playtime record to a file you choose."
+    const-string v1, "Saves every Astro-Boost setting, per-game profile, note, and playtime record to a file you choose."
 
     invoke-static {v1}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2412,7 +2412,7 @@
 
     sget-boolean v1, Lcom/zkmnext/gamespace/internal/t92;->e:Z
 
-    const-string v1, "Game Space"
+    const-string v1, "Astro-Boost"
 
     invoke-static {v1}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 

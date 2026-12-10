@@ -330,7 +330,7 @@
 
     const-string v1, "android.intent.action.VIEW"
 
-    const-string v3, "https://github.com/zuanvfx02/zkmnext-gamespace-packs/tree/main/Language"
+    const-string v3, "https://github.com/astrostar/zkmnext-gamespace-packs/tree/main/Language"
 
     invoke-static {v3}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
 

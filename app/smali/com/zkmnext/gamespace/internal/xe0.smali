@@ -62,7 +62,7 @@
 
     const-string v6, "android.settings.action.MANAGE_OVERLAY_PERMISSION"
 
-    const-string v7, "Allow \"Display over other apps\" for Game Space first."
+    const-string v7, "Allow \"Display over other apps\" for Astro-Boost first."
 
     if-eq v0, v1, :cond_4
 

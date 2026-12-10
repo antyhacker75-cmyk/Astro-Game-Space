@@ -36,7 +36,7 @@
 
     const-class v2, Lcom/zkmnext/gamespace/feature/gamespace/KeymapService;
 
-    const-string v3, "Allow \"Display over other apps\" for GameSpace to use Keymap."
+    const-string v3, "Allow \"Display over other apps\" for Astro-Boost to use Keymap."
 
     const-string v4, "Keymap"
 

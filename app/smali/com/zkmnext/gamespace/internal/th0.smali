@@ -818,7 +818,7 @@
 
     const v31, 0x3fffe
 
-    const-string v7, "Exit Game Space?"
+    const-string v7, "Exit Astro-Boost?"
 
     const/4 v8, 0x0
 
@@ -1576,7 +1576,7 @@
 
     sget-object v1, Lcom/zkmnext/gamespace/internal/jf1;->e:Lcom/zkmnext/gamespace/internal/wb0;
 
-    const-string v1, "Remove from Game Space"
+    const-string v1, "Remove from Astro-Boost"
 
     invoke-static {v1}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 

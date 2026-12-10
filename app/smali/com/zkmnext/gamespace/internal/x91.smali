@@ -3003,7 +3003,7 @@
 
     move-result-object v35
 
-    const-string v1, "Import a .zkmaccount.zip file exported from GameSpace."
+    const-string v1, "Import a .zkmaccount.zip file exported from Astro-Boost."
 
     invoke-static {v1}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 

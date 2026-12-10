@@ -445,7 +445,7 @@
 
     sget-object v1, Lcom/zkmnext/gamespace/internal/op;->a:Lcom/zkmnext/gamespace/internal/v53;
 
-    const-string v1, "Welcome to GameSpace"
+    const-string v1, "Welcome to Astro-Boost"
 
     invoke-static {v1}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2410,7 +2410,7 @@
     goto :goto_5
 
     :cond_6
-    const-string v7, "Choose how GameSpace looks when you open it."
+    const-string v7, "Choose how Astro-Boost looks when you open it."
 
     :goto_5
     invoke-static {v7}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
@@ -6561,7 +6561,7 @@
 
     move-result-object v3
 
-    const-string v4, "GameSpace is installed outside the Play Store. Read these notes, then choose Agree."
+    const-string v4, "Astro-Boost is installed outside the Play Store. Read these notes, then choose Agree."
 
     invoke-static {v4}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 

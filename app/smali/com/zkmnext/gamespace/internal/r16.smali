@@ -404,7 +404,7 @@
 
     if-nez v0, :cond_1
 
-    const-string p0, "This ZIP is not the GameSpace Zygisk module"
+    const-string p0, "This ZIP is not the Astro-Boost Zygisk module"
 
     goto :goto_0
 
@@ -1197,13 +1197,13 @@
     :try_start_0
     const-string v2, "module.prop"
 
-    const-string v3, "id=gamespace_zygisk\nname=GameSpace Zygisk\nversion=1.2\nversionCode=3\nauthor=Astro-Boost\ndescription=GameSpace: per-game device profile (the phone model a game sees). Changes no game file or game code. Managed from GameSpace.\n"
+    const-string v3, "id=gamespace_zygisk\nname=Astro-Boost Zygisk\nversion=1.2\nversionCode=3\nauthor=Astro-Boost\ndescription=Astro-Boost: per-game device profile (the phone model a game sees). Changes no game file or game code. Managed from Astro-Boost.\n"
 
     invoke-static {v1, v2, v3}, Lcom/zkmnext/gamespace/internal/r16;->k(Ljava/util/zip/ZipOutputStream;Ljava/lang/String;Ljava/lang/String;)V
 
     const-string v2, "customize.sh"
 
-    const-string v3, "[ \"$API\" -lt 29 ] && abort \"! Android 10 or newer is needed\"\nui_print \"- GameSpace Zygisk 1.2\"\nui_print \"- Needs Zygisk: Magisk\'s Zygisk, or ZygiskNext / ReZygisk on KernelSU / APatch\"\nmkdir -p /data/adb/gamespace_zygisk\nchmod 700 /data/adb/gamespace_zygisk\n"
+    const-string v3, "[ \"$API\" -lt 29 ] && abort \"! Android 10 or newer is needed\"\nui_print \"- Astro-Boost Zygisk 1.2\"\nui_print \"- Needs Zygisk: Magisk\'s Zygisk, or ZygiskNext / ReZygisk on KernelSU / APatch\"\nmkdir -p /data/adb/gamespace_zygisk\nchmod 700 /data/adb/gamespace_zygisk\n"
 
     invoke-static {v1, v2, v3}, Lcom/zkmnext/gamespace/internal/r16;->k(Ljava/util/zip/ZipOutputStream;Ljava/lang/String;Ljava/lang/String;)V
 

@@ -324,7 +324,7 @@
 
     if-eqz v1, :cond_7
 
-    const-string v1, "No games in Game Space yet."
+    const-string v1, "No games in Astro-Boost yet."
 
     const/4 v2, 0x6
 

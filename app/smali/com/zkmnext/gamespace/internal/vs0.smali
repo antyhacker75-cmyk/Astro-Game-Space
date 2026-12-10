@@ -423,7 +423,7 @@
 
     sget-boolean v0, Lcom/zkmnext/gamespace/internal/t92;->e:Z
 
-    const-string v0, "Welcome back to Game Space"
+    const-string v0, "Welcome back to Astro-Boost"
 
     invoke-static {v0}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 

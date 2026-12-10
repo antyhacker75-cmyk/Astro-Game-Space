@@ -91,7 +91,7 @@
 
     const-string v3, "Game collector"
 
-    const-string v4, "Add 5 games to Game Space"
+    const-string v4, "Add 5 games to Astro-Boost"
 
     const/4 v7, 0x0
 
@@ -263,7 +263,7 @@
 
     const-string v13, "Shelf builder"
 
-    const-string v14, "Add 10 games to Game Space"
+    const-string v14, "Add 10 games to Astro-Boost"
 
     invoke-direct/range {v11 .. v18}, Lcom/zkmnext/gamespace/internal/bc4;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/zkmnext/gamespace/internal/tv;III)V
 
@@ -279,7 +279,7 @@
 
     const-string v14, "Library curator"
 
-    const-string v15, "Add 20 games to Game Space"
+    const-string v15, "Add 20 games to Astro-Boost"
 
     const/16 v17, 0x0
 

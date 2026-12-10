@@ -2831,7 +2831,7 @@
 
     invoke-static {v4, v0, v7}, Lcom/zkmnext/gamespace/internal/hm5;->C(Lcom/zkmnext/gamespace/internal/mt1;Lcom/zkmnext/gamespace/internal/ac2;Ljava/lang/Object;)V
 
-    const-string v4, "Game Space Album"
+    const-string v4, "Astro-Boost Album"
 
     invoke-static {v4}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 

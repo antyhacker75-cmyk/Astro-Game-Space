@@ -142,7 +142,7 @@
 
     const-string v4, "Background music"
 
-    const-string v5, "Music on the Game Space home that follows the selected game"
+    const-string v5, "Music on the Astro-Boost home that follows the selected game"
 
     iget-boolean v6, v0, Lcom/zkmnext/gamespace/internal/a02;->i:Z
 
@@ -488,7 +488,7 @@
 
     const-wide/16 v6, 0x0
 
-    const-string v9, "Add a game to Game Space first."
+    const-string v9, "Add a game to Astro-Boost first."
 
     invoke-static/range {v4 .. v9}, Lcom/zkmnext/gamespace/internal/e52;->l(IIJLcom/zkmnext/gamespace/internal/ac2;Ljava/lang/String;)V
 
@@ -708,11 +708,11 @@
 
     const-wide/16 v6, 0x0
 
-    const-string v9, "Game soundtracks are not shipped with the games in a form other apps can read, so pick the track yourself: for example Free Fire\'s lobby theme as an mp3 for Free Fire. Files are copied into Game Space (max 40 MB, mp3 / m4a / ogg / wav / flac). Music plays only on the Game Space home and stops when a game starts, when you leave Game Space, or when another app plays audio."
+    const-string v9, "Game soundtracks are not shipped with the games in a form other apps can read, so pick the track yourself: for example Free Fire\'s lobby theme as an mp3 for Free Fire. Files are copied into Astro-Boost (max 40 MB, mp3 / m4a / ogg / wav / flac). Music plays only on the Astro-Boost home and stops when a game starts, when you leave Astro-Boost, or when another app plays audio."
 
     invoke-static/range {v4 .. v9}, Lcom/zkmnext/gamespace/internal/e52;->l(IIJLcom/zkmnext/gamespace/internal/ac2;Ljava/lang/String;)V
 
-    const-string v9, "Handheld mode shares this setting (Game Space Center \u203a Background music)."
+    const-string v9, "Handheld mode shares this setting (Astro-Boost Center \u203a Background music)."
 
     invoke-static/range {v4 .. v9}, Lcom/zkmnext/gamespace/internal/e52;->l(IIJLcom/zkmnext/gamespace/internal/ac2;Ljava/lang/String;)V
 

@@ -1562,7 +1562,7 @@
 
     invoke-virtual {v9, v2}, Lcom/zkmnext/gamespace/internal/ac2;->d0(I)V
 
-    const-string v2, "Add games to GameSpace first; they show up here."
+    const-string v2, "Add games to Astro-Boost first; they show up here."
 
     invoke-static {v2, v1, v9, v5}, Lcom/zkmnext/gamespace/internal/rg1;->l(Ljava/lang/String;Lcom/zkmnext/gamespace/internal/um3;Lcom/zkmnext/gamespace/internal/ac2;I)V
 

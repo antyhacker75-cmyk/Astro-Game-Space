@@ -5886,7 +5886,7 @@
 
     if-eqz v2, :cond_1e
 
-    const-string v2, "Whitelisted apps are never closed by GameSpace"
+    const-string v2, "Whitelisted apps are never closed by Astro-Boost"
 
     goto :goto_14
 
@@ -14589,7 +14589,7 @@
 
     sget-object v1, Lcom/zkmnext/gamespace/internal/op;->a:Lcom/zkmnext/gamespace/internal/v53;
 
-    const-string v1, "The whitelist always wins: an app that is in both lists is never closed. GameSpace and the game you start are always protected."
+    const-string v1, "The whitelist always wins: an app that is in both lists is never closed. Astro-Boost and the game you start are always protected."
 
     invoke-static {v1}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 

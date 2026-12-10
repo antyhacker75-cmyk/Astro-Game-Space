@@ -172,7 +172,7 @@
 
     if-ne v6, v7, :cond_3
 
-    const-string v6, "#!/system/bin/sh\n# Astro-Boost backend daemon. Written by GameSpace; removed when backend mode is turned off.\nuntil [ \"$(getprop sys.boot_completed)\" = 1 ]; do sleep 3; done\nsleep 8\n"
+    const-string v6, "#!/system/bin/sh\n# Astro-Boost backend daemon. Written by Astro-Boost; removed when backend mode is turned off.\nuntil [ \"$(getprop sys.boot_completed)\" = 1 ]; do sleep 3; done\nsleep 8\n"
 
     const-string v7, "\n"
 
@@ -1302,7 +1302,7 @@
     goto :goto_4
 
     :cond_9
-    const-string v0, "failed: the daemon cannot open GameSpace here, using the always-on detector"
+    const-string v0, "failed: the daemon cannot open Astro-Boost here, using the always-on detector"
 
     :goto_4
     const-string v1, "self-test "

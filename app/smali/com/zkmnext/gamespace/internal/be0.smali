@@ -476,7 +476,7 @@
     const-string v13, ""
 
     :goto_3
-    const-string v14, "Looking for a GameSpace language pack\u2026"
+    const-string v14, "Looking for a Astro-Boost language pack\u2026"
 
     invoke-static {v14}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 
@@ -640,7 +640,7 @@
 
     move-result-object v2
 
-    const-string v3, "Use GameSpace in"
+    const-string v3, "Use Astro-Boost in"
 
     invoke-static {v3}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 
@@ -908,7 +908,7 @@
 
     if-eqz v1, :cond_10
 
-    const-string v1, "Could not check the language list (no connection). GameSpace stays in English for now."
+    const-string v1, "Could not check the language list (no connection). Astro-Boost stays in English for now."
 
     invoke-static {v1}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 
@@ -921,7 +921,7 @@
 
     move-result-object v1
 
-    const-string v2, "There is no GameSpace language pack for it yet, so GameSpace stays in English."
+    const-string v2, "There is no Astro-Boost language pack for it yet, so Astro-Boost stays in English."
 
     invoke-static {v2}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 

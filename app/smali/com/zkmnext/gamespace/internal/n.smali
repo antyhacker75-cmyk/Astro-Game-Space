@@ -2301,7 +2301,7 @@
 
     if-nez v14, :cond_26
 
-    const-string v4, "GameSpace App Templates backup"
+    const-string v4, "Astro-Boost App Templates backup"
 
     goto :goto_e
 
@@ -2320,7 +2320,7 @@
 
     iget-object v5, v14, Lcom/zkmnext/gamespace/internal/vp;->b:Ljava/lang/String;
 
-    const-string v6, "GameSpace "
+    const-string v6, "Astro-Boost "
 
     const-string v7, ": "
 

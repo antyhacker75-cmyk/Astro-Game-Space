@@ -1178,7 +1178,7 @@
     :cond_6
     new-instance v0, Lcom/zkmnext/gamespace/internal/y5;
 
-    const-string v1, "This file needs a newer GameSpace (format v"
+    const-string v1, "This file needs a newer Astro-Boost (format v"
 
     const-string v3, ")."
 
@@ -1193,7 +1193,7 @@
     :cond_7
     new-instance p0, Lcom/zkmnext/gamespace/internal/y5;
 
-    const-string v0, "This file was not made by GameSpace App Templates."
+    const-string v0, "This file was not made by Astro-Boost App Templates."
 
     invoke-direct {p0, v0, v2}, Lcom/zkmnext/gamespace/internal/y5;-><init>(Ljava/lang/String;B)V
 

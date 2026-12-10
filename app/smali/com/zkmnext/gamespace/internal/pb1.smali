@@ -52,7 +52,7 @@
 
     new-instance v2, Ljava/lang/StringBuilder;
 
-    const-string v3, "Apps added to Game Space: "
+    const-string v3, "Apps added to Astro-Boost: "
 
     invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 

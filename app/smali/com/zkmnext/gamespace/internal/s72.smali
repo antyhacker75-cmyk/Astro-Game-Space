@@ -2615,7 +2615,7 @@
     goto :goto_13
 
     :cond_3a
-    const-string v1, "Controlling the real LEDs needs Root. Choose Root in GameSpace access settings and grant it in your root manager, then rescan."
+    const-string v1, "Controlling the real LEDs needs Root. Choose Root in Astro-Boost access settings and grant it in your root manager, then rescan."
 
     goto :goto_13
 

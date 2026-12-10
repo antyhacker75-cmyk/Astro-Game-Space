@@ -130,7 +130,7 @@
 
     const-string v12, "Total games"
 
-    const-string v14, "apps in Game Space"
+    const-string v14, "apps in Astro-Boost"
 
     goto :goto_0
 
@@ -376,7 +376,7 @@
 
     move-object/from16 v19, v14
 
-    const-string v14, "apps in Game Space"
+    const-string v14, "apps in Astro-Boost"
 
     sget-object v18, Lcom/zkmnext/gamespace/internal/h41;->i:Lcom/zkmnext/gamespace/internal/h41;
 

@@ -598,7 +598,7 @@
 
     const/16 v0, 0x98
 
-    const-string v1, "Your week in Game Space"
+    const-string v1, "Your week in Astro-Boost"
 
     invoke-static {p0, v0, v1, p1}, Lcom/zkmnext/gamespace/internal/m74;->c(Lcom/zkmnext/gamespace/feature/gamespace/GameDetectorService;ILjava/lang/String;Ljava/lang/String;)V
 

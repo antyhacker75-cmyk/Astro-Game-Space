@@ -214,7 +214,7 @@
 
     const-string v18, "App Templates"
 
-    const-string v19, "Whitelist the apps GameSpace must never close (VPN, ping booster), blacklist the ones it closes at game start, and share templates."
+    const-string v19, "Whitelist the apps Astro-Boost must never close (VPN, ping booster), blacklist the ones it closes at game start, and share templates."
 
     const-string v22, "NEW"
 
@@ -538,7 +538,7 @@
 
     const/16 v30, 0x0
 
-    const-string v26, "GameSpace Album"
+    const-string v26, "Astro-Boost Album"
 
     const-string v27, "Screenshots and recordings made in game."
 

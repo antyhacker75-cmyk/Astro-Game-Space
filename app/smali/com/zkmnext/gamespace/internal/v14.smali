@@ -113,7 +113,7 @@
     goto :goto_1
 
     :cond_3
-    const-string v1, "https://github.com/zuanvfx02/zkmnext-gamespace-packs/releases"
+    const-string v1, "https://github.com/astrostar/zkmnext-gamespace-packs/releases"
 
     :goto_1
     :try_start_0

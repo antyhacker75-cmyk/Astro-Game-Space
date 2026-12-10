@@ -683,7 +683,7 @@
 
     move-object/from16 v3, v40
 
-    const-string v15, "Saves all Game Space settings, game profiles, notes and playtime to a file. Access mode, profile picture link and the wallpaper image are not included."
+    const-string v15, "Saves all Astro-Boost settings, game profiles, notes and playtime to a file. Access mode, profile picture link and the wallpaper image are not included."
 
     invoke-static {v15}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 

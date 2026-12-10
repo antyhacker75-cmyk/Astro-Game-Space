@@ -558,7 +558,7 @@
     :cond_6
     const-string v1, "Personalize "
 
-    const-string v3, " with a photo, GIF or video. You can also do this later in Game Space Center \u2192 Wallpaper."
+    const-string v3, " with a photo, GIF or video. You can also do this later in Astro-Boost Center \u2192 Wallpaper."
 
     invoke-static {v1, v0, v3}, Lcom/zkmnext/gamespace/internal/gf0;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 

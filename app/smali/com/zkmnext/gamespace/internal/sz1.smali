@@ -154,7 +154,7 @@
 
     const-string v8, "Background music"
 
-    const-string v9, "Music on the Game Space home that follows the selected game"
+    const-string v9, "Music on the Astro-Boost home that follows the selected game"
 
     move-object v14, v10
 
@@ -436,7 +436,7 @@
 
     invoke-virtual {v11, v7}, Lcom/zkmnext/gamespace/internal/ac2;->d0(I)V
 
-    const-string v7, "Add a game to Game Space first."
+    const-string v7, "Add a game to Astro-Boost first."
 
     invoke-static {v7, v14, v11, v12}, Lcom/zkmnext/gamespace/internal/rg1;->l(Ljava/lang/String;Lcom/zkmnext/gamespace/internal/um3;Lcom/zkmnext/gamespace/internal/ac2;I)V
 
@@ -536,7 +536,7 @@
     :cond_9
     invoke-virtual {v11, v4}, Lcom/zkmnext/gamespace/internal/ac2;->q(Z)V
 
-    const-string v0, "Game soundtracks are not shipped with the games in a form other apps can read, so pick the track yourself: for example Free Fire\'s lobby theme as an mp3 for Free Fire. Files are copied into Game Space (max 40 MB, mp3 / m4a / ogg / wav / flac). Music plays only on the Game Space home and stops when a game starts, when you leave Game Space, or when another app plays audio."
+    const-string v0, "Game soundtracks are not shipped with the games in a form other apps can read, so pick the track yourself: for example Free Fire\'s lobby theme as an mp3 for Free Fire. Files are copied into Astro-Boost (max 40 MB, mp3 / m4a / ogg / wav / flac). Music plays only on the Astro-Boost home and stops when a game starts, when you leave Astro-Boost, or when another app plays audio."
 
     const/4 v1, 0x6
 

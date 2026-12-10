@@ -738,7 +738,7 @@
 
     new-instance p0, Lcom/zkmnext/gamespace/internal/dx;
 
-    const-string v0, "The file is too large to be a GameSpace backup."
+    const-string v0, "The file is too large to be a Astro-Boost backup."
 
     invoke-direct {p0, v0}, Lcom/zkmnext/gamespace/internal/dx;-><init>(Ljava/lang/String;)V
 
@@ -808,7 +808,7 @@
 
     new-instance p0, Lcom/zkmnext/gamespace/internal/dx;
 
-    const-string v0, "This file is not a GameSpace backup."
+    const-string v0, "This file is not a Astro-Boost backup."
 
     invoke-direct {p0, v0}, Lcom/zkmnext/gamespace/internal/dx;-><init>(Ljava/lang/String;)V
 

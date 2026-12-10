@@ -313,7 +313,7 @@
 
     move/from16 v24, v18
 
-    const-string v18, "GameSpace Album"
+    const-string v18, "Astro-Boost Album"
 
     const/16 v19, 0x0
 

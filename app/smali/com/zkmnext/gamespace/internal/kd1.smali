@@ -71,7 +71,7 @@
 
     new-instance v4, Lcom/zkmnext/gamespace/internal/w81;
 
-    const-string v5, "Back up or restore your GameSpace data"
+    const-string v5, "Back up or restore your Astro-Boost data"
 
     invoke-static {}, Lcom/zkmnext/gamespace/internal/qw3;->H()Lcom/zkmnext/gamespace/internal/qu2;
 
@@ -1003,7 +1003,7 @@
 
     const/16 v5, 0x36
 
-    const-string v0, "Game Space opening animation"
+    const-string v0, "Astro-Boost opening animation"
 
     const-string v1, "Intro and lobby launch effect"
 

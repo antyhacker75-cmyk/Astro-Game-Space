@@ -456,9 +456,9 @@
 
     const-string v10, "Never share your API key. Anyone who has it can spend your provider balance."
 
-    const-string v11, "Don\'t post screenshots of the key. GameSpace masks it and blocks screenshots while it is shown, but other apps may not."
+    const-string v11, "Don\'t post screenshots of the key. Astro-Boost masks it and blocks screenshots while it is shown, but other apps may not."
 
-    const-string v14, "The key is stored encrypted on this phone only. It is not backed up and not sent to GameSpace."
+    const-string v14, "The key is stored encrypted on this phone only. It is not backed up and not sent to Astro-Boost."
 
     filled-new-array {v10, v11, v14, v3, v5}, [Ljava/lang/String;
 

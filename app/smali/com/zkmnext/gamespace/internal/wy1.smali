@@ -1204,7 +1204,7 @@
     :cond_6
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    const-string v1, "Open a game first, then start Screen Extraction from the GameSpace panel."
+    const-string v1, "Open a game first, then start Screen Extraction from the Astro-Boost panel."
 
     invoke-static {v0, v1}, Lcom/zkmnext/gamespace/internal/og1;->f0(Landroid/content/Context;Ljava/lang/String;)V
 

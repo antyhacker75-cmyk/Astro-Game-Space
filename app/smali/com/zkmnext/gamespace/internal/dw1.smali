@@ -427,7 +427,7 @@
     :try_start_5
     new-instance v0, Landroid/app/NotificationChannel;
 
-    const-string v2, "GameSpace alerts"
+    const-string v2, "Astro-Boost alerts"
 
     const/4 v3, 0x3
 

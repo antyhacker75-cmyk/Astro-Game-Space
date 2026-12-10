@@ -2154,7 +2154,7 @@
 
     move-object/from16 v13, v17
 
-    const-string v0, "The sound plays with the media volume when the Game Space panel opens in a game (every panel style). Long songs or ringtones stop after the max length. Gamepad mode shares this setting (Settings \u203a Game Space \u203a Panel sound)."
+    const-string v0, "The sound plays with the media volume when the Astro-Boost panel opens in a game (every panel style). Long songs or ringtones stop after the max length. Gamepad mode shares this setting (Settings \u203a Astro-Boost \u203a Panel sound)."
 
     const/4 v1, 0x0
 
