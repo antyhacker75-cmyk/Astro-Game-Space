@@ -62,7 +62,7 @@
         <service android:exported="false" android:name="com.zkmnext.gamespace.library.root.GameSpaceRootService"/>
         <service android:exported="false" android:foregroundServiceType="mediaPlayback" android:name="com.zkmnext.gamespace.feature.gamespace.BgmPlaybackService"/>
         <service android:exported="false" android:foregroundServiceType="mediaPlayback" android:name="com.zkmnext.gamespace.feature.gamespace.MtpVoiceService"/>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.MusicDotService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.MusicDotService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User-enabled draggable music controls above games"/>
         </service>
         <activity android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize" android:excludeFromRecents="true" android:exported="false" android:name="com.zkmnext.gamespace.feature.gamespace.RecordingConsentActivity" android:screenOrientation="behind" android:taskAffinity="" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
@@ -70,7 +70,7 @@
         <service android:exported="false" android:foregroundServiceType="mediaProjection" android:name="com.zkmnext.gamespace.feature.gamespace.InstantReplayService"/>
         <activity android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize" android:excludeFromRecents="true" android:exported="false" android:name="com.zkmnext.gamespace.feature.gamespace.LiveExtractionConsentActivity" android:screenOrientation="behind" android:taskAffinity="" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
         <service android:exported="false" android:foregroundServiceType="mediaProjection" android:name="com.zkmnext.gamespace.feature.gamespace.LiveExtractionService"/>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.MtpPreviewService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.MtpPreviewService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User requested short floating motivation banner preview"/>
         </service>
         <activity android:exported="false" android:name="com.zkmnext.gamespace.feature.gamespace.MtpSettingsActivity" android:screenOrientation="sensorLandscape"/>
@@ -81,54 +81,54 @@
         </provider>
         <activity android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.zkmnext.gamespace.feature.gamespace.FpsResultsActivity" android:screenOrientation="sensorLandscape"/>
         <activity android:exported="false" android:name="com.zkmnext.gamespace.feature.gamespace.CharacterRoomActivity" android:screenOrientation="sensorLandscape"/>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.GameCharacterOverlayService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.GameCharacterOverlayService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User enabled interactive character companion during gameplay"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.MtpControllerService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.MtpControllerService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User enabled floating MTP voice and dialog selector"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.ShoulderPanelService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.ShoulderPanelService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User requested shoulder trigger configuration overlay"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.ShoulderLeftTargetService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.ShoulderLeftTargetService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User requested shoulder trigger configuration overlay"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.ShoulderRightTargetService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.ShoulderRightTargetService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User requested shoulder trigger configuration overlay"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.ShoulderLeft2TargetService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.ShoulderLeft2TargetService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User requested shoulder trigger configuration overlay"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.ShoulderRight2TargetService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.ShoulderRight2TargetService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User requested shoulder trigger configuration overlay"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.GyroManipulationService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.GyroManipulationService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User configured gyroscope motion to game input mapping"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.GyroTargetService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.GyroTargetService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User configured gyroscope motion to game input mapping"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.GyroMarkersService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.GyroMarkersService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User configured gyroscope motion to game input mapping"/>
         </service>
         <activity android:exported="false" android:name="com.zkmnext.gamespace.feature.gamespace.GameSpaceAlbumActivity" android:screenOrientation="sensorLandscape"/>
         <activity android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize" android:excludeFromRecents="false" android:exported="false" android:name="com.zkmnext.gamespace.feature.gamespace.FreeDisplayGameActivity" android:resizeableActivity="true" android:taskAffinity="com.zkmnext.gamespace.freedisplay"/>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.FreeDisplayPanelService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.FreeDisplayPanelService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User requested game aspect ratio and restart confirmation panel"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.ScreenPresetPanelService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.ScreenPresetPanelService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User requested screen resolution and density preset panel"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.gravity.GravityXOverlayService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.gravity.GravityXOverlayService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User configured Gravity X peripheral keymapping overlay"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.gravity.GravityHudService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.gravity.GravityHudService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User configured Gravity X peripheral keymapping overlay"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.MtpOverlayService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.MtpOverlayService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User configured motivational dialogs during game sessions"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.OptimizeOverlayService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.OptimizeOverlayService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User-requested game optimization progress and result overlay"/>
         </service>
         <service android:exported="true" android:label="ZKMNEXT Magnification" android:name="com.zkmnext.gamespace.feature.gamespace.GameMagnificationService" android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
@@ -142,103 +142,103 @@
                 <action android:name="android.service.notification.NotificationListenerService"/>
             </intent-filter>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.KeymapService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.KeymapService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User configured on-screen key remapping: big trigger buttons relay touches to target points during game sessions"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.GameSessionOverlayService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.GameSessionOverlayService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="Game session edge protection, peripheral connection popup and recording watermark"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.aitrigger.AiTriggerService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.aitrigger.AiTriggerService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User requested AI Trigger editor overlay during gameplay"/>
         </service>
         <service android:exported="false" android:foregroundServiceType="mediaProjection" android:name="com.zkmnext.gamespace.feature.gamespace.aitrigger.AiTriggerRunService"/>
         <activity android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize" android:excludeFromRecents="true" android:exported="false" android:name="com.zkmnext.gamespace.feature.gamespace.aitrigger.AiTriggerConsentActivity" android:screenOrientation="behind" android:taskAffinity="" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.DualPressService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.DualPressService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User enabled two-thumb edge hold on the home screen that opens Game Space (reads touch events through the user's root shell)"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.GameAssistService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.GameAssistService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User-started game session pull counter, region preview, image-match trigger and swipe wheel; stops on game exit"/>
         </service>
         <service android:exported="true" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.GameDetectorService" android:permission="android.permission.INTERACT_ACROSS_USERS_FULL">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="Game detection and app usage tracking"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.GameBarService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.GameBarService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="In-game floating control panel"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.GameBarPreviewService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.GameBarPreviewService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="In-app floating panel preview"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.CrosshairService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.CrosshairService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="In-game crosshair overlay"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.AuxLineService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.AuxLineService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="In-game auxiliary line overlay"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.EnergyCubeSplashService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.EnergyCubeSplashService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="In-game full-screen overlay"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.CryoFxService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.CryoFxService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="In-game full-screen overlay"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.GameSubOverlayService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.GameSubOverlayService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="In-game overlay controls"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.ScreenHangupService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.ScreenHangupService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="Temporary full-black overlay for short game AFK pauses"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.AiChatService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.AiChatService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="AI chat panel over the game"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.ScoutFloatingService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.ScoutFloatingService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="Floating Scout Mode button"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.HuntFloatingService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.HuntFloatingService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="Floating on/off button for the hunting and screen filter"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.StopwatchService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.StopwatchService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="Floating game stopwatch"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.CardDrawService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.CardDrawService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="Floating card draw number roller"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.CounterService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.CounterService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="Floating tap counter"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.MacroPathOverlayService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.MacroPathOverlayService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="Macro path and key-mapping markers drawn over the game"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.MacroFloatingService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.MacroFloatingService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="Floating macro play and record button"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.MacroKeylinkService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.MacroKeylinkService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="Keylink Mode macro list, recording bar and trigger icon"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.MacroDot0">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.MacroDot0">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="Floating macro circle, one per macro"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.MacroDot1">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.MacroDot1">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="Floating macro circle, one per macro"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.MacroDot2">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.MacroDot2">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="Floating macro circle, one per macro"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.MacroDot3">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.MacroDot3">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="Floating macro circle, one per macro"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.HzPickerOverlayService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.HzPickerOverlayService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="Refresh rate picker dialog"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.GsConfirmSheetService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.GsConfirmSheetService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="Confirmation sheet over the game"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.DracoToastService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.DracoToastService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="Draco Mode banner over the game"/>
         </service>
         <service android:exported="false" android:name="com.zkmnext.gamespace.feature.gamespace.BackendCheckJob" android:permission="android.permission.BIND_JOB_SERVICE"/>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.FpsFloatStyleSheetService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.FpsFloatStyleSheetService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="Floating FPS style picker over the game"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.RecordStyleService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.RecordStyleService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="Floating screen recording panel (record, pause, timer)"/>
         </service>
         <receiver android:exported="false" android:name="com.zkmnext.gamespace.feature.gamespace.GameSpaceAutoStartReceiver">
@@ -259,28 +259,28 @@
                 <action android:name="android.intent.action.BOOT_COMPLETED"/>
             </intent-filter>
         </receiver>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.ReminderBannerService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.ReminderBannerService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="Game reminder banner"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.TouchDataPanelService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.TouchDataPanelService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="Floating touch rate (cps/mpm) panel"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.FloatingFpsService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.FloatingFpsService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="Floating FPS counter"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.FloatingProcessService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.FloatingProcessService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User-started floating process monitor"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.overlay.SystemMonitorService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.overlay.SystemMonitorService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User-started floating system monitor"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.overlay.MiniMonitorService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.overlay.MiniMonitorService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User-started floating mini monitor"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.overlay.ThreadMonitorService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.overlay.ThreadMonitorService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User-started floating thread monitor"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.overlay.TemperatureMonitorService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.overlay.TemperatureMonitorService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User-started floating temperature monitor"/>
         </service>
         <provider android:authorities="com.zkmnext.gamespace.shizuku" android:exported="true" android:multiprocess="false" android:name="rikka.shizuku.ShizukuProvider" android:permission="android.permission.INTERACT_ACROSS_USERS_FULL"/>
@@ -289,13 +289,13 @@
         <activity android:exported="false" android:name="com.zkmnext.gamespace.feature.gamespace.CubeMemoPickerActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
         <activity android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize" android:excludeFromRecents="true" android:exported="false" android:name="com.zkmnext.gamespace.feature.gamespace.GameProfileActivity" android:taskAffinity="" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
         <activity android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize" android:excludeFromRecents="true" android:exported="false" android:name="com.zkmnext.gamespace.feature.gamespace.AiAttachActivity" android:taskAffinity="" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.CubePinnedMemoService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.CubePinnedMemoService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User-pinned game note or image overlay"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.FpsRecordService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.FpsRecordService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User initiated game performance recording"/>
         </service>
-        <service android:exported="false" android:foregroundServiceType="" android:name="com.zkmnext.gamespace.feature.gamespace.FpsRecordSetupService">
+        <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.FpsRecordSetupService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="FPS recording duration overlay"/>
         </service>
         <provider android:authorities="com.zkmnext.gamespace.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
