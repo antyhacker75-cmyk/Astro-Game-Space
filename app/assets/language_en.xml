@@ -800,7 +800,7 @@
   <string name="ui_2f4e2eeb9110">Broad Range</string>
   <string name="ui_30000355670d">Record 50 hours of lifetime playtime</string>
   <string name="ui_30cc92d87a1e">Monochrome</string>
-  <string name="ui_316ea4198f0c">Set up ZKMNEXT
+  <string name="ui_316ea4198f0c">Set up Astro Star Next
 access</string>
   <string name="ui_3182bf9f023a">Download APK</string>
   <string name="ui_318c6f90ac80">Stops aggressive ROMs from killing the game detector.</string>
@@ -849,7 +849,7 @@ access</string>
   <string name="ui_3b404507bb24">Shell access is unavailable.</string>
   <string name="ui_3b4e7d2d86ca">UNUSED_VARIABLE</string>
   <string name="ui_3b85f72e8064">In-game panel, bubble, crosshair, and anti-mistouch strips.</string>
-  <string name="ui_3c36bce38e76">Open ZKMNEXT</string>
+  <string name="ui_3c36bce38e76">Open Astro Star Next</string>
   <string name="ui_3cb8e831f5a5">ADB mode needs Shizuku or Axeron permission</string>
   <string name="ui_3cf24830201a">Shizuku exec failed</string>
   <string name="ui_3d03e5662c9b"> else if (enabled) </string>
@@ -937,7 +937,7 @@ access</string>
   <string name="ui_550947824bb8">Per-game profile</string>
   <string name="ui_554258819ffb">Open a registered game first.</string>
   <string name="ui_55c53f9b83c3">Apply the filter automatically while a game runs</string>
-  <string name="ui_55cf0896a528">ZKMNEXT version</string>
+  <string name="ui_55cf0896a528">Astro Star Next version</string>
   <string name="ui_55ddfafb53a6">GitHub rate limit reached. Try again later.</string>
   <string name="ui_5630c55e7f0e">live idle</string>
   <string name="ui_563d2d3f9f93">Select a small distinctive image. Two consecutive matches send one tap; the image must change before it can trigger again. Checks run about every 1.5 seconds, using image matching, not AI object recognition. References and coordinates belong to the game and capture orientation.</string>
@@ -991,7 +991,7 @@ access</string>
   <string name="ui_61de8cddcb27">Input failed. Check shell access and ROM support.</string>
   <string name="ui_62026a42b239">Granted</string>
   <string name="ui_6263baafaa24">Red core in a glass shell on the colour sweep dial</string>
-  <string name="ui_62e9f7cc80cb">ZKMNEXT  /  EXPLORE</string>
+  <string name="ui_62e9f7cc80cb">Astro Star Next  /  EXPLORE</string>
   <string name="ui_638e249f4a15">Filter</string>
   <string name="ui_63e39794f7d5">Earned</string>
   <string name="ui_6448871fad6b">Filter applied and restored successfully.</string>
@@ -1075,7 +1075,7 @@ access</string>
   <string name="ui_7ac39bab175b">}: no timestamps</string>
   <string name="ui_7b29759c90e2">Barrage message and incoming-call popup read the notifications you select.</string>
   <string name="ui_7b595f11e85f">CPU/GPU frequencies depend on sysfs paths exposed by the ROM. Temperature readings show battery temperature, not CPU/GPU core temperature.</string>
-  <string name="ui_7ba6528e5736">Statistics use sessions recorded by ZKMNEXT. Earlier unrecorded daily history is not estimated.</string>
+  <string name="ui_7ba6528e5736">Statistics use sessions recorded by Astro Star Next. Earlier unrecorded daily history is not estimated.</string>
   <string name="ui_7bac8aa3d62a">
 === END (</string>
   <string name="ui_7c0d6b4059e4">MonitorReader</string>
@@ -1171,7 +1171,7 @@ access</string>
   <string name="ui_98591eeba981">OPEN FLOATING COUNTER</string>
   <string name="ui_98f9fcf1801c">GameSpace-ShizukuWait</string>
   <string name="ui_999c331310b1">Manual pull counter, saved per game</string>
-  <string name="ui_9a0b4431bfc0">ZKMNEXT</string>
+  <string name="ui_9a0b4431bfc0">Astro Star Next</string>
   <string name="ui_9a3f177bf0f9">Root shell access</string>
   <string name="ui_9a53703ee9e8"> -lt </string>
   <string name="ui_9a72edd6d3f4">Frequently played games</string>
@@ -1197,9 +1197,9 @@ access</string>
   <string name="ui_a087036578ca">Auto-show in games</string>
   <string name="ui_a175594df8b4">No apps yet. Add a game to configure profiles.</string>
   <string name="ui_a17beaeb3232">' RUN_ANY_IN_BACKGROUND '</string>
-  <string name="ui_a2430296e9f8">Your favorite game is based on lifetime playtime in ZKMNEXT.</string>
+  <string name="ui_a2430296e9f8">Your favorite game is based on lifetime playtime in Astro Star Next.</string>
   <string name="ui_a3094f2f913b">The file is too large to be a GameSpace backup.</string>
-  <string name="ui_a338e1ae7bf9">ZKMNEXT GAME SPACE</string>
+  <string name="ui_a338e1ae7bf9">Astro Star Next GAME SPACE</string>
   <string name="ui_a383e3e909cd">Block system heads-up</string>
   <string name="ui_a389cd8820d8">Empty or low-detail area. Select another image.</string>
   <string name="ui_a3b53d24b9fd">ZKMCSAVE </string>
@@ -1210,7 +1210,7 @@ access</string>
   <string name="ui_a5701fa8cc41">Intro · landscape</string>
   <string name="ui_a5bd34ba9eb7">Open the Explore profile page</string>
   <string name="ui_a5fec048f4d0">Intro · 393 × 852</string>
-  <string name="ui_a615db4e0378">ZKMNEXT · Game Assist</string>
+  <string name="ui_a615db4e0378">Astro Star Next · Game Assist</string>
   <string name="ui_a656107e99c7">Statistics</string>
   <string name="ui_a720228590f5">FPS, battery, temperature, network, and session duration</string>
   <string name="ui_a72d8558972c">no task id for the foreground app</string>
@@ -1221,7 +1221,7 @@ access</string>
   <string name="ui_a814b8d5158f">All Game Assist tools stopped.</string>
   <string name="ui_a8283ade3185">Undo</string>
   <string name="ui_a83af2f7681f">, 0)} pull</string>
-  <string name="ui_a89c88c5ff1c">ZKMNEXT GameSpace diagnostic report</string>
+  <string name="ui_a89c88c5ff1c">Astro Star Next GameSpace diagnostic report</string>
   <string name="ui_a9aba613ae7d">dump empty, re-enabling</string>
   <string name="ui_a9d666812c91">Root access denied</string>
   <string name="ui_ab2882c86465">TOTAL</string>
@@ -1396,7 +1396,7 @@ access</string>
   <string name="ui_d696a35bdd18">Profile</string>
   <string name="ui_d69967aab62e">Add 5 games</string>
   <string name="ui_d69b6e11c7f3">SurfaceView</string>
-  <string name="ui_d6fba9416e5f">ZKMNEXT is ready. Connect additional access anytime in Settings.</string>
+  <string name="ui_d6fba9416e5f">Astro Star Next is ready. Connect additional access anytime in Settings.</string>
   <string name="ui_d70604e84304">Recommended</string>
   <string name="ui_d763816d0261">Match threshold</string>
   <string name="ui_d7825c632791">ZkmShizukuShell</string>
@@ -1468,7 +1468,7 @@ access</string>
   <string name="ui_ecaa8014ca8d">CHECK REAL ACCESS</string>
   <string name="ui_ed01a41c5ed4">Draw over other apps</string>
   <string name="ui_ed077f3d8125">Open</string>
-  <string name="ui_ed1e383d6d11">Replay the ZKMNEXT welcome guide</string>
+  <string name="ui_ed1e383d6d11">Replay the Astro Star Next welcome guide</string>
   <string name="ui_ed1fa05e6086">Daily and weekly tracking starts with this update; older sessions remain in All Time.</string>
   <string name="ui_ed7dffce4e78">Peripheral connection</string>
   <string name="ui_ee5721a5a60b">Mali</string>
@@ -1536,7 +1536,7 @@ shell: </string>
   <string name="ui_252c15ba4744">Language import failed.</string>
   <string name="ui_85edfe86ecfa">Could not create the language file.</string>
   <string name="ui_3e241d277945">Language export failed.</string>
-  <string name="ui_7e318439b5f9">zkmnext_gamespace_language.xml</string>
+  <string name="ui_7e318439b5f9">astro_star_next_gamespace_language.xml</string>
   <string name="ui_6f1c931f31c0">The backup has no settings in it.</string>
   <string name="ui_5f0adf27c37e">The backup has no settings this app can restore.</string>
   <string name="ui_69f719e05843">Display refresh rate</string>
@@ -1645,7 +1645,7 @@ in one go</string>
   <string name="ui_760d9ab0ffe0">Backups, language packs and diagnostics reports are created only when you tap their button, and are saved where you choose. The diagnostics report contains no notification text, game names or app list. Nothing is sent automatically.</string>
   <string name="ui_4364c34e3191">Changes and contact</string>
   <string name="ui_093eeb3a4a6e">Every permission can be skipped now and changed at any time in Android settings. A feature that needs a permission simply stays unavailable until you allow it.</string>
-  <string name="ui_b87c6d7b7ead">If this policy changes, the new version ships with the app update. Questions: open an issue at github.com/zuanvfx02/zkmnext-gamespace.</string>
+  <string name="ui_b87c6d7b7ead">If this policy changes, the new version ships with the app update. Questions: open an issue at github.com/antyhacker75-cmyk/Astro-Game-Space.</string>
   <string name="ui_57e8a431deec">Internet</string>
   <string name="ui_16f09abfece2">Last updated: October 2026</string>
   <string name="ui_79eb5c21a49f">No account</string>
@@ -1672,8 +1672,8 @@ in one go</string>
   <string name="ui_fa2af1f1e6ea">Your data stays
 on your phone</string>
   <string name="ui_b2232224fd0b">Your settings, game profiles, playtime, notes, profile name and picture, and crash logs live only in this app's private storage. Uninstalling the app or clearing its data deletes all of it.</string>
-  <string name="ui_3491af79d824">ZKMNEXT Game Space does not collect, upload, sell or share any personal data. There is no account, no sign-in, no ads, no analytics, no tracker and no crash-reporting service.</string>
-  <string name="ui_7de6bee50e63">ZKMNEXT collects nothing. Settings, profiles and playtime are stored offline on this device.</string>
+  <string name="ui_3491af79d824">Astro Star Next Game Space does not collect, upload, sell or share any personal data. There is no account, no sign-in, no ads, no analytics, no tracker and no crash-reporting service.</string>
+  <string name="ui_7de6bee50e63">Astro Star Next collects nothing. Settings, profiles and playtime are stored offline on this device.</string>
   <string name="ui_a2f258cd1287">• Draw over other apps: shows the in-game panel, crosshair and edge protection.
 • Usage access: detects which game is open and counts playtime, on this device only.
 • Notifications: keeps the game detector running and lets you reopen the app.
@@ -1688,7 +1688,7 @@ on your phone</string>
   <string name="about_eab0e95276df">Contributor</string>
   <string name="about_ddea7bb7f630">Contributor details are unavailable. Try again later.</string>
   <string name="about_a60a223c98b2">Contributors</string>
-  <string name="about_7bdb265c72fa">Discuss ZKMNEXT GameSpace</string>
+  <string name="about_7bdb265c72fa">Discuss Astro Star Next GameSpace</string>
   <string name="about_aac3ef4a804c">Explore our community spaces</string>
   <string name="about_c9f2109fe144">Explore the code on GitHub</string>
   <string name="about_eef132dd97e2">Follow development build updates</string>
@@ -1890,7 +1890,7 @@ on your phone</string>
   <string name="process_dashboard_16">Process snapshot unavailable</string>
   <string name="process_dashboard_app_processes">App processes</string>
   <string name="explore_redesign_000">About &amp; support</string>
-  <string name="explore_redesign_001">About ZKMNEXT</string>
+  <string name="explore_redesign_001">About Astro Star Next</string>
   <string name="explore_redesign_002">Access &amp; permissions</string>
   <string name="explore_redesign_003">Access mode</string>
   <string name="explore_redesign_004">Active profile</string>
@@ -1987,7 +1987,7 @@ on your phone</string>
   <string name="explore_redesign_095">Your gaming journey</string>
   <string name="explore_redesign_096">Your gaming setup, organized. Choose a category to change its settings.</string>
   <string name="explore_redesign_097">Your next game starts here</string>
-  <string name="home_reference_0">Help support the development of ZKMNEXT</string>
+  <string name="home_reference_0">Help support the development of Astro Star Next</string>
   <string name="home_reference_2">Open link</string>
   <string name="home_reference_5">Basic mode</string>
   <string name="about_single_destination_description">Community, licenses and maintainers</string>
@@ -2241,7 +2241,7 @@ on your phone</string>
   <string name="ui_c755e75d0f86">Showing macro path on screen.</string>
   <string name="ui_a37788cd7905">Path hidden.</string>
   <string name="about_8fa41d59c259">Releases</string>
-  <string name="about_d8c493929cb0">Proprietary software. All rights reserved by ZKMNEXT.</string>
+  <string name="about_d8c493929cb0">Original proprietary software. All rights reserved by its original authors.</string>
   <string name="about_10c53886385d">Explore releases, documentation and the project</string>
   <string name="about_75e27506d437">You can review every permission before granting it, and turn features off again at any time.</string>
   <string name="tpl_93d355dc2e54">Whitelist templates</string>
