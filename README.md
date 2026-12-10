@@ -12,6 +12,10 @@ built, read and modified without the original build environment.
 | native libs | `libzkm_engine.so`, `libzkmintegrity.so`, `libgamespace_{core,daemon,touch,zygisk}.so` — `arm64-v8a` + `armeabi-v7a` |
 | permissions of note | `SYSTEM_ALERT_WINDOW`, `PACKAGE_USAGE_STATS`, `QUERY_ALL_PACKAGES`, `moe.shizuku.manager.permission.API_V23`, `frb.axeron.manager.permission.MANAGER` |
 
+## Maintainer
+
+Maintained by [Astro Renz](https://github.com/antyhacker75-cmyk). For project updates, source changes and support, visit the [maintainer profile](https://github.com/antyhacker75-cmyk).
+
 ## What it is
 
 A game companion / overlay app. Compose UI on top of a set of foreground `Service`s that draw overlays over the
