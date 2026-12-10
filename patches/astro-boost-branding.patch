@@ -1,0 +1,257 @@
+diff --git a/app/smali/com/zkmnext/gamespace/internal/ca1.smali b/app/smali/com/zkmnext/gamespace/internal/ca1.smali
+index d7d608f..3e3120d 100644
+--- a/app/smali/com/zkmnext/gamespace/internal/ca1.smali
++++ b/app/smali/com/zkmnext/gamespace/internal/ca1.smali
+@@ -551,7 +551,7 @@
+ 
+     const-string v5, "Official releases"
+ 
+-    const-string v6, "https://github.com/zuanvfx02/zkmnext-gamespace/releases"
++    const-string v6, "https://github.com/antyhacker75-cmyk/Astro-Game-Space/releases"
+ 
+     invoke-direct {v0, v5, v6}, Lcom/zkmnext/gamespace/internal/m34;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+ 
+diff --git a/app/smali/com/zkmnext/gamespace/internal/em5.smali b/app/smali/com/zkmnext/gamespace/internal/em5.smali
+index 0e7cfdd..41b6009 100644
+--- a/app/smali/com/zkmnext/gamespace/internal/em5.smali
++++ b/app/smali/com/zkmnext/gamespace/internal/em5.smali
+@@ -284,14 +284,14 @@
+ 
+     const-string v3, "GitHub answered HTTP "
+ 
+-    const-string v4, "ZKMNEXT-GameSpace/"
++    const-string v4, "Astro-Boost/"
+ 
+     const/4 v5, 0x0
+ 
+     :try_start_0
+     new-instance v6, Ljava/net/URL;
+ 
+-    const-string v7, "https://api.github.com/repos/zuanvfx02/zkmnext-gamespace/releases/latest"
++    const-string v7, "https://api.github.com/repos/antyhacker75-cmyk/Astro-Game-Space/releases/latest"
+ 
+     invoke-direct {v6, v7}, Ljava/net/URL;-><init>(Ljava/lang/String;)V
+ 
+@@ -1728,7 +1728,7 @@
+     :cond_3
+     if-nez v12, :cond_4
+ 
+-    const-string v12, "https://github.com/zuanvfx02/zkmnext-gamespace/releases"
++    const-string v12, "https://github.com/antyhacker75-cmyk/Astro-Game-Space/releases"
+ 
+     :cond_4
+     new-instance v7, Lcom/zkmnext/gamespace/internal/sj5;
+@@ -1954,7 +1954,7 @@
+     :cond_7
+     if-nez p0, :cond_8
+ 
+-    const-string p0, "https://github.com/zuanvfx02/zkmnext-gamespace/releases"
++    const-string p0, "https://github.com/antyhacker75-cmyk/Astro-Game-Space/releases"
+ 
+     :cond_8
+     invoke-virtual {v0, v6}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
+diff --git a/app/smali/com/zkmnext/gamespace/internal/fm5.smali b/app/smali/com/zkmnext/gamespace/internal/fm5.smali
+index 3c3c118..fc65b55 100644
+--- a/app/smali/com/zkmnext/gamespace/internal/fm5.smali
++++ b/app/smali/com/zkmnext/gamespace/internal/fm5.smali
+@@ -2916,7 +2916,7 @@
+ 
+     invoke-virtual {v5, v4}, Lcom/zkmnext/gamespace/internal/ac2;->d0(I)V
+ 
+-    const-string v4, "A new version of ZKMNEXT Game Space is available."
++    const-string v4, "A new version of Astro-Boost is available."
+ 
+     invoke-static {v4}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
+ 
+diff --git a/app/smali/com/zkmnext/gamespace/internal/p5.smali b/app/smali/com/zkmnext/gamespace/internal/p5.smali
+index 641c4e1..345debe 100644
+--- a/app/smali/com/zkmnext/gamespace/internal/p5.smali
++++ b/app/smali/com/zkmnext/gamespace/internal/p5.smali
+@@ -1376,7 +1376,7 @@
+     :pswitch_13
+     iget-object p0, p0, Lcom/zkmnext/gamespace/internal/p5;->j:Landroid/content/Context;
+ 
+-    const-string v0, "https://github.com/zuanvfx02/zkmnext-gamespace/releases"
++    const-string v0, "https://github.com/antyhacker75-cmyk/Astro-Game-Space/releases"
+ 
+     invoke-static {p0, v0}, Lcom/zkmnext/gamespace/internal/q00;->d(Landroid/content/Context;Ljava/lang/String;)V
+ 
+diff --git a/app/smali/com/zkmnext/gamespace/internal/pc2.smali b/app/smali/com/zkmnext/gamespace/internal/pc2.smali
+index 94c75ef..ca11ad1 100644
+--- a/app/smali/com/zkmnext/gamespace/internal/pc2.smali
++++ b/app/smali/com/zkmnext/gamespace/internal/pc2.smali
+@@ -17,7 +17,7 @@
+ 
+     new-instance v0, Lcom/zkmnext/gamespace/internal/i;
+ 
+-    const-string v1, "zuanvfx02"
++    const-string v1, "antyhacker75-cmyk"
+ 
+     const-string v2, ""
+ 
+diff --git a/app/smali/com/zkmnext/gamespace/internal/pf1.smali b/app/smali/com/zkmnext/gamespace/internal/pf1.smali
+index e789b43..6563943 100644
+--- a/app/smali/com/zkmnext/gamespace/internal/pf1.smali
++++ b/app/smali/com/zkmnext/gamespace/internal/pf1.smali
+@@ -4848,7 +4848,7 @@
+ 
+     new-instance v5, Ljava/lang/String;
+ 
+-    const-string v6, "https://api.github.com/users/zuanvfx02"
++    const-string v6, "https://api.github.com/users/antyhacker75-cmyk"
+ 
+     invoke-static {v2, v6, v0}, Lcom/zkmnext/gamespace/internal/pf1;->n0(ILjava/lang/String;Ljava/lang/String;)[B
+ 
+@@ -4920,7 +4920,7 @@
+ 
+     new-instance v7, Ljava/lang/String;
+ 
+-    const-string v8, "https://api.github.com/repos/zuanvfx02/zkmnext-gamespace/contributors?per_page=100"
++    const-string v8, "https://api.github.com/repos/antyhacker75-cmyk/Astro-Game-Space/contributors?per_page=100"
+ 
+     invoke-static {v2, v8, v0}, Lcom/zkmnext/gamespace/internal/pf1;->n0(ILjava/lang/String;Ljava/lang/String;)[B
+ 
+@@ -6856,7 +6856,7 @@
+     move-result-object v1
+ 
+-    const-string v2, "zuanvfx02"
++    const-string v2, "antyhacker75-cmyk"
+ 
+     if-eqz v1, :cond_1
+ 
+@@ -11950,7 +11950,7 @@
+ 
+     const-string v1, "User-Agent"
+ 
+-    const-string v2, "ZKMNEXT-GameSpace"
++    const-string v2, "Astro-Boost"
+ 
+     invoke-virtual {p1, v1, v2}, Ljava/net/URLConnection;->setRequestProperty(Ljava/lang/String;Ljava/lang/String;)V
+ 
+diff --git a/app/smali/com/zkmnext/gamespace/internal/q91.smali b/app/smali/com/zkmnext/gamespace/internal/q91.smali
+index 553eb0e..76cf130 100644
+--- a/app/smali/com/zkmnext/gamespace/internal/q91.smali
++++ b/app/smali/com/zkmnext/gamespace/internal/q91.smali
+@@ -121,7 +121,7 @@
+     :pswitch_4
+     sget-object v1, Lcom/zkmnext/gamespace/internal/uo5;->a:Lcom/zkmnext/gamespace/internal/uo5;
+ 
+-    const-string v0, "https://github.com/zuanvfx02/zkmnext-gamespace/graphs/contributors"
++    const-string v0, "https://github.com/antyhacker75-cmyk/Astro-Game-Space/graphs/contributors"
+ 
+     invoke-virtual {p0}, Ljava/lang/Object;->getClass()V
+ 
+@@ -445,7 +445,7 @@
+     :pswitch_a
+     sget-object v1, Lcom/zkmnext/gamespace/internal/uo5;->a:Lcom/zkmnext/gamespace/internal/uo5;
+ 
+-    const-string v0, "https://github.com/zuanvfx02/zkmnext-gamespace/releases"
++    const-string v0, "https://github.com/antyhacker75-cmyk/Astro-Game-Space/releases"
+ 
+     invoke-virtual {p0}, Ljava/lang/Object;->getClass()V
+ 
+diff --git a/app/smali/com/zkmnext/gamespace/internal/r80.smali b/app/smali/com/zkmnext/gamespace/internal/r80.smali
+index 1b80682..eac4c42 100644
+--- a/app/smali/com/zkmnext/gamespace/internal/r80.smali
++++ b/app/smali/com/zkmnext/gamespace/internal/r80.smali
+@@ -2132,12 +2132,12 @@
+ 
+     const-string v0, "GitHub answered HTTP "
+ 
+-    const-string v6, "ZKMNEXT-GameSpace/"
++    const-string v6, "Astro-Boost/"
+ 
+     :try_start_2
+     new-instance v8, Ljava/net/URL;
+ 
+-    const-string v11, "https://api.github.com/repos/zuanvfx02/zkmnext-gamespace/releases?per_page=10"
++    const-string v11, "https://api.github.com/repos/antyhacker75-cmyk/Astro-Game-Space/releases?per_page=10"
+ 
+     invoke-direct {v8, v11}, Ljava/net/URL;-><init>(Ljava/lang/String;)V
+ 
+diff --git a/app/smali/com/zkmnext/gamespace/internal/sg1.smali b/app/smali/com/zkmnext/gamespace/internal/sg1.smali
+index f5fccd4..1cd3fce 100644
+--- a/app/smali/com/zkmnext/gamespace/internal/sg1.smali
++++ b/app/smali/com/zkmnext/gamespace/internal/sg1.smali
+@@ -8262,7 +8262,7 @@
+ 
+     const-string v1, "Releases"
+ 
+-    const-string v2, "github.com/zuanvfx02/zkmnext-gamespace"
++    const-string v2, "github.com/antyhacker75-cmyk/Astro-Game-Space"
+ 
+     const/4 v4, 0x0
+ 
+diff --git a/app/smali/com/zkmnext/gamespace/internal/v52.smali b/app/smali/com/zkmnext/gamespace/internal/v52.smali
+index fd96189..c5a0786 100644
+--- a/app/smali/com/zkmnext/gamespace/internal/v52.smali
++++ b/app/smali/com/zkmnext/gamespace/internal/v52.smali
+@@ -349,7 +349,7 @@
+ 
+     sget-object v1, Lcom/zkmnext/gamespace/internal/uo5;->a:Lcom/zkmnext/gamespace/internal/uo5;
+ 
+-    const-string v0, "https://github.com/zuanvfx02/zkmnext-gamespace/releases"
++    const-string v0, "https://github.com/antyhacker75-cmyk/Astro-Game-Space/releases"
+ 
+     invoke-virtual {v2}, Ljava/lang/Object;->getClass()V
+ 
+diff --git a/app/smali/com/zkmnext/gamespace/internal/vr3.smali b/app/smali/com/zkmnext/gamespace/internal/vr3.smali
+index 1b2d984..482f2af 100644
+--- a/app/smali/com/zkmnext/gamespace/internal/vr3.smali
++++ b/app/smali/com/zkmnext/gamespace/internal/vr3.smali
+@@ -754,7 +754,7 @@
+ 
+     invoke-virtual {v6, v8}, Lcom/zkmnext/gamespace/internal/ac2;->d0(I)V
+ 
+-    const-string v8, "A new version of ZKMNEXT Game Space is available."
++    const-string v8, "A new version of Astro-Boost is available."
+ 
+     invoke-static {v8}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
+ 
+diff --git a/app/smali/com/zkmnext/gamespace/internal/vu.smali b/app/smali/com/zkmnext/gamespace/internal/vu.smali
+index 5773d44..459b95b 100644
+--- a/app/smali/com/zkmnext/gamespace/internal/vu.smali
++++ b/app/smali/com/zkmnext/gamespace/internal/vu.smali
+@@ -245,7 +245,7 @@
+ 
+     iput v6, v7, Landroid/app/Notification;->icon:I
+ 
+-    const-string v6, "ZKMNEXT GameSpace "
++    const-string v6, "Astro-Boost "
+ 
+     invoke-virtual {v6, p1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+ 
+diff --git a/app/smali/com/zkmnext/gamespace/internal/yp5.smali b/app/smali/com/zkmnext/gamespace/internal/yp5.smali b/app/smali/com/zkmnext/gamespace/internal/yp5.smali
+index 39809ec..e8edb16 100644
+--- a/app/smali/com/zkmnext/gamespace/internal/yp5.smali
++++ b/app/smali/com/zkmnext/gamespace/internal/yp5.smali
+@@ -293,7 +293,7 @@
+ 
+     new-instance v8, Ljava/lang/StringBuilder;
+ 
+-    const-string v11, "ZKMNEXT Game Space  ·  "
++    const-string v11, "Astro-Boost  ·  "
+ 
+     invoke-direct {v8, v11}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+ 
+@@ -442,7 +442,7 @@
+ 
+     invoke-virtual {v7, v8}, Lcom/zkmnext/gamespace/internal/ac2;->d0(I)V
+ 
+-    const-string v8, "A new version of ZKMNEXT Game Space is available."
++    const-string v8, "A new version of Astro-Boost is available."
+ 
+     invoke-static {v8}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
+ 
+diff --git a/app/smali/com/zkmnext/gamespace/internal/z94.smali b/app/smali/com/zkmnext/gamespace/internal/z94.smali
+index f2f6ab3..48b5ed2 100644
+--- a/app/smali/com/zkmnext/gamespace/internal/z94.smali
++++ b/app/smali/com/zkmnext/gamespace/internal/z94.smali
+@@ -93,7 +93,7 @@
+ 
+     const-string v10, "Changes and contact"
+ 
+-    const-string v11, "If this policy changes, the new version ships with the app update. Questions: open an issue at github.com/zuanvfx02/zkmnext-gamespace."
++    const-string v11, "If this policy changes, the new version ships with the app update. Questions: open an issue at github.com/antyhacker75-cmyk/Astro-Game-Space."
+ 
+     invoke-direct {v7, v10, v11, v12, v8}, Lcom/zkmnext/gamespace/internal/ed2;-><init>(Ljava/lang/String;Ljava/lang/String;BZ)V
