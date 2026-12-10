@@ -1,0 +1,36 @@
+name: Apply Astro-Boost Smali branding
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - patches/astro-boost-branding.patch
+
+permissions:
+  contents: write
+
+jobs:
+  apply-branding:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Apply Smali source changes
+        shell: bash
+        run: |
+          set -euo pipefail
+          git apply --check patches/astro-boost-branding.patch
+          git apply patches/astro-boost-branding.patch
+          git add app/smali
+          if git diff --cached --quiet; then
+            echo "No source changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Apply Astro-Boost branding to Smali sources"
+          git push origin HEAD:main
