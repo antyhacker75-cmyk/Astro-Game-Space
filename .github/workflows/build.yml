@@ -16,12 +16,16 @@ jobs:
           distribution: temurin
           java-version: '17'
 
+      # setup-android@v3 defaults to the removed "tools" SDK package.
+      # Install platform-tools only; cmdline-tools are installed by the action.
       - uses: android-actions/setup-android@v3
+        with:
+          packages: platform-tools
 
       - name: Install Android build-tools
         run: |
           yes | sdkmanager --licenses >/dev/null || true
-          sdkmanager "build-tools;35.0.0" >/dev/null
+          sdkmanager "build-tools;35.0.0"
           echo "BUILD_TOOLS=$ANDROID_HOME/build-tools/35.0.0" >> "$GITHUB_ENV"
 
       - name: Fetch apktool
