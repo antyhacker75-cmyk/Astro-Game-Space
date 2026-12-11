@@ -291,7 +291,7 @@
     :try_start_0
     new-instance v6, Ljava/net/URL;
 
-    const-string v7, "https://api.github.com/repos/antyhacker75-cmyk/Astro-Game-Space/releases/latest"
+    const-string v7, "https://api.github.com/repos/renz2451/Astro-Game-Space/releases/latest"
 
     invoke-direct {v6, v7}, Ljava/net/URL;-><init>(Ljava/lang/String;)V
 
@@ -1728,7 +1728,7 @@
     :cond_3
     if-nez v12, :cond_4
 
-    const-string v12, "https://github.com/antyhacker75-cmyk/Astro-Game-Space/releases"
+    const-string v12, "https://github.com/renz2451/Astro-Game-Space/releases"
 
     :cond_4
     new-instance v7, Lcom/zkmnext/gamespace/internal/sj5;
@@ -1954,7 +1954,7 @@
     :cond_7
     if-nez p0, :cond_8
 
-    const-string p0, "https://github.com/antyhacker75-cmyk/Astro-Game-Space/releases"
+    const-string p0, "https://github.com/renz2451/Astro-Game-Space/releases"
 
     :cond_8
     invoke-virtual {v0, v6}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
