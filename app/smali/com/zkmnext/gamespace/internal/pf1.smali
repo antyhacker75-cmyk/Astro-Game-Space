@@ -4848,7 +4848,7 @@
 
     new-instance v5, Ljava/lang/String;
 
-    const-string v6, "https://api.github.com/users/antyhacker75-cmyk"
+    const-string v6, "https://api.github.com/users/renz2451"
 
     invoke-static {v2, v6, v0}, Lcom/zkmnext/gamespace/internal/pf1;->n0(ILjava/lang/String;Ljava/lang/String;)[B
 
@@ -4920,7 +4920,7 @@
 
     new-instance v7, Ljava/lang/String;
 
-    const-string v8, "https://api.github.com/repos/antyhacker75-cmyk/Astro-Game-Space/contributors?per_page=100"
+    const-string v8, "https://api.github.com/repos/renz2451/Astro-Game-Space/contributors?per_page=100"
 
     invoke-static {v2, v8, v0}, Lcom/zkmnext/gamespace/internal/pf1;->n0(ILjava/lang/String;Ljava/lang/String;)[B
 
@@ -6856,7 +6856,7 @@
 
     move-result-object v1
 
-    const-string v2, "antyhacker75-cmyk"
+    const-string v2, "renz2451"
 
     if-eqz v1, :cond_1
 
