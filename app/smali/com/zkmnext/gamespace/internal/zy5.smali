@@ -4407,7 +4407,7 @@
     const-string v14, "--"
 
     :goto_f
-    const-string v13, "TEMP"
+    const-string v13, "TMP"
 
     move/from16 v8, p2
 

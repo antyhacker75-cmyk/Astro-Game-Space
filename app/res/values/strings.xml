@@ -260,7 +260,7 @@
     <string name="gsx_g_bat">BAT</string>
     <string name="gsx_g_ram">RAM</string>
     <string name="gsx_g_rom">ROM</string>
-    <string name="gsx_g_temp">TEMP</string>
+    <string name="gsx_g_temp">TMP</string>
     <string name="gsx_gen_hide">Hide Astro-Boost launcher icon</string>
     <string name="gsx_gen_hide_desc">Hide only this app icon; restore it from Game Center via the session notification</string>
     <string name="gsx_gen_note">Energy saving uses 60 Hz for Auto game profiles with privileged access. Launcher changes depend on your launcher.</string>

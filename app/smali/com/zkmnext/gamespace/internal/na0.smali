@@ -71,7 +71,7 @@
 
     const-string v7, "Temperature"
 
-    const-string v8, "TEMP"
+    const-string v8, "TMP"
 
     const/4 v9, 0x4
 
