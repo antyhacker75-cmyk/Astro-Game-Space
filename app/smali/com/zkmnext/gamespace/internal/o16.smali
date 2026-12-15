@@ -841,6 +841,32 @@
 
     sput-object v0, Lcom/zkmnext/gamespace/internal/o16;->g:Ljava/util/Map;
 
+    const/16 v1, 0x2d
+
+    invoke-static {v1}, Ljava/lang/Character;->valueOf(C)Ljava/lang/Character;
+
+    move-result-object v1
+
+    new-instance v2, Lcom/zkmnext/gamespace/internal/dw5;
+
+    const/4 v4, 0x6
+
+    new-array v3, v4, [F
+
+    fill-array-data v3, :array_25
+
+    filled-new-array {v3}, [[F
+
+    move-result-object v3
+
+    const/4 v5, 0x5
+
+    const v6, 0x3f666666    # 0.9f
+
+    invoke-direct {v2, v5, v6, v3}, Lcom/zkmnext/gamespace/internal/dw5;-><init>(BFLjava/lang/Object;)V
+
+    invoke-interface {v0, v1, v2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
     return-void
 
     :array_0
@@ -1369,6 +1395,16 @@
         0x0
         0x3f800000    # 1.0f
         0x3f800000    # 1.0f
+        0x0
+    .end array-data
+
+    :array_25
+    .array-data 4
+        0x3e99999a    # 0.3f
+        0x3f1eb852    # 0.62f
+        0x0
+        0x3f4ccccd    # 0.8f
+        0x3f1eb852    # 0.62f
         0x0
     .end array-data
 .end method

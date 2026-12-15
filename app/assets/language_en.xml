@@ -44,7 +44,7 @@
   <string name="gs_hero_screen">DISPLAY MODE</string>
   <string name="gs_hh_apps_count">%1$d apps</string>
   <string name="gs_hh_career">My career</string>
-  <string name="gs_hh_brand">GAME SPACE</string>
+  <string name="gs_hh_brand">ASTRO-BOOST</string>
   <string name="gs_hh_cannot_launch">Can't open this game</string>
   <string name="gs_hh_close">Close</string>
   <string name="gs_hh_confirm_remove">Tap again to remove</string>
@@ -822,7 +822,7 @@ access</string>
   <string name="ui_35716eef1739">Battery temperature</string>
   <string name="ui_35ee2a4f43ab">Stopped</string>
   <string name="ui_36774b765c1c">Overlay addView failed</string>
-  <string name="ui_36e6f6c392d3">Game space wallpaper</string>
+  <string name="ui_36e6f6c392d3">Astro-Boost wallpaper</string>
   <string name="ui_37572befb2ec">Target tap X</string>
   <string name="ui_376a8617e2c6">Background for</string>
   <string name="ui_3772dfd52b91">Hide it without stopping the time</string>
@@ -1199,7 +1199,7 @@ access</string>
   <string name="ui_a17beaeb3232">' RUN_ANY_IN_BACKGROUND '</string>
   <string name="ui_a2430296e9f8">Your favorite game is based on lifetime playtime in Astro-Boost.</string>
   <string name="ui_a3094f2f913b">The file is too large to be a Astro-Boost backup.</string>
-  <string name="ui_a338e1ae7bf9">Astro-Boost GAME SPACE</string>
+  <string name="ui_a338e1ae7bf9">Astro-Boost</string>
   <string name="ui_a383e3e909cd">Block system heads-up</string>
   <string name="ui_a389cd8820d8">Empty or low-detail area. Select another image.</string>
   <string name="ui_a3b53d24b9fd">ZKMCSAVE </string>
@@ -1255,7 +1255,7 @@ access</string>
   <string name="ui_b3a92ef79782">BTN_B</string>
   <string name="ui_b44a516526a8">Root access was not granted. Check your Root manager or continue with available features.</string>
   <string name="ui_b51ee9589bce">Protected area</string>
-  <string name="ui_b53b9cb82ba5">GAME SPACE  /  EXPLORE</string>
+  <string name="ui_b53b9cb82ba5">ASTRO-BOOST  /  EXPLORE</string>
   <string name="ui_b55469a764da"> ]; then if [ -z </string>
   <string name="ui_b5825d66f53b"> else </string>
   <string name="ui_b58aea40e716">SELECT REGION AND SHOW</string>
@@ -2393,7 +2393,7 @@ on your phone</string>
   <string name="ui_ca145ec91fe8">Astro-Boost could not apply or restore these graphics settings.</string>
   <string name="ui_5150c79b5a0b">Hide ZEA in the lobby</string>
   <string name="ui_b844770a931b">In Display, turn on Side panel. Its handle appears at the edge of the game once Astro-Boost can draw over other apps.</string>
-  <string name="ui_ad0bbc62f59f">In Game space wallpaper, choose Gallery or File and pick your media. This is the lobby background for games without their own cover.</string>
+  <string name="ui_ad0bbc62f59f">In Astro-Boost wallpaper, choose Gallery or File and pick your media. This is the lobby background for games without their own cover.</string>
   <string name="ui_5e8b0c32034e">In Virtual character → Settings, turn off Handheld companion. To hide the in-game ZEA, turn off In-game character under MTP studio → Playback.</string>
   <string name="ui_c0568d62d5c6">Open Atmosphere to set a cover for this game.</string>
   <string name="ui_f99a21ffc081">Open Astro-Boost Center</string>

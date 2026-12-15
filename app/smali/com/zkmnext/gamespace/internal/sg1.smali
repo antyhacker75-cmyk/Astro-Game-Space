@@ -1404,7 +1404,7 @@
 
     move-result-object v33
 
-    const-string v7, "In Game space wallpaper, choose Gallery or File and pick your media. This is the lobby background for games without their own cover."
+    const-string v7, "In Astro-Boost wallpaper, choose Gallery or File and pick your media. This is the lobby background for games without their own cover."
 
     invoke-static {v7}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 

@@ -15115,7 +15115,7 @@
 
     move-result-object v36
 
-    const-string v16, "GAME SPACE"
+    const-string v16, "ASTRO-BOOST"
 
     const/16 v17, 0x0
 

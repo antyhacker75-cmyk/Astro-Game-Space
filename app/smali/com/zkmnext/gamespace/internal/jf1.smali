@@ -9581,7 +9581,7 @@
 
     new-instance v1, Lcom/zkmnext/gamespace/internal/o16;
 
-    const-string v4, "GAME SPACE"
+    const-string v4, "ASTRO-BOOST"
 
     const v5, 0x3ec28f5c    # 0.38f
 

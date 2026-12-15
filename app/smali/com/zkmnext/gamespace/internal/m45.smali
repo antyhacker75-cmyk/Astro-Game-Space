@@ -573,7 +573,7 @@
 
     const-string v13, "Simple"
 
-    const-string v14, "GAME SPACE"
+    const-string v14, "ASTRO-BOOST"
 
     const-string v15, "Clean ring and checkmark. Quick and light"
 

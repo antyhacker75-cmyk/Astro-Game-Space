@@ -570,7 +570,7 @@
 
     if-nez v12, :cond_8
 
-    const-string v12, "GAME SPACE"
+    const-string v12, "ASTRO-BOOST"
 
     goto :goto_4
 

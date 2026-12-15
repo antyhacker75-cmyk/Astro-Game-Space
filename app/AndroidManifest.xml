@@ -137,7 +137,7 @@
             </intent-filter>
             <meta-data android:name="android.accessibilityservice" android:resource="@xml/game_magnification_service"/>
         </service>
-        <service android:exported="true" android:label="Game Space · Music &amp; notifications" android:name="com.zkmnext.gamespace.feature.gamespace.GameBarrageListener" android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+        <service android:exported="true" android:label="Astro-Boost · Music &amp; notifications" android:name="com.zkmnext.gamespace.feature.gamespace.GameBarrageListener" android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
             <intent-filter>
                 <action android:name="android.service.notification.NotificationListenerService"/>
             </intent-filter>
@@ -154,7 +154,7 @@
         <service android:exported="false" android:foregroundServiceType="mediaProjection" android:name="com.zkmnext.gamespace.feature.gamespace.aitrigger.AiTriggerRunService"/>
         <activity android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize" android:excludeFromRecents="true" android:exported="false" android:name="com.zkmnext.gamespace.feature.gamespace.aitrigger.AiTriggerConsentActivity" android:screenOrientation="behind" android:taskAffinity="" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
         <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.DualPressService">
-            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User enabled two-thumb edge hold on the home screen that opens Game Space (reads touch events through the user's root shell)"/>
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User enabled two-thumb edge hold on the home screen that opens Astro-Boost (reads touch events through the user's root shell)"/>
         </service>
         <service android:exported="false" android:foregroundServiceType="specialUse" android:name="com.zkmnext.gamespace.feature.gamespace.GameAssistService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User-started game session pull counter, region preview, image-match trigger and swipe wheel; stops on game exit"/>

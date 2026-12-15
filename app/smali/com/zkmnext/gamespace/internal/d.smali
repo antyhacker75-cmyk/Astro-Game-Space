@@ -723,7 +723,7 @@
 
     if-ne v8, v3, :cond_15
 
-    const-string v8, "GAME SPACE"
+    const-string v8, "ASTRO-BOOST"
 
     invoke-static {v8}, Lcom/zkmnext/gamespace/internal/op;->l(Ljava/lang/String;)Ljava/lang/String;
 
