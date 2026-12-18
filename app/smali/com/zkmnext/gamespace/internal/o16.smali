@@ -1973,7 +1973,7 @@
 
 # virtual methods
 .method public final a(Landroid/graphics/Canvas;FFFLandroid/graphics/Paint;)V
-    .locals 1
+    .registers 16
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -1981,27 +1981,130 @@
 
     iget-boolean v0, p0, Lcom/zkmnext/gamespace/internal/o16;->c:Z
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :brand_done
 
     const/4 v0, 0x0
 
     cmpg-float v0, p4, v0
 
-    if-lez v0, :cond_0
+    if-lez v0, :brand_done
 
+    :try_start
+    new-instance v3, Landroid/graphics/RectF;
+
+    invoke-direct {v3}, Landroid/graphics/RectF;-><init>()V
+
+    iget-object v2, p0, Lcom/zkmnext/gamespace/internal/o16;->d:Landroid/graphics/Path;
+
+    const/4 v0, 0x1
+
+    invoke-virtual {v2, v3, v0}, Landroid/graphics/Path;->computeBounds(Landroid/graphics/RectF;Z)V
+
+    invoke-virtual {v3}, Landroid/graphics/RectF;->height()F
+
+    move-result v6
+
+    invoke-virtual {v3}, Landroid/graphics/RectF;->width()F
+
+    move-result v7
+
+    sget-object v0, Landroid/graphics/Paint$Style;->FILL:Landroid/graphics/Paint$Style;
+
+    invoke-virtual {p5, v0}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
+
+    sget-object v0, Landroid/graphics/Paint$Align;->LEFT:Landroid/graphics/Paint$Align;
+
+    invoke-virtual {p5, v0}, Landroid/graphics/Paint;->setTextAlign(Landroid/graphics/Paint$Align;)V
+
+    const-string v0, "sans-serif-condensed"
+
+    const/4 v2, 0x1
+
+    invoke-static {v0, v2}, Landroid/graphics/Typeface;->create(Ljava/lang/String;I)Landroid/graphics/Typeface;
+
+    move-result-object v0
+
+    invoke-virtual {p5, v0}, Landroid/graphics/Paint;->setTypeface(Landroid/graphics/Typeface;)Landroid/graphics/Typeface;
+
+    const/4 v0, 0x0
+
+    cmpl-float v2, v6, v0
+
+    if-lez v2, :brand_size_ok
+
+    const/high16 v6, 0x42c80000    # 100.0f
+
+    :brand_size_ok
+    const v2, 0x3fb0a3d7    # 1.38f
+
+    mul-float v2, v6, v2
+
+    invoke-virtual {p5, v2}, Landroid/graphics/Paint;->setTextSize(F)V
+
+    iget-object v8, p0, Lcom/zkmnext/gamespace/internal/o16;->a:Ljava/lang/String;
+
+    invoke-virtual {p5, v8}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
+
+    move-result v9
+
+    const/4 v0, 0x0
+
+    cmpl-float v2, v9, v0
+
+    if-lez v2, :brand_scale_ok
+
+    cmpl-float v2, v7, v0
+
+    if-lez v2, :brand_scale_ok
+
+    div-float v2, v7, v9
+
+    invoke-virtual {p5, v2}, Landroid/graphics/Paint;->setTextScaleX(F)V
+
+    :brand_scale_ok
+    invoke-virtual {p1}, Landroid/graphics/Canvas;->save()I
+
+    move-result v1
+
+    invoke-virtual {p1, p2, p3}, Landroid/graphics/Canvas;->translate(FF)V
+
+    const/high16 v2, 0x42c80000    # 100.0f
+
+    div-float/2addr p4, v2
+
+    invoke-virtual {p1, p4, p4}, Landroid/graphics/Canvas;->scale(FF)V
+
+    invoke-virtual {v3}, Landroid/graphics/RectF;->left()F
+
+    move-result v2
+
+    invoke-virtual {v3}, Landroid/graphics/RectF;->bottom()F
+
+    move-result v5
+
+    invoke-virtual {p1, v8, v2, v5, p5}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    invoke-virtual {p1, v1}, Landroid/graphics/Canvas;->restoreToCount(I)V
+    :try_end
+    .catch Ljava/lang/Throwable; {:try_start .. :try_end} :brand_fallback
+
+    :brand_done
+    return-void
+
+    :brand_fallback
     sget-object v0, Landroid/graphics/Paint$Style;->STROKE:Landroid/graphics/Paint$Style;
 
     invoke-virtual {p5, v0}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
 
-    const/high16 v0, 0x41400000    # 12.0f
+    const/high16 v0, 0x40400000    # 3.0f
 
     invoke-virtual {p5, v0}, Landroid/graphics/Paint;->setStrokeWidth(F)V
 
-    sget-object v0, Landroid/graphics/Paint$Join;->MITER:Landroid/graphics/Paint$Join;
+    sget-object v0, Landroid/graphics/Paint$Join;->ROUND:Landroid/graphics/Paint$Join;
 
     invoke-virtual {p5, v0}, Landroid/graphics/Paint;->setStrokeJoin(Landroid/graphics/Paint$Join;)V
 
-    const/high16 v0, 0x40800000    # 4.0f
+    const/high16 v0, 0x40000000    # 2.0f
 
     invoke-virtual {p5, v0}, Landroid/graphics/Paint;->setStrokeMiter(F)V
 
@@ -2011,22 +2114,21 @@
 
     invoke-virtual {p1}, Landroid/graphics/Canvas;->save()I
 
-    move-result v0
+    move-result v1
 
     invoke-virtual {p1, p2, p3}, Landroid/graphics/Canvas;->translate(FF)V
 
-    const/high16 p2, 0x42c80000    # 100.0f
+    const/high16 v0, 0x42c80000    # 100.0f
 
-    div-float/2addr p4, p2
+    div-float/2addr p4, v0
 
     invoke-virtual {p1, p4, p4}, Landroid/graphics/Canvas;->scale(FF)V
 
-    iget-object p0, p0, Lcom/zkmnext/gamespace/internal/o16;->d:Landroid/graphics/Path;
+    iget-object v0, p0, Lcom/zkmnext/gamespace/internal/o16;->d:Landroid/graphics/Path;
 
-    invoke-virtual {p1, p0, p5}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
+    invoke-virtual {p1, v0, p5}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
 
-    invoke-virtual {p1, v0}, Landroid/graphics/Canvas;->restoreToCount(I)V
+    invoke-virtual {p1, v1}, Landroid/graphics/Canvas;->restoreToCount(I)V
 
-    :cond_0
     return-void
 .end method
